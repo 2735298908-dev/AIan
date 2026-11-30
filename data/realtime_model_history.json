@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T20:15:45.119999+00:00",
+  "updated_at": "2026-11-30T23:27:05.999100+00:00",
   "seen": [
-    {
-      "url": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-laptops-updates-models-agents-games",
-      "title_key": "thinlightandbuiltforeverythingnvidiartxsparkwindowslaptopsgainnewmodelsagenttoolsandgames",
-      "seen_at": "2026-10-31T01:38:12.117216+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.316",
-      "title_key": "v21316",
-      "seen_at": "2026-10-31T01:38:12.117216+00:00",
-      "rule_version": 3
-    },
     {
       "url": "https://openai.com/index/gpt-5-new-era-of-work",
       "title_key": "officialmodelpageupdatedgpt5neweraofwork",
@@ -348,6 +336,12 @@
       "url": "https://lumalabs.ai/news/capcut-vs-descript",
       "title_key": "capcutvsdescriptwhichaivideoeditorfitsyourworkflowluma",
       "seen_at": "2026-11-28T20:15:45.119999+00:00",
+      "rule_version": 3
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "title_key": "v21333",
+      "seen_at": "2026-11-30T23:27:05.999100+00:00",
       "rule_version": 3
     }
   ],
