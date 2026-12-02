@@ -1,12 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T17:20:48.105076+00:00",
+  "updated_at": "2026-12-02T22:45:04.466503+00:00",
   "items": [
-    {
-      "url": "https://lumalabs.ai/news/ai-tools-edit-text-images",
-      "title_key": "7bestaitoolstoedittextinimages2026luma",
-      "reported_at": "2026-08-04T00:55:48.706826+00:00"
-    },
     {
       "url": "https://openai.com/index/introducing-gpt-live",
       "title_key": "officialmodelpageupdatedintroducinggptlive",
@@ -471,6 +466,16 @@
       "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
       "title_key": "nvidiageonemohelpsdevelopersbuildagentstospeedgeospatialintelligencefromearthtoorbit",
       "reported_at": "2026-12-01T17:20:48.105076+00:00"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-5-2",
+      "title_key": "introducinggpt52",
+      "reported_at": "2026-12-02T22:45:04.466503+00:00"
+    },
+    {
+      "url": "https://openai.com/index/gpt-5-1-codex-max",
+      "title_key": "buildingmorewithgpt51codexmax",
+      "reported_at": "2026-12-02T22:45:04.466503+00:00"
     }
   ]
 }
