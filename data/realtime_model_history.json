@@ -1,13 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T16:39:42.056462+00:00",
+  "updated_at": "2026-12-04T09:11:40.471540+00:00",
   "seen": [
-    {
-      "url": "https://blogs.nvidia.com/blog/cities-physical-agentic-ai-applications",
-      "title_key": "citiesworldwidebuildandscaleaiserviceswithnvidiaphysicalandagenticai",
-      "seen_at": "2026-11-03T18:28:24.051079+00:00",
-      "rule_version": 3
-    },
     {
       "url": "https://openai.com/index/daybreak-red-aws-govcloud",
       "title_key": "daybreakredisnowavailableinawsgovclouduseast",
@@ -396,6 +390,18 @@
       "url": "https://mistral.ai/it/news/glm-5-4",
       "title_key": "glm54èoradisponibilesumistralcloudmistral",
       "seen_at": "2026-12-03T16:39:42.056462+00:00",
+      "rule_version": 3
+    },
+    {
+      "url": "https://openai.com/index/previewing-ultrafast",
+      "title_key": "previewingultrafastmodegpt56solatupto14xthespeed",
+      "seen_at": "2026-12-04T09:11:40.471540+00:00",
+      "rule_version": 3
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-realtime",
+      "title_key": "introducinggptrealtimeandrealtimeapiupdatesforproductionvoiceagents",
+      "seen_at": "2026-12-04T09:11:40.471540+00:00",
       "rule_version": 3
     }
   ],
