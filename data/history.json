@@ -1,37 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T22:45:04.466503+00:00",
+  "updated_at": "2026-12-04T01:30:12.103450+00:00",
   "items": [
-    {
-      "url": "https://openai.com/index/introducing-gpt-live",
-      "title_key": "officialmodelpageupdatedintroducinggptlive",
-      "reported_at": "2026-08-05T00:57:37.476276+00:00"
-    },
-    {
-      "url": "https://runway.com/news/company-news/electronic-arts-ai-summit-2026",
-      "title_key": "howeaisbringinggenerativeaiintolivingplayableworldsrunwaynews",
-      "reported_at": "2026-08-05T00:57:37.476276+00:00"
-    },
-    {
-      "url": "https://runway.com/news/company-news/spotify-block-ai-summit-2026",
-      "title_key": "howlegalleadersatblockandspotifygettoyesonairunwaynews",
-      "reported_at": "2026-08-05T00:57:37.476276+00:00"
-    },
-    {
-      "url": "https://runway.com/news/company-news/netflix-aif-2026",
-      "title_key": "netflixfuturecelonaicraftandwhatgetsmaderunwaynews",
-      "reported_at": "2026-08-05T00:57:37.476276+00:00"
-    },
-    {
-      "url": "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
-      "title_key": "seedrealtime音视频全双工大模型发布走向全模态自然交互",
-      "reported_at": "2026-08-06T00:58:02.885563+00:00"
-    },
-    {
-      "url": "https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6",
-      "title_key": "officialmodelpageupdatedadvancingthepriceperformancefrontierwithgpt56",
-      "reported_at": "2026-08-06T00:58:02.885563+00:00"
-    },
     {
       "url": "https://blogs.nvidia.com/blog/open-world-models-physical-ai",
       "title_key": "intotheomniversehowopenworldmodelspushthefrontierofphysicalai",
