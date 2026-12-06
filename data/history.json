@@ -1,17 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T08:29:15.173913+00:00",
+  "updated_at": "2026-12-06T08:14:44.890056+00:00",
   "items": [
-    {
-      "url": "https://lumalabs.ai/news/seedance-2.5-live-in-luma",
-      "title_key": "seedance25nowliveinlumaluma",
-      "reported_at": "2026-08-08T00:54:48.977044+00:00"
-    },
-    {
-      "url": "https://lumalabs.ai/news/minimax-h3-now-available-in-luma-agents",
-      "title_key": "minimaxh3availablenowluma",
-      "reported_at": "2026-08-08T00:54:48.977044+00:00"
-    },
     {
       "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.31.0",
       "title_key": "v0310",
