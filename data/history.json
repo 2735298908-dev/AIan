@@ -1,12 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T08:14:44.890056+00:00",
+  "updated_at": "2026-12-07T08:59:31.551932+00:00",
   "items": [
-    {
-      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.31.0",
-      "title_key": "v0310",
-      "reported_at": "2026-08-09T00:56:44.108055+00:00"
-    },
     {
       "url": "https://huggingface.co/blog/nvidia/magpie-tts-multilingual-voice-agents",
       "title_key": "buildlowlatencymultilingualvoiceagentsopenweightsfulldeploymentcontrolwithnvidiamagpietts",
