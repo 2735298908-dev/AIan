@@ -1,61 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T01:02:53.392251+00:00",
+  "updated_at": "2026-12-08T20:32:45.673822+00:00",
   "seen": [
-    {
-      "url": "https://openai.com/index/introducing-images-2-6",
-      "title_key": "introducingimages26",
-      "seen_at": "2026-11-05T02:32:48.485600+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://openai.com/index/gpt-5-2-for-science-and-math",
-      "title_key": "officialmodelpageupdatedgpt52forscienceandmath",
-      "seen_at": "2026-11-05T02:32:48.485600+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://openai.com/index/introducing-gpt-6-cyber",
-      "title_key": "gpt6cyberadvancingthefrontierofalignedcybersecurityagents",
-      "seen_at": "2026-11-05T18:48:50.700090+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash",
-      "title_key": "geminiomni12flashfastandcosteffectivewithlongerclips",
-      "seen_at": "2026-11-05T18:48:50.700090+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://blogs.nvidia.com/blog/nvidia-life-chris-alexiuk",
-      "title_key": "thewizardofopenweightschrisalexiukmakesaieasywithopenmodels",
-      "seen_at": "2026-11-06T00:22:56.333173+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://openai.com/index/merge-builds-with-openai",
-      "title_key": "mergebuildsproductandbusinesstoolswithopenaitechnology",
-      "seen_at": "2026-11-06T00:22:56.333173+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://lumalabs.ai/news/ai-image-video-models",
-      "title_key": "bestaiimagetovideomodels8toolscomparedandrankedluma",
-      "seen_at": "2026-11-06T07:01:47.876522+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-      "title_key": "measuringhowaiagentshandleeverydaywetlabscience",
-      "seen_at": "2026-11-06T20:56:08.615579+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.319",
-      "title_key": "v21319",
-      "seen_at": "2026-11-06T20:56:08.615579+00:00",
-      "rule_version": 3
-    },
     {
       "url": "https://blogs.nvidia.com/blog/korea-secure-agentic-ai",
       "title_key": "koreasaiecosystemadvancesandsecuresagenticaiwithnvidia",
@@ -403,63 +349,15 @@
       "title_key": "v21337",
       "seen_at": "2026-12-05T01:02:53.392251+00:00",
       "rule_version": 3
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "title_key": "createandeditimagesinsearchwithnanobanana3ourbestimagemodelyet",
+      "seen_at": "2026-12-08T20:32:45.673822+00:00",
+      "rule_version": 3
     }
   ],
   "notifications": [
-    {
-      "importance": "A",
-      "title": "Seedance 2.5 开放使用",
-      "model_or_product": "Seedance 2.5",
-      "version": "2.5",
-      "capability_change": "官方开放了 Seedance 2.5，重点涉及模型或产品能力。",
-      "type": "AIGC视频",
-      "pm_judgement": "该更新可能影响 AI 产品的能力边界、模型选型或成本。",
-      "evaluation_basis": "待实测",
-      "evaluation_strengths": "待实测：暂不下优点结论，重点验证官方所述核心能力是否稳定。",
-      "evaluation_weaknesses": "待实测：重点验证边界场景、提示词遵循、稳定性、时延与成本。",
-      "recommended_action": "建议阅读官方原文，并结合业务场景完成小样本评测。",
-      "platform": "Luma AI",
-      "url": "https://lumalabs.ai/news/seedance-2.5-live-in-luma",
-      "published_at": "2026-08-07T02:04:32.343000+08:00",
-      "original_title": "Seedance 2.5: Now Live in Luma | Luma",
-      "reported_at": "2026-08-07T16:11:08.355129+00:00"
-    },
-    {
-      "importance": "A",
-      "title": "MiniMax H3 开放使用",
-      "model_or_product": "MiniMax H3",
-      "version": "",
-      "capability_change": "官方开放了 MiniMax H3，重点涉及模型或产品能力。",
-      "type": "AIGC视频",
-      "pm_judgement": "该更新可能影响 AI 产品的能力边界、模型选型或成本。",
-      "evaluation_basis": "待实测",
-      "evaluation_strengths": "待实测：暂不下优点结论，重点验证官方所述核心能力是否稳定。",
-      "evaluation_weaknesses": "待实测：重点验证边界场景、提示词遵循、稳定性、时延与成本。",
-      "recommended_action": "建议阅读官方原文，并结合业务场景完成小样本评测。",
-      "platform": "Luma AI",
-      "url": "https://lumalabs.ai/news/minimax-h3-now-available-in-luma-agents",
-      "published_at": "2026-08-07T02:04:32.343000+08:00",
-      "original_title": "MiniMax H3 Available Now | Luma",
-      "reported_at": "2026-08-07T16:11:08.355129+00:00"
-    },
-    {
-      "importance": "A",
-      "title": "ComfyUI API 接入下线或弃用调整",
-      "model_or_product": "ComfyUI",
-      "version": "v0.31.0",
-      "capability_change": "官方调整了 ComfyUI，重点涉及API 接入。",
-      "type": "AIGC视频",
-      "pm_judgement": "该更新可能影响 AI 产品的能力边界、模型选型或成本。",
-      "evaluation_basis": "待实测",
-      "evaluation_strengths": "待实测：暂不下优点结论，重点验证官方所述核心能力是否稳定。",
-      "evaluation_weaknesses": "待实测：重点验证边界场景、提示词遵循、稳定性、时延与成本。",
-      "recommended_action": "建议阅读官方原文，并结合业务场景完成小样本评测。",
-      "platform": "ComfyUI",
-      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.31.0",
-      "published_at": "2026-08-08T11:10:59+08:00",
-      "original_title": "v0.31.0",
-      "reported_at": "2026-08-08T04:31:07.826595+00:00"
-    },
     {
       "importance": "A",
       "title": "sora API 接入能力升级",
@@ -1503,6 +1401,24 @@
       "published_at": "2026-11-20T08:00:00+08:00",
       "original_title": "Introducing GPT-Live",
       "reported_at": "2026-12-02T13:56:49.403714+00:00"
+    },
+    {
+      "importance": "A",
+      "title": "Google AI 正式发布",
+      "model_or_product": "Google AI",
+      "version": "",
+      "capability_change": "官方正式发布了 Google AI，重点涉及模型或产品能力。",
+      "type": "全球大模型",
+      "pm_judgement": "该更新可能影响 AI 产品的能力边界、模型选型或成本。",
+      "evaluation_basis": "待实测",
+      "evaluation_strengths": "待实测：暂不下优点结论，重点验证官方所述核心能力是否稳定。",
+      "evaluation_weaknesses": "待实测：重点验证边界场景、提示词遵循、稳定性、时延与成本。",
+      "recommended_action": "建议阅读官方原文，并结合业务场景完成小样本评测。",
+      "platform": "Google AI",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "published_at": "2026-12-09T01:00:00+08:00",
+      "original_title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "reported_at": "2026-12-08T20:32:45.673822+00:00"
     }
   ]
 }
