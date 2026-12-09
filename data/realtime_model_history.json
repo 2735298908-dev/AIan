@@ -1,13 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T05:53:51.294400+00:00",
+  "updated_at": "2026-12-09T21:17:00.141761+00:00",
   "seen": [
-    {
-      "url": "https://blogs.nvidia.com/blog/korea-secure-agentic-ai",
-      "title_key": "koreasaiecosystemadvancesandsecuresagenticaiwithnvidia",
-      "seen_at": "2026-11-09T08:03:48.505654+00:00",
-      "rule_version": 3
-    },
     {
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321",
       "title_key": "v21321",
@@ -366,6 +360,30 @@
       "url": "https://openai.com/index/introducing-gpt-6-cyber",
       "title_key": "gpt6cyberadvancingthefrontierofalignedcybersecurityagents",
       "seen_at": "2026-12-09T05:53:51.294400+00:00",
+      "rule_version": 3
+    },
+    {
+      "url": "https://huggingface.co/blog/recall-eval",
+      "title_key": "canyouragentsmemoryfindtheanswerintroducingrecalleval",
+      "seen_at": "2026-12-09T21:17:00.141761+00:00",
+      "rule_version": 3
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "title_key": "v21341",
+      "seen_at": "2026-12-09T21:17:00.141761+00:00",
+      "rule_version": 3
+    },
+    {
+      "url": "https://openai.com/index/gpt-5-1-codex-max",
+      "title_key": "buildingmorewithgpt51codexmax",
+      "seen_at": "2026-12-09T21:17:00.141761+00:00",
+      "rule_version": 3
+    },
+    {
+      "url": "https://openai.com/index/codex-for-almost-everything",
+      "title_key": "codexforalmosteverything",
+      "seen_at": "2026-12-09T21:17:00.141761+00:00",
       "rule_version": 3
     }
   ],
@@ -1431,6 +1449,24 @@
       "published_at": "2026-12-09T01:00:00+08:00",
       "original_title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
       "reported_at": "2026-12-08T20:32:45.673822+00:00"
+    },
+    {
+      "importance": "A",
+      "title": "OpenAI Product Updates 图像生成能力升级",
+      "model_or_product": "OpenAI Product Updates",
+      "version": "",
+      "capability_change": "官方升级了 OpenAI Product Updates，重点涉及图像生成、计算机与浏览器操作。",
+      "type": "全球大模型",
+      "pm_judgement": "该更新可能影响 AI 产品的能力边界、模型选型或成本。",
+      "evaluation_basis": "待实测",
+      "evaluation_strengths": "待实测：暂不下优点结论，重点验证官方所述核心能力是否稳定。",
+      "evaluation_weaknesses": "待实测：重点验证边界场景、提示词遵循、稳定性、时延与成本。",
+      "recommended_action": "建议阅读官方原文，并结合业务场景完成小样本评测。",
+      "platform": "OpenAI Product Updates",
+      "url": "https://openai.com/index/codex-for-almost-everything",
+      "published_at": "2026-12-02T08:00:00+08:00",
+      "original_title": "Codex for (almost) everything",
+      "reported_at": "2026-12-09T21:17:00.141761+00:00"
     }
   ]
 }
