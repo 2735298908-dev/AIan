@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T20:32:45.673822+00:00",
+  "updated_at": "2026-12-09T05:53:51.294400+00:00",
   "seen": [
     {
       "url": "https://blogs.nvidia.com/blog/korea-secure-agentic-ai",
@@ -354,6 +354,18 @@
       "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
       "title_key": "createandeditimagesinsearchwithnanobanana3ourbestimagemodelyet",
       "seen_at": "2026-12-08T20:32:45.673822+00:00",
+      "rule_version": 3
+    },
+    {
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+      "title_key": "releasev0730",
+      "seen_at": "2026-12-09T05:53:51.294400+00:00",
+      "rule_version": 3
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-cyber",
+      "title_key": "gpt6cyberadvancingthefrontierofalignedcybersecurityagents",
+      "seen_at": "2026-12-09T05:53:51.294400+00:00",
       "rule_version": 3
     }
   ],
