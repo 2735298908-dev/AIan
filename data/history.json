@@ -1,12 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T12:01:03.633965+00:00",
+  "updated_at": "2026-12-10T14:52:11.658552+00:00",
   "items": [
-    {
-      "url": "https://huggingface.co/blog/nvidia/magpie-tts-multilingual-voice-agents",
-      "title_key": "buildlowlatencymultilingualvoiceagentsopenweightsfulldeploymentcontrolwithnvidiamagpietts",
-      "reported_at": "2026-08-12T00:55:14.443600+00:00"
-    },
     {
       "url": "https://lumalabs.ai/news/introducing-luma-scenes",
       "title_key": "introducinglumascenesluma",
@@ -431,6 +426,11 @@
       "url": "https://openai.com/index/previewing-gpt-5-6-sol",
       "title_key": "previewinggpt56solanextgenerationmodel",
       "reported_at": "2026-12-05T08:29:15.173913+00:00"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "title_key": "createandeditimagesinsearchwithnanobanana3ourbestimagemodelyet",
+      "reported_at": "2026-12-10T14:52:11.658552+00:00"
     }
   ]
 }
