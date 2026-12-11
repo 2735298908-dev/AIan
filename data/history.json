@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T15:50:38.034946+00:00",
+  "updated_at": "2026-12-11T16:20:30.257569+00:00",
   "items": [
     {
       "url": "https://openai.com/index/sora-2",
@@ -426,6 +426,11 @@
       "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
       "title_key": "createandeditimagesinsearchwithnanobanana3ourbestimagemodelyet",
       "reported_at": "2026-12-10T14:52:11.658552+00:00"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+      "title_key": "newupdatestosynthiddetector",
+      "reported_at": "2026-12-11T16:20:30.257569+00:00"
     }
   ]
 }
