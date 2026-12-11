@@ -1,13 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T03:35:10.129445+00:00",
+  "updated_at": "2026-12-11T20:59:55.275061+00:00",
   "seen": [
-    {
-      "url": "https://github.com/PixVerseAI/cli/releases/tag/v1.4.17",
-      "title_key": "v1417",
-      "seen_at": "2026-11-11T06:39:33.731783+00:00",
-      "rule_version": 3
-    },
     {
       "url": "https://runway.com/news/company-news/praxis-1-is-now-available",
       "title_key": "runwaynewspraxis1isnowavailable",
@@ -372,6 +366,12 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
       "title_key": "newupdatestosynthiddetector",
       "seen_at": "2026-12-11T03:35:10.129445+00:00",
+      "rule_version": 3
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "title_key": "introducinggpt63astra",
+      "seen_at": "2026-12-11T20:59:55.275061+00:00",
       "rule_version": 3
     }
   ],
