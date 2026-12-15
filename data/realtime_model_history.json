@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T05:17:45.474706+00:00",
+  "updated_at": "2026-12-15T07:37:15.575302+00:00",
   "seen": [
     {
       "url": "https://github.com/PixVerseAI/cli/releases/tag/v1.4.21",
@@ -355,6 +355,66 @@
       "title_key": "introducingthecodexapp",
       "seen_at": "2026-12-15T05:17:45.474706+00:00",
       "rule_version": 3
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security",
+      "title_key": "nvidiasjustinboitanobuildingthetechnologyfoundationforsafesecureagents",
+      "seen_at": "2026-12-15T07:37:15.575302+00:00",
+      "rule_version": 4
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+      "title_key": "nvidiaandawsbringverarubintogeneralavailabilityonamazonec2advancingagenticandphysicalai",
+      "seen_at": "2026-12-15T07:37:15.575302+00:00",
+      "rule_version": 4
+    },
+    {
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "title_key": "isinsurancetheanswer",
+      "seen_at": "2026-12-15T07:37:15.575302+00:00",
+      "rule_version": 4
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "title_key": "introducinggpt63astra",
+      "seen_at": "2026-12-15T07:37:15.575302+00:00",
+      "rule_version": 4
+    },
+    {
+      "url": "https://huggingface.co/blog/recall-eval",
+      "title_key": "canyouragentsmemoryfindtheanswerintroducingrecalleval",
+      "seen_at": "2026-12-15T07:37:15.575302+00:00",
+      "rule_version": 4
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "title_key": "v21341",
+      "seen_at": "2026-12-15T07:37:15.575302+00:00",
+      "rule_version": 4
+    },
+    {
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+      "title_key": "releasev0730",
+      "seen_at": "2026-12-15T07:37:15.575302+00:00",
+      "rule_version": 4
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "title_key": "v21337",
+      "seen_at": "2026-12-15T07:37:15.575302+00:00",
+      "rule_version": 4
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "title_key": "v21335",
+      "seen_at": "2026-12-15T07:37:15.575302+00:00",
+      "rule_version": 4
+    },
+    {
+      "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+      "title_key": "introducingpixversev7",
+      "seen_at": "2026-12-15T07:37:15.575302+00:00",
+      "rule_version": 4
     }
   ],
   "notifications": [
@@ -1419,6 +1479,53 @@
       "published_at": "2026-12-02T08:00:00+08:00",
       "original_title": "Codex for (almost) everything",
       "reported_at": "2026-12-09T21:17:00.141761+00:00"
+    },
+    {
+      "importance": "S",
+      "title": "PixVerse V7 上线，单次生成带声音的视频最长 60 秒（测试功能）",
+      "model_or_product": "PixVerse V7",
+      "version": "",
+      "capability_change": "文生视频 API 从 V6 Max 的最长 15 秒、1080p 提升到最长 60 秒、最高 2K。提示词可按 0.1 秒标注动作与音效时间，实际同步精度仍需实测。",
+      "type": "AIGC视频",
+      "pm_judgement": "优先试用在配乐卡点、多镜头广告样片。图生视频可与 HappyWan 同片对比，暂不直接替换生产流程。",
+      "evaluation_basis": "Artificial Analysis 人工偏好榜上，V7 文生视频 Elo 1209±13（5755 个样本），V6 Max 为 1042±13。图生视频 V7 与 HappyWan 同为 1186。偏好分不能代表商品保真率。",
+      "evaluation_strengths": "待实测：暂不下优点结论，重点验证官方所述核心能力是否稳定。",
+      "evaluation_weaknesses": "待实测：重点验证边界场景、提示词遵循、稳定性、时延与成本。",
+      "recommended_action": "API 选 v7，先用同一张商品图和脚本生成 15 秒与 60 秒两版，检查商标变形、跨镜头一致性、音画偏移及每条可用成片成本。",
+      "platform": "PixVerse",
+      "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+      "published_at": "2026-12-15T00:00:00+08:00",
+      "original_title": "Introducing PixVerse V7",
+      "evidence_links": {
+        "API 文档": "https://docs.platform.pixverse.ai/text-to-video-13016634e0",
+        "文生视频评测": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+        "图生视频评测": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+      },
+      "title_key": "introducingpixversev7",
+      "reported_at": "2026-12-15T07:37:15.575302+00:00"
+    },
+    {
+      "importance": "S",
+      "title": "GPT-6.3 Astra 开始推送，支持音视频联合理解",
+      "model_or_product": "GPT-6.3 Astra",
+      "version": "",
+      "capability_change": "据 OpenAI 公告，模型能直接分析语气、背景声和连续画面，判断声音与动作是否同步。ChatGPT 和 Codex 逐步开放，开发者可通过 Responses API 和 Agents API 接入。",
+      "type": "全球大模型",
+      "pm_judgement": "可试做广告粗剪质检，检测对白抢拍、配乐盖住人声等转写稿难以暴露的问题。",
+      "evaluation_basis": "Artificial Analysis 的 MMMU-Pro 视觉推理成绩为 88%（Max），6.2 Astra 为 89%。该测试未衡量音画同步，不能据此判断视频质检效果。",
+      "evaluation_strengths": "待实测：暂不下优点结论，重点验证官方所述核心能力是否稳定。",
+      "evaluation_weaknesses": "待实测：重点验证边界场景、提示词遵循、稳定性、时延与成本。",
+      "recommended_action": "选一批已人工标注的短片，对比直接上传视频和抽帧加转写两种方案，记录漏检率、误报率与单片成本。",
+      "platform": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "published_at": "2026-12-12T03:00:00+08:00",
+      "original_title": "Introducing GPT-6.3 Astra",
+      "evidence_links": {
+        "6.3 评测": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+        "6.2 对照": "https://artificialanalysis.ai/models/gpt-6-2-astra"
+      },
+      "title_key": "introducinggpt63astra",
+      "reported_at": "2026-12-15T07:37:15.575302+00:00"
     }
   ]
 }
