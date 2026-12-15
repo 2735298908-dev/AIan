@@ -23,6 +23,8 @@ from pathlib import Path
 from typing import Any, Iterable
 from zoneinfo import ZoneInfo
 
+import briefing
+
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES_FILE = ROOT / "config" / "sources.json"
@@ -1500,6 +1502,7 @@ def build_markdown(report_day: date, items: list[dict[str, Any]]) -> str:
                 "",
             ]
         )
+    lines.extend(briefing.load_comparison(log))
     return "\n".join(lines)
 
 
@@ -1545,6 +1548,8 @@ def build_feishu_payload(report_day: date, items: list[dict[str, Any]]) -> dict[
                     ),
                 }
             )
+    if items:
+        briefing.append_comparison(elements, briefing.load_comparison(log))
     elements.extend(
         [
             {"tag": "hr"},

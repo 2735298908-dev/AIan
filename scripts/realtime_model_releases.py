@@ -10,6 +10,7 @@ from datetime import datetime, time as dt_time, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
+import briefing
 from ai_news_agent import (
     FILTER_RULE_VERSION,
     MAX_CANDIDATES,
@@ -52,12 +53,12 @@ def load_realtime_history() -> dict[str, Any]:
         return empty_history()
     try:
         payload = json.loads(HISTORY_FILE.read_text(encoding="utf-8"))
-    except (json.JSONDecodeError, OSError):
-        return empty_history()
+    except (json.JSONDecodeError, OSError) as exc:
+        raise RuntimeError("实时历史不可用，暂停发送以防重发") from exc
     if not isinstance(payload.get("seen"), list):
         payload["seen"] = []
     if not isinstance(payload.get("notifications"), list):
-        payload["notifications"] = []
+        raise ValueError("缺少有效的实时推送记录")
     return payload
 
 
@@ -108,7 +109,7 @@ def build_feishu_payload(items: list[dict[str, Any]], checked_at: datetime) -> d
             "content": (
                 f"⏱️ **发现时间：** {checked_at.strftime('%Y-%m-%d %H:%M')}（UTC+8）\n"
                 f"📊 **重大动态：** {len(items)} 条\n"
-                "🔎 多模态模型优先｜重大通用模型补充｜已自动去重"
+                "原厂核实 · 跨来源去重 · 卡片下方附选型对比"
             ),
         },
         {"tag": "hr"},
@@ -126,12 +127,14 @@ def build_feishu_payload(items: list[dict[str, Any]], checked_at: datetime) -> d
                     f"**事件日期：** {item['published_at'][:10]}（UTC+8）\n"
                     f"**核心变化：** {escape_markdown(item['capability_change'])}\n"
                     f"**评测与局限：** {escape_markdown(item.get('evaluation_basis') or '待实测')}\n"
-                    f"**PM 判断：** {escape_markdown(item['pm_judgement'])}\n"
+                    f"**{'基线对比' if item.get('event_id') else 'PM 判断'}：** {escape_markdown(item['pm_judgement'])}\n"
                     f"**建议动作：** {escape_markdown(item['recommended_action'])}\n"
                     f"[查看官方来源]({item['url']}){evidence_links(item)}"
                 ),
             }
         )
+    if items:
+        briefing.append_comparison(elements, briefing.load_comparison(log))
     elements.extend(
         [
             {"tag": "hr"},
@@ -154,7 +157,7 @@ def build_feishu_payload(items: list[dict[str, Any]], checked_at: datetime) -> d
                 "template": "red" if any(item["importance"] == "S" for item in items) else "orange",
                 "title": {
                     "tag": "plain_text",
-                    "content": "🚨 多模态优先｜AI模型重大动态",
+                    "content": "AI前沿日报｜模型快讯与选型对比",
                 },
             },
             "elements": elements,
@@ -249,12 +252,15 @@ def save_report(history: dict[str, Any], report_day: str) -> Path | None:
                 f"- 事件日期：{item['published_at'][:10]}（UTC+8）",
                 f"- 核心变化：{item['capability_change']}",
                 f"- 评测与局限：{item.get('evaluation_basis') or '待实测'}",
-                f"- PM 判断：{item['pm_judgement']}",
+                f"- {'基线对比' if item.get('event_id') else 'PM 判断'}：{item['pm_judgement']}",
                 f"- 建议动作：{item['recommended_action']}",
                 f"- 官方来源：{item['url']}{evidence_links(item)}",
                 "",
             ]
         )
+    comparison = briefing.load_comparison(log)
+    if comparison:
+        lines.extend(["## 固定基线对比（当日最近一次发送）", "", "\n\n".join(comparison), ""])
     REPORTS_DIR.mkdir(parents=True, exist_ok=True)
     path = REPORTS_DIR / f"{report_day}.md"
     path.write_text("\n".join(lines), encoding="utf-8")
@@ -291,16 +297,22 @@ def main() -> int:
                 failures += 1
                 log(f"实时信源失败：{source['platform']} ({exc})")
 
+    daily = load_history()
+    reviewed = briefing.pending_events(
+        history, daily, now, REALTIME_LOOKBACK_DAYS, normalize_url, title_key, log
+    )
+    reviewed = [row for row in reviewed if row["importance"] in PUSH_LEVELS]
+    log(f"跨平台核验后待发送 {len(reviewed)} 条")
     candidates = [
         item
-        for item in new_candidates(deduplicate(collected, load_history()), history)
+        for item in new_candidates(deduplicate(collected, daily), history)
         if is_model_relevant(item)
     ][:MAX_CANDIDATES]
     log(
         f"实时扫描 {len(sources)} 个信源，采集 {len(collected)} 条，"
         f"新增有效候选 {len(candidates)} 条；失败信源 {failures}"
     )
-    if not candidates:
+    if not candidates and not reviewed:
         return 0
 
     # Apply the same local ranking and verified summaries as the daily report.
@@ -318,14 +330,32 @@ def main() -> int:
         )
     ]
 
+    # Prefer the reviewed version when the native crawler finds the same event.
+    reviewed_urls = {normalize_url(row["url"]) for row in reviewed}
+    reviewed_titles = {title_key(row["original_title"]) for row in reviewed}
+    reviewed_models = {title_key(row["model_or_product"]) for row in reviewed if row["kind"] == "release"}
+    selected.sort(key=lambda item: item['published_at'], reverse=True)
+    selected = reviewed + [
+        item for item in selected
+        if normalize_url(item["url"]) not in reviewed_urls
+        and title_key(item["original_title"]) not in reviewed_titles
+        and title_key(item["model_or_product"]) not in reviewed_models
+    ]
     if selected:
-        selected.sort(key=lambda item: item["published_at"], reverse=True)
-        send_feishu(build_feishu_payload(selected, now))
+        # Keep one acknowledged card per run. Defer overflow without marking it seen.
+        payload = build_feishu_payload(selected, now)
+        while len(json.dumps(payload, ensure_ascii=False).encode("utf-8")) > 19000:
+            if len(selected) == 1:
+                raise ValueError("单条飞书消息过长，请精简核实摘要")
+            deferred = selected.pop()
+            candidates = [item for item in candidates if normalize_url(item.url) != normalize_url(deferred["url"])]
+            payload = build_feishu_payload(selected, now)
+        send_feishu(payload)
     else:
         log("新增候选未达到实时 S/A 级门槛，不推送飞书")
 
     update_history(history, candidates, selected, now)
-    report_path = save_report(history, now.date().isoformat())
+    report_path = save_report(history, now.date().isoformat()) if selected else None
     if report_path:
         log(f"实时动态已归档：{report_path.relative_to(ROOT)}")
     return 0

@@ -29,6 +29,16 @@ flowchart TD
     E --> G["保存日报与历史记录"]
 ```
 
+## 跨平台核验与飞书通知
+
+原有实时任务同时读取官方信源和 `data/realtime-model-trigger.txt`。公开检索任务在有新进展时，通过 GitHub 文件更新接口写入经过核实的 JSON。写入会触发实时任务，定时扫描也会重读。只有飞书明确返回成功后才写入通知历史。仓库公开，只提交已公开的事实和可分享的原文链接，不提交个人数据、登录参数、私有素材或密钥。
+
+- 微信公众号、抖音、小红书的公开原帖可作为线索和实测证据。检索端负责核实官方身份、事件日期及内容，受限内容不采信。发送端只接受厂商域名或已列明的官方项目作为主链接，社媒链接放在补充证据里。域名校验本身不能验证文章结论。
+- 现有文件的 `schema` 为 1。`events` 保存最近 14 天的核验记录，按事件追加，保留尚未发送的记录。使用当前文件的 blob SHA 进行并发校验，发生冲突先重新读取。无新增时不写入。旧格式的手动扫描标记仍可触发扫描，但会丢失对比快照，建议用 GitHub Actions 的手动运行按钮。
+- 每条记录须包含稳定的 `id`、`verified=true`、`level`（S/A）、`category`（text/image/video）、`kind`（release/update/evaluation）、`date`（北京时间日期）、`vendor`、`model`、`original_title`、`official`、`title`、`change`、`evidence`、`vs_baseline`、`action` 和 `links`。新评测须给出独立的 `links.评测原文`。发布按原文、标题和模型版本去重。对同一版本的新实质更新须有独立公告。
+- `comparison` 下的 text、image、video 分别包含 date、scores、application、links。日期取各组数据实际核验时间或榜单日期。固定参照为 Gemini 4 Carbon (High)、Nano Banana 3、Seedance 2.0。普通自动扫描沿用最近核实的对比，分数不会随时间自动推算。无更新的日报不附对比。
+- 线上发送依赖检索任务的 GitHub 写入权限、Actions 和飞书机器人。日志中的「跨平台核验后待发送」显示本次新增数量。格式错误的记录会被跳过。检查 `data/realtime_model_history.json` 的 notifications 和当日实时归档核对送达。仓库归档失败可能造成重复，因此在重试前先核对飞书回执。
+
 ## 第一次配置
 
 ### 1. 添加飞书 Webhook Secret
