@@ -108,7 +108,21 @@ class BriefingTests(unittest.TestCase):
             self.assertEqual(saved["event_id"], self.event["id"])
             self.assertFalse(daily.unreported_daily_items([saved]))
             archive = (rt.REPORTS_DIR / "2026-12-15.md").read_text()
+            self.assertIn("reports/realtime-models/2026-12-15.md", str(send.call_args.args[0]))
             for name in briefing.BASELINES.values():
-                self.assertIn(name, str(send.call_args.args[0]))
                 self.assertIn(name, archive)
                 self.assertNotIn(name, str(daily.build_feishu_payload(self.now.date(), [])))
+
+    def test_card_summarizes_and_archive_keeps_numbers(self):
+        self.snapshot["text"].update(scores="Claude +7 / −32", application="长篇继续用 Gemini。")
+        self.save([self.event])
+        [item] = self.pending()
+        day = self.now.date()
+        for card, path in [(rt.build_feishu_payload([item], self.now), "reports/realtime-models/"),
+                           (daily.build_feishu_payload(day, [item]), "reports/")]:
+            message = str(card)
+            self.assertIn("长篇继续用 Gemini。", message)
+            self.assertIn(path + "2026-12-15.md", message)
+            self.assertNotIn("Claude +7", message)
+            self.assertNotIn("相对固定基线的分差", message)
+        self.assertIn("Claude +7", daily.build_markdown(day, [item]))

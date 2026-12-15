@@ -81,10 +81,11 @@ def read_inbox():
     return data
 
 
-def comparison_lines(snapshot):
+def comparison_lines(snapshot, *, report_url=None):
     if not snapshot:
         return []
-    lines = ["**模型对比｜相对固定基线的分差**"]
+    lines = [] if report_url else ["**模型对比｜相对固定基线的分差**"]
+    labels = {"text": "写小说", "image": "做图片", "video": "做视频"}
     for key, name in BASELINES.items():
         section = snapshot[key]
         day = date.fromisoformat(section["date"])
@@ -93,21 +94,30 @@ def comparison_lines(snapshot):
         sources = links(section["links"])
         if not sources:
             raise ValueError("对比必须注明来源")
+        if report_url:
+            lines.append(f"**{labels[key]}**　{advice}")
+            continue
         refs = " · ".join(f"[{label}]({url})" for label, url in sources.items())
         lines.append(f"**{name}**\n{scores}\n{advice}\n{day} · {refs}")
+    if report_url:
+        lines.append(f"[查看各模型的分数、评测日期和来源]({report_url})")
+        return lines
     lines.append("分差为同一榜单内的偏好分之差，不能换算为生产合格率。日期为各组数据的核验或榜单日期。")
     return lines
 
 
-def load_comparison(log):
+def load_comparison(log, *, report_url=None):
     try:
-        return comparison_lines(read_inbox().get("comparison"))
+        return comparison_lines(read_inbox().get("comparison"), report_url=report_url)
     except (KeyError, TypeError, ValueError) as exc:
         log(f"对比数据未通过校验，保留原快讯：{type(exc).__name__}")
         return []
 
 
-def append_comparison(elements, lines):
+def append_comparison(elements, log, report_day, *, realtime=False):
+    folder = "realtime-models/" if realtime else ""
+    url = f"https://github.com/2735298908-dev/AIan/blob/main/reports/{folder}{report_day.isoformat()}.md"
+    lines = load_comparison(log, report_url=url)
     if lines:
         elements.append({"tag": "hr"})
         elements.extend({"tag": "markdown", "content": line} for line in lines)

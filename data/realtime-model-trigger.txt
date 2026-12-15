@@ -28,7 +28,7 @@
     "text": {
       "date": "2026-11-22",
       "scores": "创意写作 / 中文偏好，基线 1518 / 1586。Claude Fable 5.2 Max 为 +7 / −32，Claude Opus 5.5 High 为 0 / −21。两个榜单分别计分。",
-      "application": "小说先保留 Gemini。用同一份前情让 Claude 续写三章，盲评对白区分度，统计人设矛盾和漏收伏笔。暂无可比的长篇完稿率。",
+      "application": "长篇小说继续用 Gemini。Claude 可以试写对白，但还没证据说明它更能记住人物设定和伏笔。",
       "links": {
         "写作": "https://arena.ai/leaderboard/chat/text/creative-writing",
         "中文": "https://arena.ai/leaderboard/chat/text/chinese"
@@ -37,7 +37,7 @@
     "image": {
       "date": "2026-12-15",
       "scores": "文生图 / 指令编辑，基线 1212 / 1191。GPT Image 2.6 Sunburst Max 为 +52 / +21，FLUX 3.1 Quality 为 −29 / −21，Seedream 5.5 为 −79 / −34。Midjourney V9 暂无同榜数据。",
-      "application": "剧集先试 GPT 定妆，少儿绘本复核造型与年龄适宜性，动漫用同一角色的转身图检查线稿和服装连续性。编辑分差较小，先保留 Banana。",
+      "application": "日常改图继续用 Nano Banana 3。剧集定妆照可以先试 GPT Image 2.6，它在文生图评测里更受欢迎。",
       "links": {
         "文生图": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
         "指令编辑": "https://artificialanalysis.ai/image/leaderboard/editing"
@@ -46,7 +46,7 @@
     "video": {
       "date": "2026-12-15",
       "scores": "带声文生视频 / 图生视频，基线 1135 / 1139。PixVerse V7 为 +74 / +47，HappyWan 为 +62 / +47，Seedance 2.5 为 +16 / +19，可灵 4.0 为 +8 / −2。",
-      "application": "剧集优先试前两款，图生视频两者同分。少儿看动作和节奏，动漫看快速转身时的形变、闪烁。统一素材比较每个合格镜头的成本。",
+      "application": "剧集先试 PixVerse V7 和 HappyWan。两款的图生视频评分都高于 Seedance 2.0。少儿和动漫先看角色动起来会不会变形，再决定换不换。",
       "links": {
         "文生视频": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
         "图生视频": "https://artificialanalysis.ai/video/leaderboard/image-to-video"

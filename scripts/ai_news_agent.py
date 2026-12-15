@@ -1502,7 +1502,7 @@ def build_markdown(report_day: date, items: list[dict[str, Any]]) -> str:
                 "",
             ]
         )
-    lines.extend(briefing.load_comparison(log))
+    lines.extend(["", "\n\n".join(briefing.load_comparison(log))])
     return "\n".join(lines)
 
 
@@ -1549,7 +1549,7 @@ def build_feishu_payload(report_day: date, items: list[dict[str, Any]]) -> dict[
                 }
             )
     if items:
-        briefing.append_comparison(elements, briefing.load_comparison(log))
+        briefing.append_comparison(elements, log, report_day)
     elements.extend(
         [
             {"tag": "hr"},

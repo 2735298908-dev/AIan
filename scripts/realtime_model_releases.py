@@ -109,7 +109,7 @@ def build_feishu_payload(items: list[dict[str, Any]], checked_at: datetime) -> d
             "content": (
                 f"⏱️ **发现时间：** {checked_at.strftime('%Y-%m-%d %H:%M')}（UTC+8）\n"
                 f"📊 **重大动态：** {len(items)} 条\n"
-                "原厂核实 · 跨来源去重 · 卡片下方附选型对比"
+                "下方有小说、图片、视频的选用建议"
             ),
         },
         {"tag": "hr"},
@@ -123,18 +123,16 @@ def build_feishu_payload(items: list[dict[str, Any]], checked_at: datetime) -> d
                 "tag": "markdown",
                 "content": (
                     f"**{index}. [{item['importance']}] {escape_markdown(item['title'])}**\n"
-                    f"**模型/产品：** {escape_markdown(model)}\n"
-                    f"**事件日期：** {item['published_at'][:10]}（UTC+8）\n"
-                    f"**核心变化：** {escape_markdown(item['capability_change'])}\n"
-                    f"**评测与局限：** {escape_markdown(item.get('evaluation_basis') or '待实测')}\n"
-                    f"**{'基线对比' if item.get('event_id') else 'PM 判断'}：** {escape_markdown(item['pm_judgement'])}\n"
-                    f"**建议动作：** {escape_markdown(item['recommended_action'])}\n"
+                    f"**怎么选**　{escape_markdown(item['pm_judgement'])}\n"
+                    f"**变化**　{escape_markdown(item['capability_change'])}\n"
+                    f"**怎么试**　{escape_markdown(item['recommended_action'])}\n"
+                    f"{escape_markdown(model)} · {item['published_at'][:10]} · "
                     f"[查看官方来源]({item['url']}){evidence_links(item)}"
                 ),
             }
         )
     if items:
-        briefing.append_comparison(elements, briefing.load_comparison(log))
+        briefing.append_comparison(elements, log, checked_at.date(), realtime=True)
     elements.extend(
         [
             {"tag": "hr"},
