@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T08:05:20.296543+00:00",
+  "updated_at": "2026-12-15T09:11:47.556881+00:00",
   "seen": [
     {
       "url": "https://github.com/PixVerseAI/cli/releases/tag/v1.4.21",
@@ -1578,6 +1578,30 @@
       },
       "title_key": "alibabasnewvideomodelcangenerateupto50longeroutputs",
       "reported_at": "2026-12-15T08:05:20.296543+00:00"
+    },
+    {
+      "event_id": "deepseek-v4-1-flash-1214-update",
+      "kind": "update",
+      "importance": "A",
+      "model_or_product": "DeepSeek-V4.1-Flash-1214",
+      "version": "",
+      "platform": "DeepSeek",
+      "type": "text",
+      "title": "DeepSeek-V4.1-Flash-1214 上线｜长任务和电脑操作提速",
+      "original_title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
+      "url": "https://api-docs.deepseek.com/news/news261214/",
+      "published_at": "2026-12-14T00:00:00+08:00",
+      "capability_change": "12 月 14 日已在网页、App 和 API 上线，deepseek-flash 自动切换到新版本，调用方式和价格不变；通过并行工具调用减少长任务等待，并强化电脑操作能力。",
+      "evaluation_basis": "厂商自测 Terminal Bench 4.1 为 61.1、OSWorld V2.1 为 83.3；后者仅用 82 个离线任务，另有私有测试集。暂无可靠独立评测，也没有中文小说同条件数据。",
+      "pm_judgement": "相对 Gemini 4 Carbon High，尚无同口径小说测试；DeepSeek 更值得先试批量改稿和工作流执行，人物、对白与伏笔稳定性没验证，暂不替换基线。",
+      "recommended_action": "用同一部长篇做大纲、三章续写和跨章改稿，对比人物设定遗漏、时间线矛盾、伏笔回收、返工次数和单位合格章节成本，再决定是否接入。",
+      "evidence_links": {
+        "官方公告": "https://api-docs.deepseek.com/news/news261214/",
+        "官方变更记录": "https://api-docs.deepseek.com/updates/?release=deepseek-coder",
+        "官方模型权重": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      },
+      "title_key": "deepseekv41flash1214moreautonomylesseffort",
+      "reported_at": "2026-12-15T09:11:47.556881+00:00"
     }
   ]
 }
