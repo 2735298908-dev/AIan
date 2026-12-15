@@ -1,37 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T20:59:55.275061+00:00",
+  "updated_at": "2026-12-15T05:17:45.474706+00:00",
   "seen": [
-    {
-      "url": "https://runway.com/news/company-news/praxis-1-is-now-available",
-      "title_key": "runwaynewspraxis1isnowavailable",
-      "seen_at": "2026-11-11T22:03:07.799970+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade",
-      "title_key": "googlesearchgetsamajorupgradewithgemini4hydrogen",
-      "seen_at": "2026-11-12T20:03:14.221287+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen",
-      "title_key": "introducinggemini4hydrogen",
-      "seen_at": "2026-11-12T20:03:14.221287+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://openai.com/index/introducing-gpt-5-2",
-      "title_key": "officialmodelpageupdatedintroducinggpt52",
-      "seen_at": "2026-11-13T01:10:09.886062+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://openai.com/index/introducing-chatgpt-wallet",
-      "title_key": "introducingchatgptwallet",
-      "seen_at": "2026-11-13T16:30:57.396529+00:00",
-      "rule_version": 3
-    },
     {
       "url": "https://github.com/PixVerseAI/cli/releases/tag/v1.4.21",
       "title_key": "v1421",
@@ -373,27 +343,21 @@
       "title_key": "introducinggpt63astra",
       "seen_at": "2026-12-11T20:59:55.275061+00:00",
       "rule_version": 3
+    },
+    {
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "title_key": "isinsurancetheanswer",
+      "seen_at": "2026-12-15T05:17:45.474706+00:00",
+      "rule_version": 3
+    },
+    {
+      "url": "https://openai.com/index/introducing-the-codex-app",
+      "title_key": "introducingthecodexapp",
+      "seen_at": "2026-12-15T05:17:45.474706+00:00",
+      "rule_version": 3
     }
   ],
   "notifications": [
-    {
-      "importance": "A",
-      "title": "sora API 接入能力升级",
-      "model_or_product": "sora",
-      "version": "",
-      "capability_change": "官方升级了 sora，重点涉及API 接入。",
-      "type": "全球大模型",
-      "pm_judgement": "该更新可能影响 AI 产品的能力边界、模型选型或成本。",
-      "evaluation_basis": "待实测",
-      "evaluation_strengths": "待实测：暂不下优点结论，重点验证官方所述核心能力是否稳定。",
-      "evaluation_weaknesses": "待实测：重点验证边界场景、提示词遵循、稳定性、时延与成本。",
-      "recommended_action": "建议阅读官方原文，并结合业务场景完成小样本评测。",
-      "platform": "OpenAI Product Updates",
-      "url": "https://openai.com/index/sora-2",
-      "published_at": "2026-08-15T06:06:35.811000+08:00",
-      "original_title": "Official model page updated: sora 2",
-      "reported_at": "2026-08-14T22:43:28.776376+00:00"
-    },
     {
       "importance": "A",
       "title": "sora API 接入能力升级",
