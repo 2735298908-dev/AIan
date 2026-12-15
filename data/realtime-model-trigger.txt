@@ -2,6 +2,29 @@
   "schema": 1,
   "events": [
     {
+      "id": "kuaishou-kling-4-5-preview-release",
+      "kind": "release",
+      "level": "A",
+      "category": "video",
+      "verified": true,
+      "vendor": "快手可灵",
+      "model": "Kling 4.5 Preview",
+      "date": "2026-12-14",
+      "original_title": "Kling 4.5 Preview is Now Live! Subscribers Get Early Access",
+      "title": "Kling 4.5 Preview 开放会员预览｜45 秒视频与样片模式",
+      "official": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+      "change": "12 月 14 日开放会员预览，部分企业客户和开发者可用 API，并支持 MCP 与 CLI。单次最长 45 秒，原生生成对白、音乐和音效，可先做 480p 样片再输出 1080p。",
+      "evidence": "官方仅提供能力说明，暂无 Artificial Analysis 同榜数据。抖音创作者 Ula优菈公开了一个首帧生成 45 秒的单样本，但没有同条件竞品和重复测试，不能判断换脸、动作变形与稳定性；公众号和小红书本轮未读到可核验原帖。",
+      "vs_baseline": "相对 Seedance 2.0 标准版，可灵把单次叙事拉到 45 秒并加入原生对白与样片流程，但仍是预览版，长镜头换脸和动作稳定性尚未独立验证，先试不替换。",
+      "action": "用同一组三镜头对白脚本各跑 5 次，统计角色换脸、口型错位、动作变形、可用秒数与单位可用成本；会员可先试拍，自动化接入先确认 API 权限。",
+      "links": {
+        "官方公告": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+        "API规格": "https://open.higgsfield.ai/models/kling-video/v4.5-preview/text-to-video/playground",
+        "公开样片": "https://higgsfield.ai/kling/4-5",
+        "抖音实测": "https://www.douyin.com/video/7719393792293473545"
+      }
+    },
+    {
       "id": "deepseek-v4-1-flash-1214-update",
       "kind": "update",
       "level": "A",
@@ -67,11 +90,13 @@
     },
     "video": {
       "date": "2026-12-15",
-      "scores": "带声文生视频 / 图生视频，基线 1135 / 1139。PixVerse V7 为 +74 / +47，HappyWan 为 +62 / +47，Seedance 2.5 为 +16 / +19，可灵 4.0 为 +8 / −2。",
-      "application": "剧集先试 PixVerse V7 和 HappyWan。两款的图生视频评分都高于 Seedance 2.0。少儿和动漫先看角色动起来会不会变形，再决定换不换。",
+      "scores": "带声文生视频 / 图生视频，基线 Seedance 2.0 标准版 1135 / 1139。PixVerse V7 为 +74 / +47，HappyWan 为 +62 / +47。Kling 4.5 Preview 暂无 Artificial Analysis 同榜数据；Higgsfield 公开票选分数持续变化，待稳定快照复核。",
+      "application": "剧集先试 Kling 4.5 Preview 的 45 秒对白和运镜；它仍是预览版，换脸、动作变形和可用秒数还没验证，Seedance 2.0 暂保留。",
       "links": {
         "文生视频": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-        "图生视频": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+        "图生视频": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
+        "可灵4.5公告": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+        "API规格": "https://open.higgsfield.ai/models/kling-video/v4.5-preview/text-to-video/playground"
       }
     }
   }
