@@ -149,6 +149,13 @@
       "platform": "Midjourney",
       "category": "多模态与图像",
       "kind": "midjourney_versions",
+      "article_api": "https://docs.midjourney.com/api/v2/help_center/en-us/articles/32199405667853.json",
+      "verified_release": {
+        "version": "V9",
+        "date": "2026-12-09",
+        "url": "https://www.midjourney.com/updates/version-9",
+        "excerpt": "V9 released as the default version on December 9, 2026."
+      },
       "source_type": "official_page_list",
       "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
     },

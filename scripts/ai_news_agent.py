@@ -713,7 +713,28 @@ def parse_pixverse_news(source: dict[str, Any], start: datetime, end: datetime) 
 
 def parse_midjourney_versions(source: dict[str, Any], start: datetime, end: datetime) -> list[NewsItem]:
     """Read dated release statements and their official links from the version guide."""
-    page = fetch_bytes(source["url"]).decode("utf-8", errors="replace")
+    try:
+        article = json.loads(fetch_bytes(source["article_api"]))["article"]
+        if article["html_url"] != source["url"] or article.get("draft") or not article.get("body"):
+            raise ValueError("版本文档不匹配")
+        page = article["body"]
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        log(f"Midjourney 文档 API 暂不可用，读取公开页面：{exc}")
+        try:
+            page = fetch_bytes(source["url"]).decode("utf-8", errors="replace")
+        except OSError as page_error:
+            record = source.get("verified_release")
+            if not record:
+                raise
+            log(f"Midjourney 在线文档读取失败，仅核对已验证的版本记录：{page_error}")
+            published = datetime.combine(date.fromisoformat(record["date"]), dt_time.min, REPORT_TZ)
+            if not within_window(published, start, end):
+                raise
+            return [NewsItem(
+                source["platform"], source["category"], source["source_type"],
+                f"Midjourney {record['version']} released", normalize_url(record["url"]),
+                published.isoformat(), "Image generation model. " + record["excerpt"],
+            )]
     items = []
     found_date = False
     for section in re.split(r"<h2\b[^>]*>", page, flags=re.I)[1:]:

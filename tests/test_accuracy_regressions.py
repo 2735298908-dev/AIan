@@ -135,3 +135,23 @@ class AccuracyRegressionTests(unittest.TestCase):
             rows = [{"original_title": key, "url": "https://example.org/" + key} for key in "ab"]
             self.assertEqual(a.unreported_daily_items(rows), rows[1:])
             self.assertEqual(len(rows), 2)
+
+    def test_midjourney_api_and_reviewed_fallback_use_same_identity(self):
+        import json
+        source = next(s for s in a.load_sources() if s["kind"] == "midjourney_versions")
+        day = self.start - timedelta(days=2)
+        article = {"html_url": source["url"], "body": (
+            '<h2>V9</h2><p>V9 released as the default version on December 9, 2026.</p>'
+            '<a href="https://www.midjourney.com/updates/version-9/">Version 9</a>')}
+        with patch.object(a, "fetch_bytes", return_value=json.dumps({"article": article}).encode()) as read:
+            [live] = a.collect_source(source, day, self.start)
+            read.assert_called_once_with(source["article_api"])
+        with patch.object(a, "fetch_bytes", side_effect=OSError("unavailable")):
+            [cached] = a.collect_source(source, day, self.start)
+            with self.assertRaises(OSError):
+                a.collect_source(source, self.start, self.start + timedelta(days=1))
+        self.assertEqual((live.url, live.published_at), (cached.url, cached.published_at))
+        self.assertEqual(a.analyze([cached], day.date())[0]["model_or_product"], "Midjourney V9")
+        history = rt.empty_history()
+        history["notifications"].append({"url": cached.url})
+        self.assertFalse(rt.new_candidates([live], history))
