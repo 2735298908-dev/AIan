@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T07:37:15.575302+00:00",
+  "updated_at": "2026-12-15T07:40:39.074073+00:00",
   "seen": [
     {
       "url": "https://github.com/PixVerseAI/cli/releases/tag/v1.4.21",
@@ -414,6 +414,12 @@
       "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
       "title_key": "introducingpixversev7",
       "seen_at": "2026-12-15T07:37:15.575302+00:00",
+      "rule_version": 4
+    },
+    {
+      "url": "https://www.midjourney.com/updates/version-9",
+      "title_key": "midjourneyv9released",
+      "seen_at": "2026-12-15T07:40:39.074073+00:00",
       "rule_version": 4
     }
   ],
@@ -1526,6 +1532,28 @@
       },
       "title_key": "introducinggpt63astra",
       "reported_at": "2026-12-15T07:37:15.575302+00:00"
+    },
+    {
+      "importance": "A",
+      "title": "Midjourney V9 成为默认图像模型",
+      "model_or_product": "Midjourney V9",
+      "version": "",
+      "capability_change": "官方称，提示词长度上限可达 V8.2 的四倍，长段文字渲染和细节表现有所改善。新增 Thinking 模式，图片可放大至 4096 像素。",
+      "type": "多模态与图像",
+      "pm_judgement": "值得试做带文字的广告海报。编辑 V9 图片仍用 V8.2 编辑模型，局部修改后要复核产品细节。",
+      "evaluation_basis": "暂无可靠独立评测。提示词上限和放大能力来自官方文档。",
+      "evaluation_strengths": "待实测：暂不下优点结论，重点验证官方所述核心能力是否稳定。",
+      "evaluation_weaknesses": "待实测：重点验证边界场景、提示词遵循、稳定性、时延与成本。",
+      "recommended_action": "用同一组包装图和文案对比两版的错字率、商标保真度和局部修改效果，再决定是否切换。",
+      "platform": "Midjourney",
+      "url": "https://www.midjourney.com/updates/version-9",
+      "published_at": "2026-12-09T00:00:00+08:00",
+      "original_title": "Midjourney V9 released",
+      "evidence_links": {
+        "版本说明": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+      },
+      "title_key": "midjourneyv9released",
+      "reported_at": "2026-12-15T07:40:39.074073+00:00"
     }
   ]
 }
