@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T09:11:47.556881+00:00",
+  "updated_at": "2026-12-15T10:11:08.307598+00:00",
   "seen": [
     {
       "url": "https://github.com/PixVerseAI/cli/releases/tag/v1.4.21",
@@ -1602,6 +1602,31 @@
       },
       "title_key": "deepseekv41flash1214moreautonomylesseffort",
       "reported_at": "2026-12-15T09:11:47.556881+00:00"
+    },
+    {
+      "event_id": "kuaishou-kling-4-5-preview-release",
+      "kind": "release",
+      "importance": "A",
+      "model_or_product": "Kling 4.5 Preview",
+      "version": "",
+      "platform": "快手可灵",
+      "type": "video",
+      "title": "Kling 4.5 Preview 开放会员预览｜45 秒视频与样片模式",
+      "original_title": "Kling 4.5 Preview is Now Live! Subscribers Get Early Access",
+      "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+      "published_at": "2026-12-14T00:00:00+08:00",
+      "capability_change": "12 月 14 日开放会员预览，部分企业客户和开发者可用 API，并支持 MCP 与 CLI。单次最长 45 秒，原生生成对白、音乐和音效，可先做 480p 样片再输出 1080p。",
+      "evaluation_basis": "官方仅提供能力说明，暂无 Artificial Analysis 同榜数据。抖音创作者 Ula优菈公开了一个首帧生成 45 秒的单样本，但没有同条件竞品和重复测试，不能判断换脸、动作变形与稳定性；公众号和小红书本轮未读到可核验原帖。",
+      "pm_judgement": "相对 Seedance 2.0 标准版，可灵把单次叙事拉到 45 秒并加入原生对白与样片流程，但仍是预览版，长镜头换脸和动作稳定性尚未独立验证，先试不替换。",
+      "recommended_action": "用同一组三镜头对白脚本各跑 5 次，统计角色换脸、口型错位、动作变形、可用秒数与单位可用成本；会员可先试拍，自动化接入先确认 API 权限。",
+      "evidence_links": {
+        "官方公告": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+        "API规格": "https://open.higgsfield.ai/models/kling-video/v4.5-preview/text-to-video/playground",
+        "公开样片": "https://higgsfield.ai/kling/4-5",
+        "抖音实测": "https://www.douyin.com/video/7719393792293473545"
+      },
+      "title_key": "kling45previewisnowlivesubscribersgetearlyaccess",
+      "reported_at": "2026-12-15T10:11:08.307598+00:00"
     }
   ]
 }
