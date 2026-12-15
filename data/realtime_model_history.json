@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T07:40:39.074073+00:00",
+  "updated_at": "2026-12-15T08:05:20.296543+00:00",
   "seen": [
     {
       "url": "https://github.com/PixVerseAI/cli/releases/tag/v1.4.21",
@@ -1554,6 +1554,30 @@
       },
       "title_key": "midjourneyv9released",
       "reported_at": "2026-12-15T07:40:39.074073+00:00"
+    },
+    {
+      "event_id": "alibaba-happywan-release",
+      "kind": "release",
+      "importance": "A",
+      "model_or_product": "HappyWan",
+      "version": "",
+      "platform": "阿里云",
+      "type": "video",
+      "title": "HappyWan 补报｜多镜头短剧可试用 45 秒单次生成和分段修改",
+      "original_title": "Alibaba's New Video Model Can Generate Up to 50% Longer Outputs",
+      "url": "https://www.alibabacloud.com/blog/alibabas-new-video-model-can-generate-up-to-50%25-longer-outputs_603855",
+      "published_at": "2026-12-08T00:00:00+08:00",
+      "capability_change": "12 月 8 日在阿里云 Model Studio 上线。12 月 15 日官方详解单次最多 45 秒、1080p、24 帧，可按时间段修改，最多参考 50 张图片、10 段视频和 10 段音频。",
+      "evaluation_basis": "Artificial Analysis 人工偏好榜中，HappyWan 文生视频 1197±14（4154 个样本），图生视频 1186±16（3481 个样本）。未单独验证 45 秒角色一致性。",
+      "pm_judgement": "相比 Seedance 2.0，文生视频高 62 分，图生视频高 47 分。值得试做多镜头对白戏，暂时保留现有生产方案。",
+      "recommended_action": "给两款模型同一组角色图和三镜头脚本。只改中间一句对白，检查前后镜头是否换脸、服装是否变化，再按合格秒数核算成本。",
+      "evidence_links": {
+        "官方规格": "https://www.alibabacloud.com/blog/from-brief-to-final-cut-happywan-is-now-available_603885",
+        "文生视频评测": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+        "图生视频评测": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+      },
+      "title_key": "alibabasnewvideomodelcangenerateupto50longeroutputs",
+      "reported_at": "2026-12-15T08:05:20.296543+00:00"
     }
   ]
 }
