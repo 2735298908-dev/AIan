@@ -1,0 +1,38 @@
+{
+  "https://www.midjourney.com/updates/version-9": {
+    "date": "2026-12-09",
+    "title": "Midjourney V9 成为默认图像模型",
+    "capability_change": "官方称，提示词长度上限可达 V8.2 的四倍，长段文字渲染和细节表现有所改善。新增 Thinking 模式，图片可放大至 4096 像素。",
+    "pm_judgement": "值得试做带文字的广告海报。编辑 V9 图片仍用 V8.2 编辑模型，局部修改后要复核产品细节。",
+    "recommended_action": "用同一组包装图和文案对比两版的错字率、商标保真度和局部修改效果，再决定是否切换。",
+    "evaluation_basis": "暂无可靠独立评测。提示词上限和放大能力来自官方文档。",
+    "links": {
+      "版本说明": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+    }
+  },
+  "https://openai.com/index/introducing-gpt-6-3-astra": {
+    "date": "2026-12-12",
+    "title": "GPT-6.3 Astra 开始推送，支持音视频联合理解",
+    "capability_change": "据 OpenAI 公告，模型能直接分析语气、背景声和连续画面，判断声音与动作是否同步。ChatGPT 和 Codex 逐步开放，开发者可通过 Responses API 和 Agents API 接入。",
+    "pm_judgement": "可试做广告粗剪质检，检测对白抢拍、配乐盖住人声等转写稿难以暴露的问题。",
+    "recommended_action": "选一批已人工标注的短片，对比直接上传视频和抽帧加转写两种方案，记录漏检率、误报率与单片成本。",
+    "evaluation_basis": "Artificial Analysis 的 MMMU-Pro 视觉推理成绩为 88%（Max），6.2 Astra 为 89%。该测试未衡量音画同步，不能据此判断视频质检效果。",
+    "links": {
+      "6.3 评测": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+      "6.2 对照": "https://artificialanalysis.ai/models/gpt-6-2-astra"
+    }
+  },
+  "https://pixverse.ai/en/blog/pixverse-unveils-v7": {
+    "date": "2026-12-15",
+    "title": "PixVerse V7 上线，单次生成带声音的视频最长 60 秒（测试功能）",
+    "capability_change": "文生视频 API 从 V6 Max 的最长 15 秒、1080p 提升到最长 60 秒、最高 2K。提示词可按 0.1 秒标注动作与音效时间，实际同步精度仍需实测。",
+    "evaluation_basis": "Artificial Analysis 人工偏好榜上，V7 文生视频 Elo 1209±13（5755 个样本），V6 Max 为 1042±13。图生视频 V7 与 HappyWan 同为 1186。偏好分不能代表商品保真率。",
+    "pm_judgement": "优先试用在配乐卡点、多镜头广告样片。图生视频可与 HappyWan 同片对比，暂不直接替换生产流程。",
+    "recommended_action": "API 选 v7，先用同一张商品图和脚本生成 15 秒与 60 秒两版，检查商标变形、跨镜头一致性、音画偏移及每条可用成片成本。",
+    "links": {
+      "API 文档": "https://docs.platform.pixverse.ai/text-to-video-13016634e0",
+      "文生视频评测": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+      "图生视频评测": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+    }
+  }
+}

@@ -18,10 +18,13 @@ from ai_news_agent import (
     NewsItem,
     analyze,
     collect_source,
+    deduplicate,
     duplicate_quality_key,
     escape_markdown,
+    evidence_links,
     is_multimodal_relevant,
     is_model_relevant,
+    load_history,
     load_sources,
     log,
     normalize_url,
@@ -65,7 +68,10 @@ def new_candidates(
     # are reconsidered once when the filter version changes, which prevents a
     # stale strict rule from permanently hiding useful multimodal updates.
     notified_urls = {record.get("url", "") for record in history["notifications"]}
-    notified_titles = {record.get("title_key", "") for record in history["notifications"]}
+    notified_titles = {
+        record.get("title_key") or title_key(record.get("original_title", ""))
+        for record in history["notifications"]
+    }
     current_seen = [
         record for record in history["seen"]
         if record.get("rule_version") == FILTER_RULE_VERSION
@@ -117,10 +123,12 @@ def build_feishu_payload(items: list[dict[str, Any]], checked_at: datetime) -> d
                 "content": (
                     f"**{index}. [{item['importance']}] {escape_markdown(item['title'])}**\n"
                     f"**模型/产品：** {escape_markdown(model)}\n"
+                    f"**事件日期：** {item['published_at'][:10]}（UTC+8）\n"
                     f"**核心变化：** {escape_markdown(item['capability_change'])}\n"
+                    f"**评测与局限：** {escape_markdown(item.get('evaluation_basis') or '待实测')}\n"
                     f"**PM 判断：** {escape_markdown(item['pm_judgement'])}\n"
                     f"**建议动作：** {escape_markdown(item['recommended_action'])}\n"
-                    f"[查看官方来源]({item['url']}) · {escape_markdown(item['platform'])}"
+                    f"[查看官方来源]({item['url']}){evidence_links(item)}"
                 ),
             }
         )
@@ -191,7 +199,7 @@ def update_history(
         for item in evaluated
     )
     retained_notifications.extend(
-        {**item, "reported_at": seen_at}
+        {**item, "title_key": title_key(item["original_title"]), "reported_at": seen_at}
         for item in selected
     )
     history.update(
@@ -228,7 +236,7 @@ def save_report(history: dict[str, Any], report_day: str) -> Path | None:
     lines = [
         f"# AI 产品与模型实时动态｜{report_day}",
         "",
-        "仅记录已实时推送至飞书的 S/A 级重大更新；完整信息仍会进入次日 9 点日报。",
+        "仅记录飞书已确认接收的 S/A 级动态。补发内容保留原事件日期。",
         "",
     ]
     for index, item in enumerate(items, 1):
@@ -238,10 +246,12 @@ def save_report(history: dict[str, Any], report_day: str) -> Path | None:
                 "",
                 f"- 模型/产品：{item['model_or_product']}"
                 + (f"（{item['version']}）" if item.get("version") else ""),
+                f"- 事件日期：{item['published_at'][:10]}（UTC+8）",
                 f"- 核心变化：{item['capability_change']}",
+                f"- 评测与局限：{item.get('evaluation_basis') or '待实测'}",
                 f"- PM 判断：{item['pm_judgement']}",
                 f"- 建议动作：{item['recommended_action']}",
-                f"- 官方来源：{item['url']}",
+                f"- 官方来源：{item['url']}{evidence_links(item)}",
                 "",
             ]
         )
@@ -283,7 +293,7 @@ def main() -> int:
 
     candidates = [
         item
-        for item in new_candidates(collected, history)
+        for item in new_candidates(deduplicate(collected, load_history()), history)
         if is_model_relevant(item)
     ][:MAX_CANDIDATES]
     log(
@@ -293,8 +303,7 @@ def main() -> int:
     if not candidates:
         return 0
 
-    # Reuse the daily analyzer so the conservative keyword fallback remains
-    # available when GitHub Models is temporarily unavailable.
+    # Apply the same local ranking and verified summaries as the daily report.
     selected = analyze(candidates, now.date())
     sources_by_url = {normalize_url(item.url): item for item in candidates}
     selected = [
@@ -310,6 +319,7 @@ def main() -> int:
     ]
 
     if selected:
+        selected.sort(key=lambda item: item["published_at"], reverse=True)
         send_feishu(build_feishu_payload(selected, now))
     else:
         log("新增候选未达到实时 S/A 级门槛，不推送飞书")

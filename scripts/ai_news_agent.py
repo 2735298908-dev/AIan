@@ -40,7 +40,7 @@ BROWSER_USER_AGENT = (
 REQUEST_TIMEOUT = int(os.getenv("REQUEST_TIMEOUT", "20"))
 MAX_CANDIDATES = int(os.getenv("MAX_CANDIDATES", "60"))
 MAX_REPORT_ITEMS = int(os.getenv("MAX_REPORT_ITEMS", "10"))
-FILTER_RULE_VERSION = 3
+FILTER_RULE_VERSION = 4
 
 S_KEYWORDS = (
     "flagship model", "frontier model", "foundation model", "reasoning model",
@@ -162,7 +162,7 @@ GITHUB_RELEASE_MATERIAL_KEYWORDS = (
 MODEL_NAME_PATTERN = re.compile(
     r"\b(?:(?:gpt[\s._-]*(?:live|imagegen)(?:[\s._-]*\d[\w.-]*)?)|(?:sora|dall-e)|"
     r"(?:gpt|claude|gemini|llama|mistral|qwen|glm|deepseek|kimi|minimax|"
-    r"flux|midjourney|seedance|veo|kling|wan|ray)[\s._-]*"
+    r"flux|midjourney|pixverse|seedance|veo|kling|wan|ray)[\s._-]*"
     r"(?:[a-z]+[\s._-]*)?\d[\w.-]*)\b",
     flags=re.I,
 )
@@ -196,6 +196,13 @@ class NewsItem:
     url: str
     published_at: str
     description: str
+
+    def __post_init__(self) -> None:
+        # Non-breaking hyphens in publisher copy must match the same model ID.
+        for field in ("title", "description"):
+            text = getattr(self, field)
+            normalized = re.sub(r"(?<=\w)[‐‑‒–−﹣－](?=\w)", "-", text)
+            object.__setattr__(self, field, normalized)
 
 
 class PageMetadataParser(HTMLParser):
@@ -390,7 +397,10 @@ def parse_feed(source: dict[str, Any], start: datetime, end: datetime) -> list[N
     for node in nodes:
         title = clean_text(first_text(node, ("title",)), 300)
         url = normalize_url(entry_link(node))
-        published_raw = first_text(node, ("published", "pubdate", "updated", "date", "modified"))
+        # Atom often lists <updated> before <published>. XML order isn't priority.
+        published_raw = first_text(node, ("published", "pubdate")) or first_text(node, ("date",))
+        if not published_raw and source.get("source_type") == "official_github_release":
+            published_raw = first_text(node, ("updated",))
         published = parse_datetime(published_raw)
         if not title or not url or published is None or not within_window(published, start, end):
             continue
@@ -441,12 +451,16 @@ def page_metadata(url: str) -> tuple[str, str, datetime | None]:
         or parser.meta.get("description")
         or ""
     )
+    # OpenAI's generic <time> elements belong to related posts, not the article.
+    is_openai = urllib.parse.urlsplit(url).hostname in {"openai.com", "www.openai.com"}
+    hero = re.search(r'data-article-hero-copy-region="meta"[^>]*>\s*<p[^>]*>([^<]+)</p>', raw_text)
     published_raw = (
         parser.meta.get("article:published_time")
         or parser.meta.get("date")
         or parser.meta.get("datepublished")
         or parser.json_ld_published
-        or (parser.time_values[0] if parser.time_values else "")
+        or (hero.group(1) if hero else "")
+        or (parser.time_values[0] if not is_openai and parser.time_values else "")
         or ""
     )
     if not published_raw:
@@ -460,7 +474,7 @@ def page_metadata(url: str) -> tuple[str, str, datetime | None]:
         )
         if state_match:
             published_raw = state_match.group(1)
-    if not published_raw:
+    if not published_raw and not is_openai:
         # Final fallback for official article templates that print the date near
         # the heading but omit machine-readable publication metadata.
         visible = re.sub(r"<script\b[^>]*>.*?</script>", " ", raw_text, flags=re.I | re.S)
@@ -495,7 +509,7 @@ def page_metadata(url: str) -> tuple[str, str, datetime | None]:
     visible = re.sub(r"<style\b[^>]*>.*?</style>", " ", visible, flags=re.I | re.S)
     visible = clean_text(visible, 6000)
     update_match = re.search(
-        r"\bUpdate\s+((?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|"
+        r"\bUpdate\s+(?:on\s+)?((?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|"
         r"Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|"
         r"Nov(?:ember)?|Dec(?:ember)?)\s+\d{1,2},\s+\d{4})\s*:\s*(.{1,1200})",
         visible,
@@ -503,9 +517,9 @@ def page_metadata(url: str) -> tuple[str, str, datetime | None]:
     )
     if update_match:
         updated = parse_datetime(update_match.group(1))
-        if updated is not None and (published is None or updated > published):
+        if updated is not None and (published is None or updated >= published):
             published = updated
-            description = clean_text(update_match.group(2), 700)
+            description = "Update: " + clean_text(update_match.group(2), 700)
     return clean_text(title, 300), clean_text(description, 700), published
 
 
@@ -664,7 +678,76 @@ def parse_embedded_article_list(
     return items
 
 
+def parse_pixverse_news(source: dict[str, Any], start: datetime, end: datetime) -> list[NewsItem]:
+    """Only accept dated model announcements from the official newsroom."""
+    page = fetch_bytes(source["url"]).decode("utf-8", errors="replace")
+    cards = re.findall(
+        r'<a\b[^>]*href="((?:https://pixverse\.ai)?/en/blog/[\w-]+/?)"[^>]*>(.*?)</a>',
+        page, re.I | re.S,
+    )
+    if not cards:
+        raise ValueError("未找到 PixVerse 官方新闻列表")
+    items = []
+    for url, card in cards:
+        date_match = re.search(r"<p[^>]*>([^<]+)</p>", card, re.I)
+        title_match = re.search(r"<h3[^>]*>(.*?)</h3>", card, re.I | re.S)
+        if not date_match or not title_match:
+            continue
+        published = parse_datetime(date_match[1].replace(".", ""))
+        if published is None or not within_window(published, start, end):
+            continue
+        title = clean_text(title_match[1], 300)
+        launch = re.match(
+            r"PixVerse (?:unveils|introduces|launches|releases) (?:PixVerse )?([A-Z]\d+(?:\.\d+)*)\b",
+            title, re.I,
+        )
+        if not launch or "video" not in title.lower():
+            continue
+        items.append(NewsItem(
+            source["platform"], source["category"], source["source_type"],
+            f"Introducing PixVerse {launch[1]}", normalize_url(urllib.parse.urljoin(source["url"], url)),
+            published.astimezone(REPORT_TZ).isoformat(), title,
+        ))
+    return items
+
+
+def parse_midjourney_versions(source: dict[str, Any], start: datetime, end: datetime) -> list[NewsItem]:
+    """Read dated release statements and their official links from the version guide."""
+    page = fetch_bytes(source["url"]).decode("utf-8", errors="replace")
+    items = []
+    found_date = False
+    for section in re.split(r"<h2\b[^>]*>", page, flags=re.I)[1:]:
+        text = clean_text(section)
+        release = re.match(
+            r"(V\d+(?:\.\d+)*) \1 (?:was )?released (?:as the default version )?on "
+            r"([A-Za-z]+ \d{1,2}, \d{4})", text, re.I,
+        )
+        if not release:
+            continue
+        published = parse_datetime(release.group(2))
+        if published is None:
+            continue
+        found_date = True
+        if not within_window(published, start, end):
+            continue
+        link = re.search(r'href="(https://www\.midjourney\.com/updates/[\w.-]+/?)"', section)
+        if not link:
+            raise ValueError(f"未找到 {release.group(1)} 的官方更新链接")
+        items.append(NewsItem(
+            source["platform"], source["category"], source["source_type"],
+            f"Midjourney {release.group(1)} released", normalize_url(link.group(1)),
+            published.astimezone(REPORT_TZ).isoformat(), "Image generation model. " + text,
+        ))
+    if not found_date:
+        raise ValueError("未找到 Midjourney 版本发布日期")
+    return items
+
+
 def collect_source(source: dict[str, Any], start: datetime, end: datetime) -> list[NewsItem]:
+    if source["kind"] == "pixverse_news":
+        return parse_pixverse_news(source, start, end)
+    if source["kind"] == "midjourney_versions":
+        return parse_midjourney_versions(source, start, end)
     if source["kind"] == "feed":
         return parse_feed(source, start, end)
     if source["kind"] == "sitemap":
@@ -767,6 +850,10 @@ def is_major_model_release(item: NewsItem) -> bool:
     if item.source_type not in {"official_feed", "official_sitemap", "official_page_list"}:
         return False
     text = f"{item.title} {item.description}".lower()
+    if item.description.startswith("Update: ") or re.search(
+        r"\b(?:preview(?:ing)?|early access|closed beta)\b|内测|预览", text
+    ):
+        return False
     if not MODEL_NAME_PATTERN.search(item.title.lower()):
         return False
     if item.platform == "OpenAI Product Updates" and item.source_type == "official_sitemap":
@@ -825,6 +912,10 @@ def candidate_rank(item: NewsItem) -> tuple[int, int, str]:
 
 
 def is_model_relevant(item: NewsItem) -> bool:
+    # A lastmod timestamp is a discovery hint, never evidence of publication.
+    # Exclude before recording "seen" so a later readable source can qualify.
+    if is_sitemap_fallback(item):
+        return False
     text = f"{item.title} {item.description}".lower()
     title = item.title.lower()
     has_scope_term = any(keyword in text for keyword in PRODUCT_RELEVANCE_KEYWORDS)
@@ -1024,11 +1115,19 @@ def infer_update_action(item: NewsItem) -> str:
         return "价格调整"
     if any(keyword in text for keyword in ("open weights", "open-weight")):
         return "开放权重"
+    if re.search(r"\b(?:preview(?:ing)?|early access|closed beta)\b|预览|内测", text):
+        return "预览"
+    if item.description.startswith("Update: "):
+        return "公告更新"
+    if item.source_type == "official_sitemap" and item.platform == "OpenAI Product Updates":
+        return "公告更新"
     if any(keyword in text for keyword in ("general availability", "now available", "api access")):
         return "开放使用"
     if any(keyword in text for keyword in ("upgrade", "updated", "adds", "added", "support")):
         return "能力升级"
-    return "正式发布"
+    if re.search(r"^(?:introducing|announcing|launching)\b|正式发布", item.title, re.I):
+        return "正式发布"
+    return "公告更新"
 
 
 def extract_localized_metrics(item: NewsItem) -> list[str]:
@@ -1062,7 +1161,7 @@ def localize_fallback_copy(item: NewsItem) -> tuple[str, str, str]:
     capabilities = localized_capabilities(item)
     metrics = extract_localized_metrics(item)
 
-    if contains_chinese(item.title):
+    if contains_chinese(item.title) and not item.description.startswith("Update: "):
         title = clean_text(item.title, 160)
     elif capabilities and capabilities[0] not in {"价格与成本", "开放权重"}:
         title = f"{product} {capabilities[0]}{action}"
@@ -1073,15 +1172,17 @@ def localize_fallback_copy(item: NewsItem) -> tuple[str, str, str]:
         change = clean_text(item.description, 300)
     else:
         focus = "、".join(capabilities) if capabilities else "模型或产品能力"
-        action_verb = {
-            "正式发布": "正式发布了",
-            "能力升级": "升级了",
-            "价格调整": "调整了",
-            "开放使用": "开放了",
-            "开放权重": "开放了",
-            "下线或弃用调整": "调整了",
+        statement = {
+            "预览": f"公布了 {product} 的预览信息",
+            "公告更新": f"更新了 {product} 的相关信息",
+            "正式发布": f"正式发布了 {product}",
+            "能力升级": f"升级了 {product}",
+            "价格调整": f"调整了 {product} 的价格",
+            "开放使用": f"开放了 {product}",
+            "开放权重": f"开放了 {product} 的权重",
+            "下线或弃用调整": f"公布了 {product} 的下线或弃用调整",
         }[action]
-        change = f"官方{action_verb} {product}，重点涉及{focus}。"
+        change = f"官方{statement}，重点涉及{focus}。"
         if metrics:
             change += f"公开信息包含 {'、'.join(metrics)} 等关键参数。"
     return clean_text(title, 160), clean_text(change, 300), product
@@ -1245,18 +1346,14 @@ def fallback_analysis(items: list[NewsItem]) -> list[dict[str, Any]]:
             if score < 8:
                 continue
             importance = "S" if score >= 16 else "A"
-        version_match = re.search(
-            r"\bv?\d+(?:\.\d+){1,3}\b",
-            f"{item.title} {item.description}",
-            flags=re.I,
-        )
         localized_title, localized_change, product_name = localize_fallback_copy(item)
+        version_match = re.search(r"\bv?\d+(?:\.\d+){1,3}\b", item.title, re.I)
         pm_judgement = (
             "这是代际旗舰模型更新，可能直接改变复杂 Agent、计算机操作和专业工作流的模型选型。"
             if generational_release
             else (
                 "这是重要模型正式发布，可能影响模型选型、Agent 工作流及接入成本。"
-                if major_release
+                if major_release and infer_update_action(item) == "正式发布"
                 else "该更新可能影响 AI 产品的能力边界、模型选型或成本。"
             )
         )
@@ -1270,7 +1367,7 @@ def fallback_analysis(items: list[NewsItem]) -> list[dict[str, Any]]:
                 "importance": importance,
                 "title": localized_title,
                 "model_or_product": product_name,
-                "version": version_match.group(0) if version_match else "",
+                "version": version_match.group(0) if version_match and version_match.group(0) not in product_name else "",
                 "capability_change": localized_change,
                 "type": item.category,
                 "pm_judgement": pm_judgement,
@@ -1297,11 +1394,30 @@ def analyze(items: list[NewsItem], report_day: date) -> list[dict[str, Any]]:
     # GitHub Models inference was retired on 2026-07-30. Keep the collector
     # self-contained and deterministic instead of calling a permanently gone API.
     log("使用本地规则完成筛选与分级")
-    return fallback_analysis(ranked)
+    selected = fallback_analysis(ranked)
+    # Reviewed notes refine sparse feed copy only after normal ranking and deduplication.
+    notes_path = ROOT / "config" / "verified_notes.json"
+    notes = json.loads(notes_path.read_text(encoding="utf-8")) if notes_path.exists() else {}
+    for row in selected:
+        note = notes.get(normalize_url(row["url"]))
+        if note and note["date"] == row["published_at"][:10]:
+            for key in ("title", "capability_change", "pm_judgement", "recommended_action"):
+                row[key] = note[key]
+            row["evaluation_basis"] = note["evaluation_basis"]
+            row["evidence_links"] = note["links"]
+    return selected
 
 
 def escape_markdown(value: str) -> str:
     return value.replace("\\", "\\\\").replace("[", "\\[").replace("]", "\\]")
+
+
+def evidence_links(item: dict[str, Any]) -> str:
+    return "".join(
+        f" · [{escape_markdown(label)}]({link})"
+        for label, link in item.get("evidence_links", {}).items()
+        if link.startswith("https://")
+    )
 
 
 def escape_table_cell(value: str) -> str:
@@ -1359,7 +1475,7 @@ def build_markdown(report_day: date, items: list[dict[str, Any]]) -> str:
                 f"- 测评优点：{item.get('evaluation_strengths', '待实测')}",
                 f"- 测评不足：{item.get('evaluation_weaknesses', '待实测')}",
                 f"- 建议动作：{item['recommended_action']}",
-                f"- 官方来源：{item['url']}",
+                f"- 官方来源：{item['url']}{evidence_links(item)}",
                 "",
             ]
         )
@@ -1404,7 +1520,7 @@ def build_feishu_payload(report_day: date, items: list[dict[str, Any]]) -> dict[
                         f"**测评优点：** {escape_markdown(item.get('evaluation_strengths', '待实测'))}\n"
                         f"**测评不足：** {escape_markdown(item.get('evaluation_weaknesses', '待实测'))}\n"
                         f"**建议动作：** {escape_markdown(item['recommended_action'])}\n"
-                        f"[查看官方来源]({item['url']}) · {escape_markdown(item['platform'])} · {published}"
+                        f"[查看官方来源]({item['url']}) · {escape_markdown(item['platform'])} · {published}{evidence_links(item)}"
                     ),
                 }
             )
@@ -1452,8 +1568,8 @@ def send_feishu(payload: dict[str, Any]) -> None:
     )
     with urllib.request.urlopen(request, timeout=30) as response:
         result = json.loads(response.read().decode("utf-8"))
-    code = result.get("code", result.get("StatusCode", 0))
-    if code not in {0, "0", None}:
+    code = result.get("code", result.get("StatusCode"))
+    if type(code) not in (int, str) or code not in (0, "0"):
         raise RuntimeError(f"飞书返回失败：{result.get('msg') or result.get('StatusMessage') or code}")
     log("飞书推送成功")
 
@@ -1506,6 +1622,18 @@ def resolve_report_day() -> date:
     return datetime.now(REPORT_TZ).date() - timedelta(days=1)
 
 
+def unreported_daily_items(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Archive the full day, but do not repeat alerts that Feishu already accepted."""
+    path = ROOT / "data" / "realtime_model_history.json"
+    if not path.exists():
+        return items
+    sent = json.loads(path.read_text(encoding="utf-8"))["notifications"]
+    urls = {normalize_url(entry["url"]) for entry in sent}
+    titles = {entry.get("title_key") or title_key(entry.get("original_title", "")) for entry in sent}
+    return [item for item in items if normalize_url(item["url"]) not in urls
+            and title_key(item["original_title"]) not in titles]
+
+
 def main() -> int:
     report_day = resolve_report_day()
     start = datetime.combine(report_day, dt_time.min, REPORT_TZ)
@@ -1536,8 +1664,11 @@ def main() -> int:
     log(f"报告已保存：{report_path.relative_to(ROOT)}")
 
     send_empty = os.getenv("SEND_EMPTY_REPORT", "true").lower() in {"1", "true", "yes"}
-    if selected or send_empty:
-        send_feishu(build_feishu_payload(report_day, selected))
+    pending = unreported_daily_items(selected)
+    if pending or (not selected and send_empty):
+        send_feishu(build_feishu_payload(report_day, pending))
+    elif selected:
+        log("全部条目已由实时提醒发送，仅保留完整日报归档")
     else:
         log("无符合标准的更新，按配置保持静默")
 

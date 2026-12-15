@@ -573,9 +573,8 @@ class AgentTests(unittest.TestCase):
         self.assertIsNotNone(item)
         self.assertIn("could not read", item.description)
         self.assertTrue(agent.is_multimodal_relevant(item))
-        self.assertTrue(agent.is_model_relevant(item))
-        selected = agent.fallback_analysis([item])
-        self.assertEqual(selected[0]["importance"], "A")
+        self.assertFalse(agent.is_model_relevant(item))
+        self.assertEqual(agent.fallback_analysis([item]), [])
 
     def test_protected_non_model_page_does_not_use_sitemap_fallback(self):
         source = {
@@ -635,7 +634,7 @@ class AgentTests(unittest.TestCase):
         self.assertIn("重要模型正式发布", selected[0]["pm_judgement"])
         self.assertIn("网络安全", selected[0]["capability_change"])
 
-    def test_protected_gpt6_canonical_page_is_kept_without_false_s_claim(self):
+    def test_protected_gpt6_page_is_a_lead_not_a_verified_release(self):
         source = {
             "platform": "OpenAI Product Updates",
             "category": "全球大模型",
@@ -648,9 +647,8 @@ class AgentTests(unittest.TestCase):
             datetime(2026, 9, 4, 8, 8, tzinfo=self.tz),
         )
         self.assertIsNotNone(item)
-        selected = agent.fallback_analysis([item])
-        self.assertEqual(selected[0]["importance"], "A")
-        self.assertEqual(selected[0]["model_or_product"], "GPT-6 Astra")
+        self.assertEqual(agent.infer_product_name(item), "GPT-6 Astra")
+        self.assertEqual(agent.fallback_analysis([item]), [])
 
     def test_openai_sitemap_uses_official_feed_metadata_for_gpt6(self):
         source = {

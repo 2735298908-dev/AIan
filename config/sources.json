@@ -148,13 +148,9 @@
     {
       "platform": "Midjourney",
       "category": "多模态与图像",
-      "kind": "sitemap",
-      "source_type": "official_sitemap",
-      "url": "https://updates.midjourney.com/sitemap.xml",
-      "include": [
-        "updates.midjourney.com/"
-      ],
-      "max_pages": 12
+      "kind": "midjourney_versions",
+      "source_type": "official_page_list",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
     },
     {
       "platform": "Luma AI",
@@ -166,6 +162,13 @@
         "/news/"
       ],
       "max_pages": 12
+    },
+    {
+      "platform": "PixVerse",
+      "category": "AIGC视频",
+      "kind": "pixverse_news",
+      "source_type": "official_page_list",
+      "url": "https://pixverse.ai/en/news"
     },
     {
       "platform": "PixVerse",
