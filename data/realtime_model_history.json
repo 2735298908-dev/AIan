@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T06:11:27.585625+00:00",
+  "updated_at": "2026-12-16T09:10:20.501314+00:00",
   "seen": [
     {
       "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin",
@@ -1731,6 +1731,31 @@
       },
       "title_key": "2026火山引擎force原动力大会上海",
       "reported_at": "2026-12-16T06:11:27.585625+00:00"
+    },
+    {
+      "event_id": "bytedance-doubao-seedance-2-6-api-launch",
+      "kind": "update",
+      "importance": "S",
+      "model_or_product": "Dreamina-Seedance-2.6-261215 与 Dreamina-Seedance-2.6-Flash-261215",
+      "version": "",
+      "platform": "字节跳动",
+      "type": "video",
+      "title": "Seedance 2.6 API 开放｜正式模型 ID、规格与价格可查",
+      "original_title": "Dreamina-Seedance-2.6",
+      "url": "https://www.volcengine.com/product/seedance",
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "capability_change": "BytePlus ModelArk 已开放试用、快速接入和 Contents Generations API。标准版支持 720p、1080p、4K，Flash 支持 720p、1080p；两者均支持 4 至 30 秒、每秒 24 帧及多模态参考、编辑与延长。",
+      "evaluation_basis": "官方模型页与价目表确认两个正式模型 ID、端点和按 Token 计费；同条件下标准版价格高于 Seedance 2.0，Flash 接近基线。暂无 Seedance 2.6 的可靠独立质量评测，也没有剧集、少儿、动漫业务样本；三类社媒本轮未读到可核验原帖。",
+      "pm_judgement": "相对 Seedance 2.0 标准版，Seedance 2.6 把单次最长时长从 15 秒提高到 30 秒，旗舰版成本更高且质量增益未独立验证；先试价格更接近基线的 Flash，不直接全量替换。",
+      "recommended_action": "用同一组双人对白、长运镜和动漫打斗各跑 5 次，对比三款模型的换脸、口型、动作变形、闪烁、可用秒数、返工率和单位可用成本，再决定是否迁移。",
+      "evidence_links": {
+        "官方产品": "https://www.volcengine.com/product/seedance",
+        "标准版模型页": "https://ai.byteplus.com/ark/region%3Aap-southeast-1/model/detail?Id=dreamina-seedance-2-6",
+        "Flash模型页": "https://ai.byteplus.com/ark/region%3Aap-southeast-1/model/detail?Id=dreamina-seedance-2-6-flash",
+        "官方价格": "https://ai.byteplus.com/ark/region%3Aap-southeast-1/docs/model-pricing?lang=en"
+      },
+      "title_key": "dreaminaseedance26",
+      "reported_at": "2026-12-16T09:10:20.501314+00:00"
     }
   ]
 }
