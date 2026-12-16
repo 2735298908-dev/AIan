@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T09:10:20.501314+00:00",
+  "updated_at": "2026-12-16T10:10:59.619428+00:00",
   "seen": [
     {
       "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin",
@@ -1756,6 +1756,30 @@
       },
       "title_key": "dreaminaseedance26",
       "reported_at": "2026-12-16T09:10:20.501314+00:00"
+    },
+    {
+      "event_id": "deepseek-v4-1-flash-1214-release",
+      "kind": "release",
+      "importance": "A",
+      "model_or_product": "DeepSeek-V4.1-Flash-1214",
+      "version": "",
+      "platform": "DeepSeek",
+      "type": "text",
+      "title": "DeepSeek V4.1 Flash 1214 上线｜价格不变，小说写作表现有升有降",
+      "original_title": "DeepSeek-V4.1-Flash-1214 Update",
+      "url": "https://api-docs.deepseek.com/updates/?release=deepseek-coder",
+      "published_at": "2026-12-14T00:00:00+08:00",
+      "capability_change": "12 月 14 日正式更新，网页、App 与 deepseek-flash API 已切换到 1214，调用方式和价格不变。官方重点提升并行工具调用、长任务耗时、电脑操作、编程和研究数学能力；并非专门的小说写作升级。",
+      "evaluation_basis": "FeelFish 用 3 个网文案例各跑 1 次；仅 2 例可同条件对比。1214 相对 1017 的裁判分：晋江古言 79 对 77，番茄都市脑洞 62 对 72；悬疑因旧提示词不可比。属于 AI 裁判小样，真人盲评未公开，不能外推长篇稳定性。",
+      "pm_judgement": "相对 Gemini 4 Carbon High，暂无同条件证据证明 DeepSeek 1214 更适合中文小说；它价格低、接入不变，但番茄题材人物与原创性出现回落，先做小样，不替换写作基线。",
+      "recommended_action": "成本敏感的批量大纲和初稿可试 DeepSeek 1214；用乡村、都市脑洞、古言各 10 章，记录人物关系、对白、伏笔、跨章矛盾、返工率和单位合格章节成本，达标后再放量。",
+      "evidence_links": {
+        "官方公告": "https://api-docs.deepseek.com/updates/?release=deepseek-coder",
+        "评测原文": "https://www.feelfish.com/en/eval/reports/model-eval-2026-12-15",
+        "独立评测汇总": "https://miyunel.com/leaderboard/releases/deepseek-v4.1-flash-1214/"
+      },
+      "title_key": "deepseekv41flash1214update",
+      "reported_at": "2026-12-16T10:10:59.619428+00:00"
     }
   ]
 }
