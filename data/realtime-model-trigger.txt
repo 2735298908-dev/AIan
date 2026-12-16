@@ -2,6 +2,29 @@
   "schema": 1,
   "events": [
     {
+      "id": "google-gemini-decision-2-release",
+      "kind": "release",
+      "level": "A",
+      "category": "text",
+      "verified": true,
+      "vendor": "Google",
+      "model": "Gemini Decision 2",
+      "date": "2026-12-15",
+      "original_title": "Gemini Decision 2: A frontier decision model",
+      "title": "Gemini Decision 2 上线｜多模态内容一次评分，API 与企业预览开放",
+      "official": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "change": "12 月 15 日发布。Google AI Studio 的 Decisions API 已可用，Gemini for business 为公开预览；可对文本、图片、音频、视频和 PDF 一次评估最多 1000 个判断题，输入上限 262K，不生成正文。",
+      "evidence": "Artificial Analysis Decision Index v2.1 得分 79，列 34 个模型第 2；每百万任务估算 341 美元，单任务 123 毫秒。该榜测试结构化判断与校准，不代表小说创作；暂无中文小说或剧集业务实测，本轮未读到可核验的公众号、抖音或小红书原帖。",
+      "vs_baseline": "相对 Gemini 4 Carbon High，它不会生成小说正文，只返回概率评分；适合做章节一致性、内容分级和素材筛查，不能替换写作基线。",
+      "action": "先用 100 章样本测试人物关系、时间线、伏笔回收和少儿内容分级，记录误报、漏报与人工复核量；只作为质检层接入，不承担大纲或续写。",
+      "links": {
+        "官方公告": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "模型文档": "https://docs.cloud.google.com/gemini/platform/models/gemini/decision",
+        "评测原文": "https://artificialanalysis.ai/decision-models/gemini-decision-2",
+        "评测方法": "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index"
+      }
+    },
+    {
       "id": "bytedance-doubao-seed-2-2-turbo-release",
       "kind": "release",
       "level": "A",
@@ -45,38 +68,18 @@
         "公开样片": "https://higgsfield.ai/kling/4-5",
         "抖音实测": "https://www.douyin.com/video/7719393792293473545"
       }
-    },
-    {
-      "id": "deepseek-v4-1-flash-1214-update",
-      "kind": "update",
-      "level": "A",
-      "category": "text",
-      "verified": true,
-      "vendor": "DeepSeek",
-      "model": "DeepSeek-V4.1-Flash-1214",
-      "date": "2026-12-14",
-      "original_title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
-      "title": "DeepSeek-V4.1-Flash-1214 上线｜长任务和电脑操作提速",
-      "official": "https://api-docs.deepseek.com/news/news261214/",
-      "change": "12 月 14 日已在网页、App 和 API 上线，deepseek-flash 自动切换到新版本，调用方式和价格不变；通过并行工具调用减少长任务等待，并强化电脑操作能力。",
-      "evidence": "厂商自测 Terminal Bench 4.1 为 61.1、OSWorld V2.1 为 83.3；后者仅用 82 个离线任务，另有私有测试集。暂无可靠独立评测，也没有中文小说同条件数据。",
-      "vs_baseline": "相对 Gemini 4 Carbon High，尚无同口径小说测试；DeepSeek 更值得先试批量改稿和工作流执行，人物、对白与伏笔稳定性没验证，暂不替换基线。",
-      "action": "用同一部长篇做大纲、三章续写和跨章改稿，对比人物设定遗漏、时间线矛盾、伏笔回收、返工次数和单位合格章节成本，再决定是否接入。",
-      "links": {
-        "官方公告": "https://api-docs.deepseek.com/news/news261214/",
-        "官方变更记录": "https://api-docs.deepseek.com/updates/?release=deepseek-coder",
-        "官方模型权重": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
-      }
     }
   ],
   "comparison": {
     "text": {
-      "date": "2026-11-22",
-      "scores": "创意写作 / 中文偏好，基线 1518 / 1586。Claude Fable 5.2 Max 为 +7 / −32，Claude Opus 5.5 High 为 0 / −21。Doubao-Seed-2.2-turbo-261215 与 DeepSeek-V4.1-Flash-1214 均暂无同榜小说数据；1M 上下文和厂商 Agent 结论不能代替稳定续写测试。",
-      "application": "中文小说继续用 Gemini 4 Carbon High。豆包 Seed 2.2 Turbo 先试长篇改稿，人物、对白、伏笔和跨章时间线还没验证。",
+      "date": "2026-12-15",
+      "scores": "写作基线 Gemini 4 Carbon High：创意写作 1518、中文 1586（11-22）。Claude Fable 5.2 Max 同榜为 +7 / −32，Claude Opus 5.5 High 为 0 / −21。Gemini Decision 2 在 Decision Index v2.1 为 79、34 款第 2，每百万任务 341 美元、123 毫秒；任务口径不同，不能对写作基线算分差，小说能力暂无可比数据。",
+      "application": "小说正文继续用 Gemini 4 Carbon High。Gemini Decision 2 不会写正文，可试做人物、时间线、伏笔和内容分级质检。",
       "links": {
         "写作": "https://arena.ai/leaderboard/chat/text/creative-writing",
-        "中文": "https://arena.ai/leaderboard/chat/text/chinese"
+        "中文": "https://arena.ai/leaderboard/chat/text/chinese",
+        "Decision模型": "https://artificialanalysis.ai/decision-models/gemini-decision-2",
+        "评测方法": "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index"
       }
     },
     "image": {
