@@ -1,13 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T10:11:08.307598+00:00",
+  "updated_at": "2026-12-16T01:10:35.702935+00:00",
   "seen": [
-    {
-      "url": "https://github.com/PixVerseAI/cli/releases/tag/v1.4.21",
-      "title_key": "v1421",
-      "seen_at": "2026-11-15T17:14:49.034112+00:00",
-      "rule_version": 3
-    },
     {
       "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin",
       "title_key": "nvidiasweepsmlperftrainingandendpointsasverarubindebutswithleadingperformance",
@@ -420,6 +414,18 @@
       "url": "https://www.midjourney.com/updates/version-9",
       "title_key": "midjourneyv9released",
       "seen_at": "2026-12-15T07:40:39.074073+00:00",
+      "rule_version": 4
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "title_key": "amorehelpfulcreativeagentingoogleflow",
+      "seen_at": "2026-12-16T01:10:35.702935+00:00",
+      "rule_version": 4
+    },
+    {
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+      "title_key": "01780",
+      "seen_at": "2026-12-16T01:10:35.702935+00:00",
       "rule_version": 4
     }
   ],
@@ -1627,6 +1633,30 @@
       },
       "title_key": "kling45previewisnowlivesubscribersgetearlyaccess",
       "reported_at": "2026-12-15T10:11:08.307598+00:00"
+    },
+    {
+      "event_id": "bytedance-doubao-seed-2-2-turbo-release",
+      "kind": "release",
+      "importance": "A",
+      "model_or_product": "Doubao-Seed-2.2-turbo-261215",
+      "version": "",
+      "platform": "字节跳动",
+      "type": "text",
+      "title": "豆包 Seed 2.2 Turbo 正式上线｜长文档与多模态 Agent 开放 API",
+      "original_title": "模型发布公告：doubao-seed-2-2-turbo-261215",
+      "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement",
+      "published_at": "2026-12-15T00:00:00+08:00",
+      "capability_change": "12 月 15 日已在火山方舟正式上线 API。支持文本、图片、音频、视频和 PDF 理解，具备深度思考、工具调用、结构化输出与 GUI 任务处理；上下文 1M，最大输出 256K，面向办公、知识工作和高频 Agent。",
+      "evaluation_basis": "官方称任务规划、工具调用、长文档交付及单位任务成本有所优化，并公开输入每百万 Token 1.5 元、输出 7.5 元。暂无可靠独立评测，也没有中文小说的大纲、续写、伏笔与跨章一致性数据；本轮未读到可核验的公众号、抖音或小红书原帖。",
+      "pm_judgement": "相对 Gemini 4 Carbon High，豆包提供更清晰的国产 API、长上下文和多模态工作流能力，但中文小说质量没有同条件证据，先试批量长文档与改稿，不替换基线。",
+      "recommended_action": "用同一本小说做大纲、三章续写、人物关系表和跨章改稿各 5 次，统计时间线矛盾、伏笔遗漏、对白漂移、返工次数与单位合格章节成本，再决定是否接入。",
+      "evidence_links": {
+        "官方公告": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement",
+        "模型列表": "https://docs.volcengine.com/docs/ark/model-list?lang=zh&redirect=1",
+        "官方价格": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-pricing"
+      },
+      "title_key": "模型发布公告doubaoseed22turbo261215",
+      "reported_at": "2026-12-16T01:10:35.702935+00:00"
     }
   ]
 }
