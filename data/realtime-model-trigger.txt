@@ -2,6 +2,29 @@
   "schema": 1,
   "events": [
     {
+      "id": "kuaishou-kling-4-5-preview-global-api-launch",
+      "kind": "update",
+      "level": "A",
+      "category": "video",
+      "verified": true,
+      "vendor": "快手可灵",
+      "model": "Kling 4.5 Preview",
+      "date": "2026-12-16",
+      "original_title": "Kling 4.5 Preview is Now Live!",
+      "title": "可灵 4.5 Preview 全球开放｜网页、桌面与 API Beta 可用",
+      "official": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
+      "change": "12 月 16 日官方宣布全球创作者可在网页和桌面端使用，并可通过 MCP、CLI 与插件接入；移动端仍待上线。API Beta 已公布文生与图生端点，支持 3 至 45 秒、480p 草稿转 1080p 成片。",
+      "evidence": "官方首发优惠至 12 月 21 日，480p 草稿每秒 0.014 美元起，1080p 每秒 0.072 美元起。暂无同条件独立质量评测，长镜头换脸、多人对白、动作变形和单位可用成本仍待验证；公众号与小红书未读到可核验原帖，抖音仅作线索。",
+      "vs_baseline": "相对 Seedance 2.0 标准版，可灵 4.5 Preview 单次时长更长并提供草稿转成片，但价格口径、换脸、口型和动作稳定性没有同条件证据；先试，不替换。",
+      "action": "剧集用双人对白和三镜头走位，动漫用 45 秒连续打斗，各跑 5 次；统计换脸、口型错位、动作变形、可用秒数、返工率和单位可用成本，再决定是否迁移。",
+      "links": {
+        "官方更新": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
+        "官方模型页": "https://kling.ai/feature/kling-4-5-preview",
+        "API更新": "https://kling.ai/document-api/updates/api?date=2026-02-11",
+        "官方发布视频": "https://www.youtube.com/watch?v=PsKCdnXH3zY"
+      }
+    },
+    {
       "id": "deepseek-v4-1-flash-1214-release",
       "kind": "release",
       "level": "A",
@@ -161,14 +184,15 @@
     },
     "video": {
       "date": "2026-12-16",
-      "scores": "性能：带声文生 / 图生基线 Seedance 2.0 标准版 1135 / 1139；PixVerse V7 为 +74 / +47，HappyWan 为 +62 / +47；Seedance 2.6 暂无同榜数据。成本：官方同条件 5 秒 16:9 无视频输入，720p 基线 0.76 美元；2.6 为 1.22 美元，差 +0.46；Flash 为 0.799 美元，差 +0.039。1080p 基线 1.87 美元；2.6 为 3.013 美元，差 +1.143；Flash 为 1.993 美元，差 +0.123。",
-      "application": "剧集成片继续用 Seedance 2.0；先试 Seedance 2.6 Flash。2.6 质量还没独立验证，旗舰版同档成本更高。",
+      "scores": "性能：带声文生 / 图生基线 Seedance 2.0 标准版 1135 / 1139；PixVerse V7 为 +74 / +47，HappyWan 为 +62 / +47。Seedance 2.6 与 Kling 4.5 Preview 暂无同榜数据。成本：同条件 5 秒 720p，Seedance 2.0 为 0.76 美元，2.6 为 +0.46，Flash 为 +0.039；可灵首发 480p 草稿每秒 0.014 美元、1080p 每秒 0.072 美元，口径不同，不算分差。",
+      "application": "剧集成片继续用 Seedance 2.0；可灵 4.5 Preview 先做 45 秒对白与动作小样。还没同榜验证，先别全量换。",
       "links": {
         "文生视频": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
         "图生视频": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
-        "标准版模型页": "https://ai.byteplus.com/ark/region%3Aap-southeast-1/model/detail?Id=dreamina-seedance-2-6",
-        "Flash模型页": "https://ai.byteplus.com/ark/region%3Aap-southeast-1/model/detail?Id=dreamina-seedance-2-6-flash",
-        "官方价格": "https://ai.byteplus.com/ark/region%3Aap-southeast-1/docs/model-pricing?lang=en"
+        "Seedance标准版": "https://ai.byteplus.com/ark/region%3Aap-southeast-1/model/detail?Id=dreamina-seedance-2-6",
+        "Seedance Flash": "https://ai.byteplus.com/ark/region%3Aap-southeast-1/model/detail?Id=dreamina-seedance-2-6-flash",
+        "Seedance价格": "https://ai.byteplus.com/ark/region%3Aap-southeast-1/docs/model-pricing?lang=en",
+        "可灵官方更新": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview"
       }
     }
   }
