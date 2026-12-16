@@ -2,6 +2,50 @@
   "schema": 1,
   "events": [
     {
+      "id": "google-gemini-titanium-limited-release",
+      "kind": "release",
+      "level": "A",
+      "category": "text",
+      "verified": true,
+      "vendor": "Google",
+      "model": "Gemini Titanium",
+      "date": "2026-12-16",
+      "original_title": "Advancing frontier cyber defense with Gemini Titanium",
+      "title": "Gemini Titanium 发布｜前沿网络安全模型仅向严格审核伙伴开放",
+      "official": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "change": "12 月 16 日发布，现通过 Fairwind Beacon 向经审核的关键基础设施、盟国政府及授权安全团队开放。模型覆盖漏洞发现、验证、渗透测试、修补、逆向工程、安全运营和人工智能红队，不面向普通消费者。",
+      "evidence": "Google 自测：SEC-bench Pro 92.2%，ExploitBench PLUS 63.5%，SRE-Bench 99.2%；Chrome 团队称发现 140 个此前未知漏洞，五组外部研究者在 48 小时内报告逾 100 个零日漏洞。均为安全任务，无中文小说数据，且访问严格受限。",
+      "vs_baseline": "相对 Gemini 4 Carbon High，Titanium 只在授权安全任务上更强，不适合大纲、续写、人物对白或伏笔管理；中文小说继续用原基线。",
+      "action": "小说生产不接入。只有具备合法授权和隔离环境的安全团队才申请试用，并用真实漏洞修复率、误报率、人工复核量和单位任务成本评估。",
+      "links": {
+        "官方公告": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "DeepMind新闻": "https://deepmind.google/blog/"
+      }
+    },
+    {
+      "id": "alibaba-happywan-prime-4k-hdr-api-launch",
+      "kind": "update",
+      "level": "A",
+      "category": "video",
+      "verified": true,
+      "vendor": "阿里云",
+      "model": "HappyWan Prime 与 HappyWan Prime US",
+      "date": "2026-12-16",
+      "original_title": "HappyWan视频生成API参考",
+      "title": "HappyWan Prime 开放 4K 与 HDR API｜影视和广告成片可试",
+      "official": "https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference",
+      "change": "阿里云官方 API 已开放 4K 和 HDR 参数，仅限 HappyWan Prime 两个版本。可输出电视与影院画幅，使用十位色深和高效视频编码；最长仍为 45 秒。图生视频暂不支持电视或影院标准的 4K 画幅。",
+      "evidence": "官方 API 文档已列出 4K、HDR、UHD 与 DCI 参数及返回字段，证明可调用；官方价目表仍只列到 1080P，4K 输入和输出单价未公开。暂无可核验的 4K 独立对照样本；抖音旧实测均为低分辨率，小红书与公众号未读到原帖。",
+      "vs_baseline": "相对 Seedance 2.0 标准版，HappyWan Prime 更适合需要 4K 成片和后期调色的广告或影视小样，但人物连续性、对白口型和复杂动作还没验证，先试不换。",
+      "action": "同一段双人对白、夜景强反差和动漫打斗各跑五次，对比 1080P、4K 与 HDR；检查换脸、口型、动作变形、色带、可用秒数、返工率和单位可用成本。",
+      "links": {
+        "官方API": "https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference",
+        "官方价格": "https://help.aliyun.com/zh/model-studio/model-pricing",
+        "官方模型页": "https://help.aliyun.com/zh/model-studio/happywan-prime",
+        "发布报道": "https://www.leiphone.com/category/industrynews/AiipYUUPW8u7oEQg.html"
+      }
+    },
+    {
       "id": "kuaishou-kling-4-5-preview-global-api-launch",
       "kind": "update",
       "level": "A",
@@ -162,15 +206,13 @@
   ],
   "comparison": {
     "text": {
-      "date": "2026-12-15",
-      "scores": "写作基线 Gemini 4 Carbon High：创意写作 1518、中文 1586（11-22）。Claude Fable 5.2 Max 同榜为 +7 / −32，Claude Opus 5.5 High 为 0 / −21。DeepSeek 1214 未上同一写作榜，不能算对基线分差；FeelFish 三案例各 1 次，仅两例同条件：对 1017，古言裁判分 +2，番茄都市脑洞 −10。成本：官方价格不变；暂无稳定续写长度与长篇返工率数据。",
-      "application": "中文小说继续用 Gemini 4 Carbon High。DeepSeek 1214 可做低成本小样；番茄人物厚度回落，古言仅略升，先别换。",
+      "date": "2026-12-16",
+      "scores": "写作基线 Gemini 4 Carbon High：创意写作 1518、中文 1586（11-22）。Claude Fable 5.2 Max 同榜 +7 / −32；Claude Opus 5.5 High 0 / −21。Gemini Titanium：本轮新增，暂无同写作榜与中文小说数据；安全自测 SEC-bench Pro 92.2%，价格为输入 6 美元、输出 30 美元每百万 Token，仅限审核伙伴。性能与小说成本不可比。",
+      "application": "中文小说继续用 Gemini 4 Carbon High。Gemini Titanium 只做授权网络安全，不承担人物、对白或伏笔写作。",
       "links": {
         "写作": "https://arena.ai/leaderboard/chat/text/creative-writing",
         "中文": "https://arena.ai/leaderboard/chat/text/chinese",
-        "DeepSeek公告": "https://api-docs.deepseek.com/updates/?release=deepseek-coder",
-        "小说评测": "https://www.feelfish.com/en/eval/reports/model-eval-2026-12-15",
-        "独立评测汇总": "https://miyunel.com/leaderboard/releases/deepseek-v4.1-flash-1214/"
+        "Titanium官方": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
       }
     },
     "image": {
@@ -183,16 +225,15 @@
       }
     },
     "video": {
-      "date": "2026-12-16",
-      "scores": "性能：带声文生 / 图生基线 Seedance 2.0 标准版 1135 / 1139；PixVerse V7 为 +74 / +47，HappyWan 为 +62 / +47。Seedance 2.6 与 Kling 4.5 Preview 暂无同榜数据。成本：同条件 5 秒 720p，Seedance 2.0 为 0.76 美元，2.6 为 +0.46，Flash 为 +0.039；可灵首发 480p 草稿每秒 0.014 美元、1080p 每秒 0.072 美元，口径不同，不算分差。",
-      "application": "剧集成片继续用 Seedance 2.0；可灵 4.5 Preview 先做 45 秒对白与动作小样。还没同榜验证，先别全量换。",
+      "date": "2026-12-17",
+      "scores": "带声文生 / 图生基线 Seedance 2.0 标准版 1135 / 1139。PixVerse V7 为 +74 / +47；HappyWan 为 +62 / +47。HappyWan Prime 本轮新增 4K 与 HDR API，但仍沿用 HappyWan 同榜结果，暂无 4K 质量分差。成本：官方仅公布 Prime 1080P 输出 1.8 元/秒，4K 单价暂无可比数据；图生视频不支持 UHD 或 DCI 4K。",
+      "application": "影视调色小样试 HappyWan Prime 4K 与 HDR；多镜头对白继续用 Seedance 2.0，换脸和口型还没验证，先别换。",
       "links": {
         "文生视频": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
         "图生视频": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
-        "Seedance标准版": "https://ai.byteplus.com/ark/region%3Aap-southeast-1/model/detail?Id=dreamina-seedance-2-6",
-        "Seedance Flash": "https://ai.byteplus.com/ark/region%3Aap-southeast-1/model/detail?Id=dreamina-seedance-2-6-flash",
-        "Seedance价格": "https://ai.byteplus.com/ark/region%3Aap-southeast-1/docs/model-pricing?lang=en",
-        "可灵官方更新": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview"
+        "HappyWan官方API": "https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference",
+        "HappyWan官方价格": "https://help.aliyun.com/zh/model-studio/model-pricing",
+        "Seedance价格": "https://ai.byteplus.com/ark/region%3Aap-southeast-1/docs/model-pricing?lang=en"
       }
     }
   }
