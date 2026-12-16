@@ -2,6 +2,50 @@
   "schema": 1,
   "events": [
     {
+      "id": "google-gemini-live-1-duplex-1-release",
+      "kind": "release",
+      "level": "A",
+      "category": "video",
+      "verified": true,
+      "vendor": "Google",
+      "model": "Gemini Live 1 与 Gemini Live Duplex 1",
+      "date": "2026-12-16",
+      "original_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "title": "Gemini Live 1 系列发布｜可边看实时视频边听边说",
+      "official": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "change": "12 月 16 日发布并开放 Google AI Studio 与 Live Interactions API。Live 1 面向七十多种语言的生产语音智能体；Duplex 1 可持续观看视频、监听和说话，支持自然插话、打断及实时屏幕理解，移动端 Live 1 正在推出。",
+      "evidence": "官方称 Live Duplex 1 位列 Artificial Analysis 语音对话指数第一，Live 1 第三；Live 1 的语音任务完成率由上一代的百分之七十九点二升至百分之八十八。视频仅按每秒一帧 JPEG 输入，Duplex 主要优化英语，暂无剧集、少儿或动漫生成实测。",
+      "vs_baseline": "相对 Seedance 2.0 标准版，它能实时看视频并对话，却不生成成片；适合片场看屏反馈和交互助手，不能替代镜头生成。",
+      "action": "先用双人走位、少儿内容和动漫动作各十段测试看错人物、漏动作、插话延迟、误报与人工复核量；成片继续用 Seedance 2.0。",
+      "links": {
+        "官方公告": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "官方文档": "https://docs.cloud.google.com/gemini/platform/models/live-api",
+        "模型卡": "https://deepmind.google/models/model-cards/gemini-live-duplex-1/"
+      }
+    },
+    {
+      "id": "nvidia-nemotron-3-5-decision-8b-release",
+      "kind": "release",
+      "level": "A",
+      "category": "text",
+      "verified": true,
+      "vendor": "NVIDIA",
+      "model": "NVIDIA Nemotron 3.5 Decision 8B",
+      "date": "2026-12-15",
+      "original_title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+      "title": "Nemotron 3.5 Decision 8B 开源｜智能体路由与审核可本地部署",
+      "official": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "change": "12 月 15 日开放权重并上线 NVIDIA API Catalog，采用 OpenMDW 1.1 许可。模型用一次前向输出选择、是否判断或量表分数，可本地部署、微调，用于工具和模型路由、文档分流、动作审核与人工升级判断。",
+      "evidence": "Artificial Analysis 独立评测中，量化版决策指数为六十六，单任务平均九十八毫秒；在十亿级参数开放权重模型中并列领先。模型卡注明该分数来自吞吐模式，不代表 BF16；置信度未经校准，且暂无中文小说写作数据。",
+      "vs_baseline": "相对 Gemini 4 Carbon High，它更适合低成本做章节质检和流程路由，但不会写好大纲、对白或伏笔，不能替换小说写作基线。",
+      "action": "可用人物关系、时间线、伏笔回收各一百章做本地分流小样，记录误报、漏报、人工复核量和单位任务成本；正文仍用 Gemini 4 Carbon High。",
+      "links": {
+        "官方公告": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+        "官方模型卡": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+        "评测原文": "https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision"
+      }
+    },
+    {
       "id": "google-gemini-titanium-limited-release",
       "kind": "release",
       "level": "A",
@@ -207,12 +251,13 @@
   "comparison": {
     "text": {
       "date": "2026-12-16",
-      "scores": "写作基线 Gemini 4 Carbon High：创意写作 1518、中文 1586（11-22）。Claude Fable 5.2 Max 同榜 +7 / −32；Claude Opus 5.5 High 0 / −21。Gemini Titanium：本轮新增，暂无同写作榜与中文小说数据；安全自测 SEC-bench Pro 92.2%，价格为输入 6 美元、输出 30 美元每百万 Token，仅限审核伙伴。性能与小说成本不可比。",
-      "application": "中文小说继续用 Gemini 4 Carbon High。Gemini Titanium 只做授权网络安全，不承担人物、对白或伏笔写作。",
+      "scores": "写作基线 Gemini 4 Carbon High：创意写作 1518、中文 1586（11-22）。Claude Fable 5.2 Max 同榜 +7 / −32；Claude Opus 5.5 High 0 / −21。Nemotron 3.5 Decision 8B 本轮新增：决策指数 66、98 毫秒，暂无同榜小说数据；开放权重自托管成本依硬件，不能与 API 写作成本直比。Gemini Titanium 未变，仅限安全任务。",
+      "application": "中文小说继续用 Gemini 4 Carbon High；Nemotron 3.5 Decision 只试章节质检与路由，写作质量还没验证。",
       "links": {
         "写作": "https://arena.ai/leaderboard/chat/text/creative-writing",
         "中文": "https://arena.ai/leaderboard/chat/text/chinese",
-        "Titanium官方": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        "Nemotron评测": "https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision",
+        "Nemotron模型卡": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
       }
     },
     "image": {
@@ -226,14 +271,13 @@
     },
     "video": {
       "date": "2026-12-17",
-      "scores": "带声文生 / 图生基线 Seedance 2.0 标准版 1135 / 1139。PixVerse V7 为 +74 / +47；HappyWan 为 +62 / +47。HappyWan Prime 本轮新增 4K 与 HDR API，但仍沿用 HappyWan 同榜结果，暂无 4K 质量分差。成本：官方仅公布 Prime 1080P 输出 1.8 元/秒，4K 单价暂无可比数据；图生视频不支持 UHD 或 DCI 4K。",
-      "application": "影视调色小样试 HappyWan Prime 4K 与 HDR；多镜头对白继续用 Seedance 2.0，换脸和口型还没验证，先别换。",
+      "scores": "带声文生 / 图生基线 Seedance 2.0 标准版 1135 / 1139。PixVerse V7 为 +74 / +47；HappyWan 为 +62 / +47。HappyWan Prime 的 4K 与 HDR 暂无同口径质量分差。Gemini Live Duplex 1 本轮新增：只理解每秒一帧的实时视频并输出语音，暂无生成分差；Duplex 主要优化英语。性能与生成成本不可比。",
+      "application": "成片继续用 Seedance 2.0；片场看屏反馈可试 Gemini Live Duplex 1，但它不生成镜头且中文效果还没验证。",
       "links": {
         "文生视频": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
         "图生视频": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
-        "HappyWan官方API": "https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference",
-        "HappyWan官方价格": "https://help.aliyun.com/zh/model-studio/model-pricing",
-        "Seedance价格": "https://ai.byteplus.com/ark/region%3Aap-southeast-1/docs/model-pricing?lang=en"
+        "Gemini Live官方": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "Gemini Live文档": "https://docs.cloud.google.com/gemini/platform/models/live-api"
       }
     }
   }
