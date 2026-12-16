@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T15:10:35.201080+00:00",
+  "updated_at": "2026-12-16T20:10:53.682486+00:00",
   "seen": [
     {
       "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin",
@@ -426,6 +426,12 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
       "title_key": "01780",
       "seen_at": "2026-12-16T01:10:35.702935+00:00",
+      "rule_version": 4
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "title_key": "v21349",
+      "seen_at": "2026-12-16T20:10:53.682486+00:00",
       "rule_version": 4
     }
   ],
@@ -1805,6 +1811,54 @@
       },
       "title_key": "kling45previewisnowlive",
       "reported_at": "2026-12-16T15:10:35.201080+00:00"
+    },
+    {
+      "event_id": "google-gemini-titanium-limited-release",
+      "kind": "release",
+      "importance": "A",
+      "model_or_product": "Gemini Titanium",
+      "version": "",
+      "platform": "Google",
+      "type": "text",
+      "title": "Gemini Titanium 发布｜前沿网络安全模型仅向严格审核伙伴开放",
+      "original_title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "capability_change": "12 月 16 日发布，现通过 Fairwind Beacon 向经审核的关键基础设施、盟国政府及授权安全团队开放。模型覆盖漏洞发现、验证、渗透测试、修补、逆向工程、安全运营和人工智能红队，不面向普通消费者。",
+      "evaluation_basis": "Google 自测：SEC-bench Pro 92.2%，ExploitBench PLUS 63.5%，SRE-Bench 99.2%；Chrome 团队称发现 140 个此前未知漏洞，五组外部研究者在 48 小时内报告逾 100 个零日漏洞。均为安全任务，无中文小说数据，且访问严格受限。",
+      "pm_judgement": "相对 Gemini 4 Carbon High，Titanium 只在授权安全任务上更强，不适合大纲、续写、人物对白或伏笔管理；中文小说继续用原基线。",
+      "recommended_action": "小说生产不接入。只有具备合法授权和隔离环境的安全团队才申请试用，并用真实漏洞修复率、误报率、人工复核量和单位任务成本评估。",
+      "evidence_links": {
+        "官方公告": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "DeepMind新闻": "https://deepmind.google/blog/"
+      },
+      "title_key": "advancingfrontiercyberdefensewithgeminititanium",
+      "reported_at": "2026-12-16T20:10:53.682486+00:00"
+    },
+    {
+      "event_id": "alibaba-happywan-prime-4k-hdr-api-launch",
+      "kind": "update",
+      "importance": "A",
+      "model_or_product": "HappyWan Prime 与 HappyWan Prime US",
+      "version": "",
+      "platform": "阿里云",
+      "type": "video",
+      "title": "HappyWan Prime 开放 4K 与 HDR API｜影视和广告成片可试",
+      "original_title": "HappyWan视频生成API参考",
+      "url": "https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference",
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "capability_change": "阿里云官方 API 已开放 4K 和 HDR 参数，仅限 HappyWan Prime 两个版本。可输出电视与影院画幅，使用十位色深和高效视频编码；最长仍为 45 秒。图生视频暂不支持电视或影院标准的 4K 画幅。",
+      "evaluation_basis": "官方 API 文档已列出 4K、HDR、UHD 与 DCI 参数及返回字段，证明可调用；官方价目表仍只列到 1080P，4K 输入和输出单价未公开。暂无可核验的 4K 独立对照样本；抖音旧实测均为低分辨率，小红书与公众号未读到原帖。",
+      "pm_judgement": "相对 Seedance 2.0 标准版，HappyWan Prime 更适合需要 4K 成片和后期调色的广告或影视小样，但人物连续性、对白口型和复杂动作还没验证，先试不换。",
+      "recommended_action": "同一段双人对白、夜景强反差和动漫打斗各跑五次，对比 1080P、4K 与 HDR；检查换脸、口型、动作变形、色带、可用秒数、返工率和单位可用成本。",
+      "evidence_links": {
+        "官方API": "https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference",
+        "官方价格": "https://help.aliyun.com/zh/model-studio/model-pricing",
+        "官方模型页": "https://help.aliyun.com/zh/model-studio/happywan-prime",
+        "发布报道": "https://www.leiphone.com/category/industrynews/AiipYUUPW8u7oEQg.html"
+      },
+      "title_key": "happywan视频生成api参考",
+      "reported_at": "2026-12-16T20:10:53.682486+00:00"
     }
   ]
 }
