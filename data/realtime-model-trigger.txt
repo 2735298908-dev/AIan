@@ -2,6 +2,28 @@
   "schema": 1,
   "events": [
     {
+      "id": "bytedance-doubao-seedance-2-6-release",
+      "kind": "release",
+      "level": "S",
+      "category": "video",
+      "verified": true,
+      "vendor": "字节跳动",
+      "model": "Doubao-Seedance-2.6 与 Seedance-2.6 Flash",
+      "date": "2026-12-16",
+      "original_title": "2026火山引擎FORCE原动力大会·上海",
+      "title": "Seedance 2.6 发布｜旗舰版与 Flash 公布，API 尚未上线",
+      "official": "https://www.volcengine.com/event/force-2612",
+      "change": "12 月 16 日在火山引擎 FORCE 大会发布旗舰版与 Flash 版。官方称增强参考、编辑、延长、运动稳定性、指令遵循、内容一致性及专业镜头表现；目前仅公布模型信息，在线试用和 API 均为即将开放。",
+      "evidence": "官方文档确认两个版本及开放状态，但未公布模型 ID、价格、时延或可比量化评测。暂无可靠独立评测，也没有剧集、少儿、动漫的同条件样本；本轮未读到可核验的公众号、抖音或小红书原帖。",
+      "vs_baseline": "相对 Seedance 2.0 标准版，2.6 的参考、编辑和延长能力宣称更强，但尚不可实际接入，人物连续性、多人对白、动作形变与单位可用成本均未验证，先不替换。",
+      "action": "剧集、少儿和动漫成片继续用 Seedance 2.0。待 2.6 API 开放后，各用 5 组同素材测试换脸、口型、闪烁、可用秒数、返工率和单位可用成本，再决定迁移。",
+      "links": {
+        "官方大会": "https://www.volcengine.com/event/force-2612",
+        "官方模型信息": "https://docs.byteplus.com/en/docs/ModelArk/seedance-2-5",
+        "官方模型列表": "https://docs.byteplus.com/en/docs/modelark/model-list"
+      }
+    },
+    {
       "id": "bytedance-doubao-seed-world-1-0-preview-release",
       "kind": "release",
       "level": "A",
@@ -92,16 +114,15 @@
       }
     },
     "video": {
-      "date": "2026-12-15",
-      "scores": "带声文生视频 / 图生视频，基线 Seedance 2.0 标准版 1135 / 1139。PixVerse V7 为 +74 / +47，HappyWan 为 +62 / +47。Seed-World 1.0 为邀测世界模型，支持 720p、每秒 24 帧、单次 60 秒实时交互，与一次性成片榜任务不同，不能计算分差；性能暂无业务实测，成本仅公布计费结构、未公布单价。",
-      "application": "互动预演先试 Seed-World 1.0；剧集成片继续用 Seedance 2.0。前者未验证换脸、动作变形和单位可用成本。",
+      "date": "2026-12-16",
+      "scores": "带声文生视频 / 图生视频，基线 Seedance 2.0 标准版 1135 / 1139。PixVerse V7 为 +74 / +47，HappyWan 为 +62 / +47。Seedance 2.6 为本轮变化，官方仅发布旗舰版与 Flash 模型信息，API 尚未上线；无同榜数据，不能计算分差。性能、成本、时延及剧集、少儿、动漫业务数据均待复核。",
+      "application": "剧集成片继续用 Seedance 2.0，先别换。Seedance 2.6 的人物连续性、多人对白和动作形变还没独立验证，等 API 后小样试用。",
       "links": {
         "文生视频": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
         "图生视频": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
-        "官方公告": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement",
-        "接入教程": "https://docs.volcengine.com/docs/ark/seed-world-1-0?lang=zh",
-        "模型规格": "https://docs.volcengine.com/docs/ark/model-list?lang=zh&redirect=1",
-        "官方教程": "https://docs.volcengine.com/docs/ark/seed-world-1-0?lang=zh"
+        "官方大会": "https://www.volcengine.com/event/force-2612",
+        "官方模型信息": "https://docs.byteplus.com/en/docs/ModelArk/seedance-2-5",
+        "官方模型列表": "https://docs.byteplus.com/en/docs/modelark/model-list"
       }
     }
   }
