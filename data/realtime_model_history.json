@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T10:10:59.619428+00:00",
+  "updated_at": "2026-12-16T15:10:35.201080+00:00",
   "seen": [
     {
       "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin",
@@ -1780,6 +1780,31 @@
       },
       "title_key": "deepseekv41flash1214update",
       "reported_at": "2026-12-16T10:10:59.619428+00:00"
+    },
+    {
+      "event_id": "kuaishou-kling-4-5-preview-global-api-launch",
+      "kind": "update",
+      "importance": "A",
+      "model_or_product": "Kling 4.5 Preview",
+      "version": "",
+      "platform": "快手可灵",
+      "type": "video",
+      "title": "可灵 4.5 Preview 全球开放｜网页、桌面与 API Beta 可用",
+      "original_title": "Kling 4.5 Preview is Now Live!",
+      "url": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "capability_change": "12 月 16 日官方宣布全球创作者可在网页和桌面端使用，并可通过 MCP、CLI 与插件接入；移动端仍待上线。API Beta 已公布文生与图生端点，支持 3 至 45 秒、480p 草稿转 1080p 成片。",
+      "evaluation_basis": "官方首发优惠至 12 月 21 日，480p 草稿每秒 0.014 美元起，1080p 每秒 0.072 美元起。暂无同条件独立质量评测，长镜头换脸、多人对白、动作变形和单位可用成本仍待验证；公众号与小红书未读到可核验原帖，抖音仅作线索。",
+      "pm_judgement": "相对 Seedance 2.0 标准版，可灵 4.5 Preview 单次时长更长并提供草稿转成片，但价格口径、换脸、口型和动作稳定性没有同条件证据；先试，不替换。",
+      "recommended_action": "剧集用双人对白和三镜头走位，动漫用 45 秒连续打斗，各跑 5 次；统计换脸、口型错位、动作变形、可用秒数、返工率和单位可用成本，再决定是否迁移。",
+      "evidence_links": {
+        "官方更新": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
+        "官方模型页": "https://kling.ai/feature/kling-4-5-preview",
+        "API更新": "https://kling.ai/document-api/updates/api?date=2026-02-11",
+        "官方发布视频": "https://www.youtube.com/watch?v=PsKCdnXH3zY"
+      },
+      "title_key": "kling45previewisnowlive",
+      "reported_at": "2026-12-16T15:10:35.201080+00:00"
     }
   ]
 }
