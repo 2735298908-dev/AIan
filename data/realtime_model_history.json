@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T01:10:35.702935+00:00",
+  "updated_at": "2026-12-16T03:11:18.419979+00:00",
   "seen": [
     {
       "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin",
@@ -1657,6 +1657,31 @@
       },
       "title_key": "模型发布公告doubaoseed22turbo261215",
       "reported_at": "2026-12-16T01:10:35.702935+00:00"
+    },
+    {
+      "event_id": "google-gemini-decision-2-release",
+      "kind": "release",
+      "importance": "A",
+      "model_or_product": "Gemini Decision 2",
+      "version": "",
+      "platform": "Google",
+      "type": "text",
+      "title": "Gemini Decision 2 上线｜多模态内容一次评分，API 与企业预览开放",
+      "original_title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "published_at": "2026-12-15T00:00:00+08:00",
+      "capability_change": "12 月 15 日发布。Google AI Studio 的 Decisions API 已可用，Gemini for business 为公开预览；可对文本、图片、音频、视频和 PDF 一次评估最多 1000 个判断题，输入上限 262K，不生成正文。",
+      "evaluation_basis": "Artificial Analysis Decision Index v2.1 得分 79，列 34 个模型第 2；每百万任务估算 341 美元，单任务 123 毫秒。该榜测试结构化判断与校准，不代表小说创作；暂无中文小说或剧集业务实测，本轮未读到可核验的公众号、抖音或小红书原帖。",
+      "pm_judgement": "相对 Gemini 4 Carbon High，它不会生成小说正文，只返回概率评分；适合做章节一致性、内容分级和素材筛查，不能替换写作基线。",
+      "recommended_action": "先用 100 章样本测试人物关系、时间线、伏笔回收和少儿内容分级，记录误报、漏报与人工复核量；只作为质检层接入，不承担大纲或续写。",
+      "evidence_links": {
+        "官方公告": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "模型文档": "https://docs.cloud.google.com/gemini/platform/models/gemini/decision",
+        "评测原文": "https://artificialanalysis.ai/decision-models/gemini-decision-2",
+        "评测方法": "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index"
+      },
+      "title_key": "geminidecision2afrontierdecisionmodel",
+      "reported_at": "2026-12-16T03:11:18.419979+00:00"
     }
   ]
 }
