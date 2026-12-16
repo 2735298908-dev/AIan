@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T04:11:43.189514+00:00",
+  "updated_at": "2026-12-16T06:11:27.585625+00:00",
   "seen": [
     {
       "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin",
@@ -1707,6 +1707,30 @@
       },
       "title_key": "doubaoseedworld10接入教程",
       "reported_at": "2026-12-16T04:11:43.189514+00:00"
+    },
+    {
+      "event_id": "bytedance-doubao-seedance-2-6-release",
+      "kind": "release",
+      "importance": "S",
+      "model_or_product": "Doubao-Seedance-2.6 与 Seedance-2.6 Flash",
+      "version": "",
+      "platform": "字节跳动",
+      "type": "video",
+      "title": "Seedance 2.6 发布｜旗舰版与 Flash 公布，API 尚未上线",
+      "original_title": "2026火山引擎FORCE原动力大会·上海",
+      "url": "https://www.volcengine.com/event/force-2612",
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "capability_change": "12 月 16 日在火山引擎 FORCE 大会发布旗舰版与 Flash 版。官方称增强参考、编辑、延长、运动稳定性、指令遵循、内容一致性及专业镜头表现；目前仅公布模型信息，在线试用和 API 均为即将开放。",
+      "evaluation_basis": "官方文档确认两个版本及开放状态，但未公布模型 ID、价格、时延或可比量化评测。暂无可靠独立评测，也没有剧集、少儿、动漫的同条件样本；本轮未读到可核验的公众号、抖音或小红书原帖。",
+      "pm_judgement": "相对 Seedance 2.0 标准版，2.6 的参考、编辑和延长能力宣称更强，但尚不可实际接入，人物连续性、多人对白、动作形变与单位可用成本均未验证，先不替换。",
+      "recommended_action": "剧集、少儿和动漫成片继续用 Seedance 2.0。待 2.6 API 开放后，各用 5 组同素材测试换脸、口型、闪烁、可用秒数、返工率和单位可用成本，再决定迁移。",
+      "evidence_links": {
+        "官方大会": "https://www.volcengine.com/event/force-2612",
+        "官方模型信息": "https://docs.byteplus.com/en/docs/ModelArk/seedance-2-5",
+        "官方模型列表": "https://docs.byteplus.com/en/docs/modelark/model-list"
+      },
+      "title_key": "2026火山引擎force原动力大会上海",
+      "reported_at": "2026-12-16T06:11:27.585625+00:00"
     }
   ]
 }
