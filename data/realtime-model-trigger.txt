@@ -12,14 +12,14 @@
       "date": "2026-12-15",
       "original_title": "Doubao-Seed-World-1.0 接入教程",
       "title": "豆包 Seed-World 1.0 开放邀测｜实时生成可交互动态世界",
-      "official": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement",
+      "official": "https://docs.volcengine.com/docs/ark/seed-world-1-0?lang=zh",
       "change": "12 月 15 日在火山方舟新发布并开放邀测。可用文字或一张首帧图创建世界，通过键鼠、自然语言和拖拽实时改变画面；单次交互最长 60 秒，可录制为 720p、每秒 24 帧视频，API 需向客户经理申请。",
       "evidence": "官方文档确认模型 ID、邀测阶段、控制方式与输出规格，但未公开实际价格，仅给出初始化加交互 Token 的计费结构。暂无可靠独立评测，也没有剧集、少儿、动漫的同条件样本；本轮未读到可核验的公众号、抖音或小红书原帖。",
       "vs_baseline": "相对 Seedance 2.0 标准版，它更适合实时探索和可控预演，不是一次性成片替代品；人物连续性、对白口型、复杂动作与可用片段长度均未验证。",
       "action": "有邀测资格时，用剧集走位、少儿互动场景和动漫动作各 5 组测试，记录角色漂移、物理错误、操作延迟、可用秒数和单位可用成本；正式成片先保留 Seedance 2.0。",
       "links": {
-        "官方公告": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement",
-        "接入教程": "https://docs.volcengine.com/docs/ark/seed-world-1-0?lang=zh",
+        "官方教程": "https://docs.volcengine.com/docs/ark/seed-world-1-0?lang=zh",
+        "发布公告": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement",
         "模型规格": "https://docs.volcengine.com/docs/ark/model-list?lang=zh&redirect=1",
         "官方计费": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-pricing"
       }
@@ -100,7 +100,8 @@
         "图生视频": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
         "官方公告": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement",
         "接入教程": "https://docs.volcengine.com/docs/ark/seed-world-1-0?lang=zh",
-        "模型规格": "https://docs.volcengine.com/docs/ark/model-list?lang=zh&redirect=1"
+        "模型规格": "https://docs.volcengine.com/docs/ark/model-list?lang=zh&redirect=1",
+        "官方教程": "https://docs.volcengine.com/docs/ark/seed-world-1-0?lang=zh"
       }
     }
   }
