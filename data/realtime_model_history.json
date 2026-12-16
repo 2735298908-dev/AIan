@@ -1,25 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T20:10:53.682486+00:00",
+  "updated_at": "2026-12-16T21:10:55.188654+00:00",
   "seen": [
-    {
-      "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin",
-      "title_key": "nvidiasweepsmlperftrainingandendpointsasverarubindebutswithleadingperformance",
-      "seen_at": "2026-11-16T20:32:47.626899+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://blogs.nvidia.com/blog/rubin-hpc",
-      "title_key": "nvidiaannouncesrubinhpcanewgputoaccelerateagentsforscienceengineeringandanalytics",
-      "seen_at": "2026-11-16T20:32:47.626899+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-      "title_key": "morewaystomovecareforwardwithchatgptforhealthcare",
-      "seen_at": "2026-11-16T20:32:47.626899+00:00",
-      "rule_version": 3
-    },
     {
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.326",
       "title_key": "v21326",
@@ -1859,6 +1841,54 @@
       },
       "title_key": "happywan视频生成api参考",
       "reported_at": "2026-12-16T20:10:53.682486+00:00"
+    },
+    {
+      "event_id": "google-gemini-live-1-duplex-1-release",
+      "kind": "release",
+      "importance": "A",
+      "model_or_product": "Gemini Live 1 与 Gemini Live Duplex 1",
+      "version": "",
+      "platform": "Google",
+      "type": "video",
+      "title": "Gemini Live 1 系列发布｜可边看实时视频边听边说",
+      "original_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "capability_change": "12 月 16 日发布并开放 Google AI Studio 与 Live Interactions API。Live 1 面向七十多种语言的生产语音智能体；Duplex 1 可持续观看视频、监听和说话，支持自然插话、打断及实时屏幕理解，移动端 Live 1 正在推出。",
+      "evaluation_basis": "官方称 Live Duplex 1 位列 Artificial Analysis 语音对话指数第一，Live 1 第三；Live 1 的语音任务完成率由上一代的百分之七十九点二升至百分之八十八。视频仅按每秒一帧 JPEG 输入，Duplex 主要优化英语，暂无剧集、少儿或动漫生成实测。",
+      "pm_judgement": "相对 Seedance 2.0 标准版，它能实时看视频并对话，却不生成成片；适合片场看屏反馈和交互助手，不能替代镜头生成。",
+      "recommended_action": "先用双人走位、少儿内容和动漫动作各十段测试看错人物、漏动作、插话延迟、误报与人工复核量；成片继续用 Seedance 2.0。",
+      "evidence_links": {
+        "官方公告": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "官方文档": "https://docs.cloud.google.com/gemini/platform/models/live-api",
+        "模型卡": "https://deepmind.google/models/model-cards/gemini-live-duplex-1/"
+      },
+      "title_key": "pushingthefrontierofnaturalconversationswithgeminilive1andgeminiliveduplex1",
+      "reported_at": "2026-12-16T21:10:55.188654+00:00"
+    },
+    {
+      "event_id": "nvidia-nemotron-3-5-decision-8b-release",
+      "kind": "release",
+      "importance": "A",
+      "model_or_product": "NVIDIA Nemotron 3.5 Decision 8B",
+      "version": "",
+      "platform": "NVIDIA",
+      "type": "text",
+      "title": "Nemotron 3.5 Decision 8B 开源｜智能体路由与审核可本地部署",
+      "original_title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "published_at": "2026-12-15T00:00:00+08:00",
+      "capability_change": "12 月 15 日开放权重并上线 NVIDIA API Catalog，采用 OpenMDW 1.1 许可。模型用一次前向输出选择、是否判断或量表分数，可本地部署、微调，用于工具和模型路由、文档分流、动作审核与人工升级判断。",
+      "evaluation_basis": "Artificial Analysis 独立评测中，量化版决策指数为六十六，单任务平均九十八毫秒；在十亿级参数开放权重模型中并列领先。模型卡注明该分数来自吞吐模式，不代表 BF16；置信度未经校准，且暂无中文小说写作数据。",
+      "pm_judgement": "相对 Gemini 4 Carbon High，它更适合低成本做章节质检和流程路由，但不会写好大纲、对白或伏笔，不能替换小说写作基线。",
+      "recommended_action": "可用人物关系、时间线、伏笔回收各一百章做本地分流小样，记录误报、漏报、人工复核量和单位任务成本；正文仍用 Gemini 4 Carbon High。",
+      "evidence_links": {
+        "官方公告": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+        "官方模型卡": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+        "评测原文": "https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision"
+      },
+      "title_key": "nvidianemotron35decisionbringsfastaccuratedecisionstoaiagents",
+      "reported_at": "2026-12-16T21:10:55.188654+00:00"
     }
   ]
 }
