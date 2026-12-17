@@ -2,6 +2,31 @@
   "schema": 1,
   "events": [
     {
+      "id": "mistral-mistral-5-flash-nano-preview-release",
+      "kind": "release",
+      "level": "A",
+      "category": "text",
+      "verified": true,
+      "vendor": "Mistral",
+      "model": "Mistral 5 Flash Preview 与 Mistral 5 Nano Preview",
+      "date": "2026-12-17",
+      "original_title": "Mistral 5. Nano and Flash",
+      "title": "Mistral 5 Flash 与 Nano 开放预览｜低成本开放权重模型可自托管",
+      "official": "https://mistral.ai/news/mistral-5/",
+      "change": "12 月 17 日发布公共预览，模型权重、Mistral API 与 OpenRouter 均可用。Flash 面向复杂智能体与编码，Nano 面向高频低成本任务；两者支持文本和图像输入、文本输出及百万上下文，并可调推理强度。",
+      "evidence": "Artificial Analysis 同快照显示 Flash 与 Nano 的通用指数仍落后固定文本基线；该榜不测小说。Plotly 同一套四十三题数据分析测试中 Flash 通过四十一题、Nano 三十八题，均仅单次运行，差一两题可视为接近；公众号、抖音、小红书未读到可核验原帖。",
+      "vs_baseline": "相对 Gemini 4 Carbon High，Mistral 5 更适合低成本私有部署、长文档整理和批量质检，但中文人物、对白、伏笔与跨章稳定性没有证据；小说正文先保留基线。",
+      "action": "小说正文不迁移。用同一部长篇的十章摘要、人物关系、时间线和伏笔清单分别跑两款模型，记录矛盾、漏项、返工率与单位合格章节成本；私有部署前核对许可与显存。",
+      "links": {
+        "官方公告": "https://mistral.ai/news/mistral-5/",
+        "Flash文档": "https://docs.mistral.ai/models/mistral-5-flash",
+        "Nano文档": "https://docs.mistral.ai/models/mistral-5-nano",
+        "Nano模型卡": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "评测原文": "https://plotly.com/blog/mistral-5-flash-plotly-data-analytics-bench/",
+        "AA评测": "https://artificialanalysis.ai/models/mistral-5-0-flash"
+      }
+    },
+    {
       "id": "kuaishou-kling-4-5-preview-eva-reliability-evaluation",
       "kind": "evaluation",
       "level": "A",
@@ -321,14 +346,15 @@
   ],
   "comparison": {
     "text": {
-      "date": "2026-12-16",
-      "scores": "写作基线 Gemini 4 Carbon High：创意写作 1518、中文 1586（11-22）。Claude Fable 5.2 Max 同榜 +7 / −32；Claude Opus 5.5 High 0 / −21。Nemotron 3.5 Decision 8B 本轮新增：决策指数 66、98 毫秒，暂无同榜小说数据；开放权重自托管成本依硬件，不能与 API 写作成本直比。Gemini Titanium 未变，仅限安全任务。",
-      "application": "中文小说继续用 Gemini 4 Carbon High；Nemotron 3.5 Decision 只试章节质检与路由，写作质量还没验证。",
+      "date": "2026-12-18",
+      "scores": "基线 Gemini 4 Carbon High：AA Intelligence v5.0.2 为 60、每任务 $7.76、1M 上下文。本轮 Mistral 5 Flash Max 40，差 −20；Nano Max 36，差 −24，均为 1M 上下文。性能：通用指数落后，不能代替小说质量；Plotly 数据分析单次跑分 Flash 41/43、$0.40，Nano 38/43、$0.23，单模型各 1 次。成本：官方 API Flash $0.21/$0.60、Nano $0.105/$0.30 每百万输入/输出 Token；暂无中文小说同条件数据。",
+      "application": "中文小说继续用 Gemini 4 Carbon High，人物、对白和伏笔尚无直测。批量大纲摘要试 Mistral 5 Nano，私有长篇质检试 Flash。",
       "links": {
-        "写作": "https://arena.ai/leaderboard/chat/text/creative-writing",
-        "中文": "https://arena.ai/leaderboard/chat/text/chinese",
-        "Nemotron评测": "https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision",
-        "Nemotron模型卡": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+        "基线与同榜": "https://artificialanalysis.ai/providers/google",
+        "Flash评测": "https://artificialanalysis.ai/models/mistral-5-0-flash",
+        "Nano评测": "https://artificialanalysis.ai/models/mistral-5-0-nano",
+        "数据分析实测": "https://plotly.com/blog/mistral-5-flash-plotly-data-analytics-bench/",
+        "官方公告": "https://mistral.ai/news/mistral-5/"
       }
     },
     "image": {
