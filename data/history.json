@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T20:31:57.120876+00:00",
+  "updated_at": "2026-12-17T06:39:59.314840+00:00",
   "items": [
     {
       "url": "https://openai.com/index/sora-feed-philosophy",
@@ -441,6 +441,11 @@
       "url": "https://huggingface.co/blog/diffusersjs",
       "title_key": "introducingdiffusersjslocalimagevideoandmusicgenerationinyourbrowser",
       "reported_at": "2026-12-15T20:31:57.120876+00:00"
+    },
+    {
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+      "title_key": "01780",
+      "reported_at": "2026-12-17T06:39:59.314840+00:00"
     }
   ]
 }
