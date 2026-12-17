@@ -2,6 +2,29 @@
   "schema": 1,
   "events": [
     {
+      "id": "tencent-hunyuan-hy-image-3-5-release",
+      "kind": "release",
+      "level": "A",
+      "category": "image",
+      "verified": true,
+      "vendor": "腾讯混元",
+      "model": "Hy Image3.5 正式版",
+      "date": "2026-12-16",
+      "original_title": "Hy Image3.5 正式版发布",
+      "title": "混元 Hy Image3.5 正式发布｜图像生成与编辑 API 上线",
+      "official": "https://hunyuan.tencent.com/blog",
+      "change": "官方于 12 月 16 日发布正式版，腾讯云已开放 hy-image-v3.5，支持文生图和图生图；产品页确认理解、表达与控制升级，面向内容创作、电商营销、广告创意及影视游戏，标准图和透明图均可通过 API 使用。",
+      "evidence": "官方模型表确认正式版与预览版并列上线，默认并发为五；TokenHub 公布标准图最高 2K、透明图及按张计费。官方未给出可复核的剧集、少儿或动漫业务样本，本轮也未读到可公开核验的独立同条件实测，能力边界仍待小样验证。",
+      "vs_baseline": "相对 Nano Banana 3，Hy Image3.5 的中文创作链路和腾讯云接入更适合低成本试产，但暂无同条件证据证明角色连续性或成片质量更强；先并行试用，不替换基线。",
+      "action": "广告海报和剧集分镜先试 Hy Image3.5；少儿、动漫成片暂留 Nano Banana 3。用同一角色做三视图、五轮换装和六格分镜，统计角色一致率、文字错误、返工率与单位合格图成本。",
+      "links": {
+        "官方公告": "https://hunyuan.tencent.com/blog",
+        "官方模型列表": "https://cloud.tencent.com/document/product/1823/130051",
+        "官方模型详情": "https://cloud.tencent.com/tokenhub/hy-image-v3.5",
+        "官方价格": "https://cloud.tencent.com/document/product/1823/130055/"
+      }
+    },
+    {
       "id": "google-gemini-live-1-duplex-1-release",
       "kind": "release",
       "level": "A",
@@ -261,12 +284,15 @@
       }
     },
     "image": {
-      "date": "2026-12-15",
-      "scores": "文生图 / 指令编辑，基线 1212 / 1191。GPT Image 2.6 Sunburst Max 为 +52 / +21，FLUX 3.1 Quality 为 −29 / −21，Seedream 5.5 为 −79 / −34。Midjourney V9 暂无同榜数据。",
-      "application": "日常改图继续用 Nano Banana 3。剧集定妆照可以先试 GPT Image 2.6，它在文生图评测里更受欢迎。",
+      "date": "2026-12-16",
+      "scores": "基线 Nano Banana 3：AA 文生图 1212、指令编辑 1191（12-15）。GPT Image 2.6 Sunburst Max 同榜 +52 / +21，FLUX 3.1 Quality −29 / −21，Seedream 5.5 −79 / −34，均未变。Hy Image3.5 本轮新增：暂无同榜分差；官方确认文生图、图生图与 2K 标准图，2K 标准图 ¥0.20、透明图 ¥0.30。剧集、少儿、动漫暂无可靠独立评测。",
+      "application": "广告海报和局部改图先试 Hy Image3.5，腾讯云接入和价格适合小样。剧集定妆、少儿与动漫角色继续用 Nano Banana 3，一致性还没验证，先别换。",
       "links": {
         "文生图": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
-        "指令编辑": "https://artificialanalysis.ai/image/leaderboard/editing"
+        "指令编辑": "https://artificialanalysis.ai/image/leaderboard/editing",
+        "Hy Image3.5官方": "https://hunyuan.tencent.com/blog",
+        "Hy Image3.5模型列表": "https://cloud.tencent.com/document/product/1823/130051",
+        "Hy Image3.5价格": "https://cloud.tencent.com/document/product/1823/130055/"
       }
     },
     "video": {
