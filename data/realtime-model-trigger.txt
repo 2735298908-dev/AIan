@@ -2,6 +2,30 @@
   "schema": 1,
   "events": [
     {
+      "id": "kuaishou-kling-4-5-preview-eva-reliability-evaluation",
+      "kind": "evaluation",
+      "level": "A",
+      "category": "video",
+      "verified": true,
+      "vendor": "快手可灵",
+      "model": "Kling 4.5 Preview",
+      "date": "2026-12-18",
+      "original_title": "AI 视频与生图 API 实测中心｜成功率和生成耗时",
+      "title": "可灵 4.5 Preview 第三方调用稳定性待观察｜生产流程先保留 Seedance 2.0",
+      "official": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
+      "change": "EVA API 公布近七天异步生成任务统计，可灵 4.5 Preview 在该网关线路的完成稳定性明显弱于 Seedance 2.0 标准版，尾部等待也更长。这是路由运行数据，不是画质评测，适合补充生产接入风险判断。",
+      "evidence": "2026-12-18 00:06 快照：可灵 4.5 提交 46 笔，成功 29、失败 17，P50 333 秒、P90 1457 秒；Seedance 2.0 线路 L 提交 82 笔，成功 81、失败 1，P50 442 秒、P90 615 秒。输入、规格和上游线路未配对，平台同时销售 API，不能归因于模型本身或外推画质；三类社媒未见同口径原帖。",
+      "vs_baseline": "在该第三方网关近七天样本里，Seedance 2.0 标准版完成更稳定；可灵 4.5 虽有动漫长镜头优势，但线上失败与尾部等待风险尚高，生产流程先保留基线。",
+      "action": "生产剧集和少儿视频继续用 Seedance 2.0；可灵 4.5 仅在沙盒试动漫长镜头。先做二十笔同规格压测，记录失败率、可用秒数、返工率与单位可用成本，并配置重试和基线降级。",
+      "links": {
+        "官方更新": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
+        "官方模型页": "https://kling.ai/feature/kling-4-5-preview",
+        "评测原文": "https://www.eveapis.com/benchmarks",
+        "文生视频榜": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+        "图生视频榜": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
+      }
+    },
+    {
       "id": "kuaishou-kling-4-5-preview-kovapi-evaluation",
       "kind": "evaluation",
       "level": "A",
@@ -320,14 +344,14 @@
       }
     },
     "video": {
-      "date": "2026-12-17",
-      "scores": "基线 Dreamina Seedance 2.0 标准版：AA 带声文生 1135、图生 1139（12-17）。PixVerse V7 同榜 +74 / +47；HappyWan +62 / +47，未变。Kling 4.5 Preview 本轮新增：未入同榜；KovAPI 动漫样本 10 条，最长 45 秒，画风、脸和服装稳定，但高速细道具会断或消失；跨模型仅 2 题各跑 1 次，未与基线直测。10 秒 1080P 第三方价 1.968 美元，成本口径不可与 AA 直比。",
-      "application": "动漫打斗先试可灵 4.5 Preview，长镜头画风稳定已有小样。剧集、少儿成片继续用 Seedance 2.0，中文对白和道具连续性还没验证，先别换。",
+      "date": "2026-12-18",
+      "scores": "基线 Dreamina Seedance 2.0 标准版：AA 带声文生 1135、图生 1139（12-17）。PixVerse V7 同榜 +74 / +47；HappyWan +62 / +47，未变。Kling 4.5 未入同榜；KovAPI 动漫 10 条证实画风较稳，细道具会断。本轮 EVA 近 7 天网关快照：Kling 4.5 成功 29/46，P50/P90 333/1457 秒；Seedance 2.0 线路 L 为 81/82，442/615 秒。输入与规格未配对，仅反映该网关路线稳定性；Kling 第三方价 ¥0.27/秒，成本不可与 AA 直比。",
+      "application": "生产剧集、少儿继续用 Seedance 2.0，该网关近期更稳。可灵 4.5 Preview 只在沙盒试动漫长镜头，先做重试与降级，别直接换。",
       "links": {
         "文生视频": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
         "图生视频": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
-        "可灵官方": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
-        "可灵评测原文": "https://kovapi.com/zh/model/kling-4.5-preview"
+        "可灵评测原文": "https://kovapi.com/zh/model/kling-4.5-preview",
+        "网关稳定性": "https://www.eveapis.com/benchmarks"
       }
     }
   }
