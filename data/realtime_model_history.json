@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T17:10:28.593390+00:00",
+  "updated_at": "2026-12-17T21:11:34.175565+00:00",
   "seen": [
     {
       "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
@@ -408,6 +408,12 @@
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
       "title_key": "v21349",
       "seen_at": "2026-12-16T20:10:53.682486+00:00",
+      "rule_version": 4
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "title_key": "v21352",
+      "seen_at": "2026-12-17T21:11:34.175565+00:00",
       "rule_version": 4
     }
   ],
@@ -1942,6 +1948,33 @@
       },
       "title_key": "ai视频与生图api实测中心成功率和生成耗时",
       "reported_at": "2026-12-17T17:10:28.593390+00:00"
+    },
+    {
+      "event_id": "mistral-mistral-5-flash-nano-preview-release",
+      "kind": "release",
+      "importance": "A",
+      "model_or_product": "Mistral 5 Flash Preview 与 Mistral 5 Nano Preview",
+      "version": "",
+      "platform": "Mistral",
+      "type": "text",
+      "title": "Mistral 5 Flash 与 Nano 开放预览｜低成本开放权重模型可自托管",
+      "original_title": "Mistral 5. Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "published_at": "2026-12-17T00:00:00+08:00",
+      "capability_change": "12 月 17 日发布公共预览，模型权重、Mistral API 与 OpenRouter 均可用。Flash 面向复杂智能体与编码，Nano 面向高频低成本任务；两者支持文本和图像输入、文本输出及百万上下文，并可调推理强度。",
+      "evaluation_basis": "Artificial Analysis 同快照显示 Flash 与 Nano 的通用指数仍落后固定文本基线；该榜不测小说。Plotly 同一套四十三题数据分析测试中 Flash 通过四十一题、Nano 三十八题，均仅单次运行，差一两题可视为接近；公众号、抖音、小红书未读到可核验原帖。",
+      "pm_judgement": "相对 Gemini 4 Carbon High，Mistral 5 更适合低成本私有部署、长文档整理和批量质检，但中文人物、对白、伏笔与跨章稳定性没有证据；小说正文先保留基线。",
+      "recommended_action": "小说正文不迁移。用同一部长篇的十章摘要、人物关系、时间线和伏笔清单分别跑两款模型，记录矛盾、漏项、返工率与单位合格章节成本；私有部署前核对许可与显存。",
+      "evidence_links": {
+        "官方公告": "https://mistral.ai/news/mistral-5/",
+        "Flash文档": "https://docs.mistral.ai/models/mistral-5-flash",
+        "Nano文档": "https://docs.mistral.ai/models/mistral-5-nano",
+        "Nano模型卡": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "评测原文": "https://plotly.com/blog/mistral-5-flash-plotly-data-analytics-bench/",
+        "AA评测": "https://artificialanalysis.ai/models/mistral-5-0-flash"
+      },
+      "title_key": "mistral5nanoandflash",
+      "reported_at": "2026-12-17T21:11:34.175565+00:00"
     }
   ]
 }
