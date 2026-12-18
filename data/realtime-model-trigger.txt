@@ -2,6 +2,30 @@
   "schema": 1,
   "events": [
     {
+      "id": "kuaishou-kling-4-5-preview-intelligence-arena-evaluation",
+      "kind": "evaluation",
+      "level": "A",
+      "category": "video",
+      "verified": true,
+      "vendor": "快手可灵",
+      "model": "Kling 4.5 Preview",
+      "date": "2026-12-18",
+      "original_title": "Image to Video Leaderboard",
+      "title": "可灵 4.5 Preview 盲评新证据｜单图驱动领先，多参考优势有限",
+      "official": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
+      "change": "Intelligence 12 月 18 日榜单加入可灵 4.5 Preview：单图驱动盲评进入前列；多图参考榜仅小幅领先固定基线，且落后 Seedance 2.5。优势集中在单首帧动画，不应外推到多参考连续性。",
+      "evidence": "12 月 18 日快照：图生榜可灵 1415、4106 场；Seedance 2.0 为 1311、9070 场，差 +104。多图榜可灵 1276、598 场；基线 1266、7008 场，差 +10；Seedance 2.5 为 1302。人类偏好榜不测换脸、口型、返工率，可灵多图误差为 ±4.0。",
+      "vs_baseline": "相对 Seedance 2.0 标准版，可灵 4.5 在单首帧动画更受偏好；多参考场景优势尚弱，生产剧集与少儿不宜整体替换，动漫单图驱动可优先试。",
+      "action": "动漫单图打斗先试可灵 4.5；剧集多角色、多参考与少儿继续用 Seedance 2.0。各跑十条同首帧和多参考镜头，记录换脸、道具消失、可用秒数、返工率与单位成本。",
+      "links": {
+        "官方更新": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
+        "官方模型页": "https://kling.ai/feature/kling-4-5-preview",
+        "评测原文": "https://intelligence.ai/leaderboard/video/image-to-video",
+        "多图榜": "https://intelligence.ai/leaderboard/video/multi-to-video",
+        "榜单变更": "https://intelligence.ai/changelog"
+      }
+    },
+    {
       "id": "mistral-mistral-5-flash-nano-preview-release",
       "kind": "release",
       "level": "A",
@@ -371,12 +395,14 @@
     },
     "video": {
       "date": "2026-12-18",
-      "scores": "基线 Dreamina Seedance 2.0 标准版：AA 带声文生 1135、图生 1139（12-17）。PixVerse V7 同榜 +74 / +47；HappyWan +62 / +47，未变。Kling 4.5 未入同榜；KovAPI 动漫 10 条证实画风较稳，细道具会断。本轮 EVA 近 7 天网关快照：Kling 4.5 成功 29/46，P50/P90 333/1457 秒；Seedance 2.0 线路 L 为 81/82，442/615 秒。输入与规格未配对，仅反映该网关路线稳定性；Kling 第三方价 ¥0.27/秒，成本不可与 AA 直比。",
-      "application": "生产剧集、少儿继续用 Seedance 2.0，该网关近期更稳。可灵 4.5 Preview 只在沙盒试动漫长镜头，先做重试与降级，别直接换。",
+      "scores": "基线 Dreamina Seedance 2.0 标准版：Intelligence 图生 1311（9070 场）、多图 1266（7008 场），12 月 18 日。Kling 4.5 Preview 图生 1415（4106 场），同榜 +104；多图 1276（598 场），+10，且低于 Seedance 2.5 的 1302。性能：优势集中单首帧动画；多参考、跨镜头换脸、口型与可用秒数待测。成本：该榜无同口径价格；EVA 网关数据仅作接入风险参考。",
+      "application": "动漫单首帧先试可灵 4.5，盲评优势明确。剧集多参考与少儿继续用 Seedance 2.0，换脸和口型还没验证，先别换。",
       "links": {
+        "图生盲评": "https://intelligence.ai/leaderboard/video/image-to-video",
+        "多图盲评": "https://intelligence.ai/leaderboard/video/multi-to-video",
         "文生视频": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
         "图生视频": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
-        "可灵评测原文": "https://kovapi.com/zh/model/kling-4.5-preview",
+        "可灵小样": "https://kovapi.com/zh/model/kling-4.5-preview",
         "网关稳定性": "https://www.eveapis.com/benchmarks"
       }
     }
