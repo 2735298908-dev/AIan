@@ -1,55 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T21:11:34.175565+00:00",
+  "updated_at": "2026-12-18T13:10:26.522091+00:00",
   "seen": [
-    {
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "title_key": "introducinggpt62astraandsol",
-      "seen_at": "2026-11-17T22:27:57.282628+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://openai.com/index/introducing-gpt-4-5",
-      "title_key": "officialmodelpageupdatedintroducinggpt45",
-      "seen_at": "2026-11-17T22:27:57.282628+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6",
-      "title_key": "officialmodelpageupdatedadvancingthepriceperformancefrontierwithgpt56",
-      "seen_at": "2026-11-17T22:27:57.282628+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://openai.com/index/introducing-gpt-5-for-developers",
-      "title_key": "officialmodelpageupdatedintroducinggpt5fordevelopers",
-      "seen_at": "2026-11-17T22:27:57.282628+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0",
-      "title_key": "01700",
-      "seen_at": "2026-11-18T04:30:03.646486+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://openai.com/index/introducing-gpt-5-5",
-      "title_key": "officialmodelpageupdatedintroducinggpt55",
-      "seen_at": "2026-11-18T04:30:03.646486+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://openai.com/index/gpt-5-6",
-      "title_key": "officialmodelpageupdatedgpt56",
-      "seen_at": "2026-11-18T04:30:03.646486+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://openai.com/index/introducing-gpt-5",
-      "title_key": "officialmodelpageupdatedintroducinggpt5",
-      "seen_at": "2026-11-18T04:30:03.646486+00:00",
-      "rule_version": 3
-    },
     {
       "url": "https://deepmind.google/blog/introducing-gemini-4-neon",
       "title_key": "introducinggemini4neon",
@@ -1975,6 +1927,32 @@
       },
       "title_key": "mistral5nanoandflash",
       "reported_at": "2026-12-17T21:11:34.175565+00:00"
+    },
+    {
+      "event_id": "kuaishou-kling-4-5-preview-intelligence-arena-evaluation",
+      "kind": "evaluation",
+      "importance": "A",
+      "model_or_product": "Kling 4.5 Preview",
+      "version": "",
+      "platform": "快手可灵",
+      "type": "video",
+      "title": "可灵 4.5 Preview 盲评新证据｜单图驱动领先，多参考优势有限",
+      "original_title": "Image to Video Leaderboard",
+      "url": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "capability_change": "Intelligence 12 月 18 日榜单加入可灵 4.5 Preview：单图驱动盲评进入前列；多图参考榜仅小幅领先固定基线，且落后 Seedance 2.5。优势集中在单首帧动画，不应外推到多参考连续性。",
+      "evaluation_basis": "12 月 18 日快照：图生榜可灵 1415、4106 场；Seedance 2.0 为 1311、9070 场，差 +104。多图榜可灵 1276、598 场；基线 1266、7008 场，差 +10；Seedance 2.5 为 1302。人类偏好榜不测换脸、口型、返工率，可灵多图误差为 ±4.0。",
+      "pm_judgement": "相对 Seedance 2.0 标准版，可灵 4.5 在单首帧动画更受偏好；多参考场景优势尚弱，生产剧集与少儿不宜整体替换，动漫单图驱动可优先试。",
+      "recommended_action": "动漫单图打斗先试可灵 4.5；剧集多角色、多参考与少儿继续用 Seedance 2.0。各跑十条同首帧和多参考镜头，记录换脸、道具消失、可用秒数、返工率与单位成本。",
+      "evidence_links": {
+        "官方更新": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
+        "官方模型页": "https://kling.ai/feature/kling-4-5-preview",
+        "评测原文": "https://intelligence.ai/leaderboard/video/image-to-video",
+        "多图榜": "https://intelligence.ai/leaderboard/video/multi-to-video",
+        "榜单变更": "https://intelligence.ai/changelog"
+      },
+      "title_key": "imagetovideoleaderboard",
+      "reported_at": "2026-12-18T13:10:26.522091+00:00"
     }
   ]
 }
