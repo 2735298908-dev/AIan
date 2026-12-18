@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T18:59:12.026550+00:00",
+  "updated_at": "2026-12-18T21:10:49.866170+00:00",
   "seen": [
     {
       "url": "https://deepmind.google/blog/introducing-gemini-4-neon",
@@ -372,6 +372,12 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "title_key": "introducinggptlive12withfullduplexvideo",
       "seen_at": "2026-12-18T18:59:12.026550+00:00",
+      "rule_version": 4
+    },
+    {
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "title_key": "v21353",
+      "seen_at": "2026-12-18T21:10:49.866170+00:00",
       "rule_version": 4
     }
   ],
@@ -1978,6 +1984,33 @@
       "original_title": "Introducing GPT-Live-1.2 with full-duplex video",
       "title_key": "introducinggptlive12withfullduplexvideo",
       "reported_at": "2026-12-18T18:59:12.026550+00:00"
+    },
+    {
+      "event_id": "google-gemini-helium-release",
+      "kind": "release",
+      "importance": "A",
+      "model_or_product": "Gemini Helium",
+      "version": "",
+      "platform": "Google",
+      "type": "text",
+      "title": "Gemini Helium 正式发布｜同档智能更快更省，中文小说质量仍待验证",
+      "original_title": "Gemini Helium: fast AI for high-volume workloads",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "published_at": "2026-12-19T00:00:00+08:00",
+      "capability_change": "Google 于北京时间 12 月 19 日发布，Gemini API、AI Studio、Antigravity、Gemini 应用与企业产品陆续开放。它接替 Hydrogen，新增五档思考、自动长视频理解和百万上下文，面向高频文档、编码与并行子任务。",
+      "evaluation_basis": "AA v5.1 同快照：Helium Xhigh 与 Carbon High 均为 55；每任务成本 3.80 对 8.80 美元，耗时 11.0 对 26.8 分钟。Vals 另测 Helium High 为 63.55%，低于 Hydrogen 67.30%，但更快。通用与编码评测均不代表中文小说；三类中文社媒未见可核验同条件原帖。",
+      "pm_judgement": "相对 Gemini 4 Carbon High，Helium 在通用同榜持平且更快更省，适合批量大纲整理和章节质检；人物、对白、伏笔与跨章稳定性尚无直测，小说正文先不替换。",
+      "recommended_action": "小说正文继续用 Gemini 4 Carbon High；Helium 先跑十章大纲、摘要、人物关系、时间线和伏笔清单，记录矛盾、漏项、返工率及单位合格章节成本，再决定是否分流。",
+      "evidence_links": {
+        "官方公告": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "官方文档": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+        "官方模型卡": "https://deepmind.google/models/model-cards/gemini-helium/",
+        "评测原文": "https://artificialanalysis.ai/models/gemini-helium",
+        "同榜快照": "https://artificialanalysis.ai/leaderboards/models/",
+        "Vals评测": "https://vals-ai.com/models/google_gemini-helium"
+      },
+      "title_key": "geminiheliumfastaiforhighvolumeworkloads",
+      "reported_at": "2026-12-18T21:10:49.866170+00:00"
     }
   ]
 }
