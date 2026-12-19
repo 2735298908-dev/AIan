@@ -1,25 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T21:10:49.866170+00:00",
+  "updated_at": "2026-12-19T16:11:19.855422+00:00",
   "seen": [
-    {
-      "url": "https://deepmind.google/blog/introducing-gemini-4-neon",
-      "title_key": "introducinggemini4neon",
-      "seen_at": "2026-11-18T22:04:18.437176+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328",
-      "title_key": "v21328",
-      "seen_at": "2026-11-19T03:37:49.716798+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://openai.com/index/practical-guide-building-gpt-6",
-      "title_key": "officialmodelpageupdatedpracticalguidebuildinggpt6",
-      "seen_at": "2026-11-19T03:37:49.716798+00:00",
-      "rule_version": 3
-    },
     {
       "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now",
       "title_key": "nvidiartxsparkcompactdesktopsoutnow",
@@ -2011,6 +1993,33 @@
       },
       "title_key": "geminiheliumfastaiforhighvolumeworkloads",
       "reported_at": "2026-12-18T21:10:49.866170+00:00"
+    },
+    {
+      "event_id": "meta-muse-video-2-release",
+      "kind": "release",
+      "importance": "S",
+      "model_or_product": "Muse Video 2",
+      "version": "",
+      "platform": "Meta",
+      "type": "video",
+      "title": "Muse Video 2 正式发布｜多参考同步音画登顶盲评，剧集流程值得小样",
+      "original_title": "Tell Your Story With New Muse Image and Video Features",
+      "url": "https://ai.meta.com/media-generation",
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "capability_change": "Meta 于 12 月 16 日正式发布，Muse 与 Meta Model API 已可用，并开始升级 Meta AI、Instagram、Edits 和 WhatsApp。Video 2 支持文本、图像、视频或音频参考，生成最长三十秒的同步音画，并可延长、组合多场景和按时间点编辑。",
+      "evaluation_basis": "Intelligence 12 月 19 日同榜：图生 Muse 为 1426、10571 场，Seedance 2.0 为 1312、9080 场；多图为 1382、2547 场对 1250、7046 场。AA 文生盲评 Muse 为 1260、6090 票。偏好榜不等于换脸、口型和可用秒数实测，当前仅 720p。",
+      "pm_judgement": "相对 Seedance 2.0 标准版，Muse Video 2 在单图和多参考偏好均明显领先，文本成片与编辑也更强；但仅支持高清输出，剧集换脸、长对白与少儿成片还没验证，先小样后替换。",
+      "recommended_action": "剧集多参考和动漫首帧先并行试 Muse Video 2；少儿成片及需更高清交付先留 Seedance 2.0。用同一角色测试多镜头对白、打斗和延长，记录换脸、口型、闪烁、可用秒数、返工率与单位成本。",
+      "evidence_links": {
+        "官方公告": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+        "官方模型页": "https://ai.meta.com/media-generation",
+        "评测原文": "https://intelligence.ai/leaderboard/video/image-to-video",
+        "多图盲评": "https://intelligence.ai/leaderboard/video/multi-to-video",
+        "AA文生盲评": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+        "Arena图生盲评": "https://arena.ai/leaderboard/video/image-to-video/models/muse-video-2-leu7"
+      },
+      "title_key": "tellyourstorywithnewmuseimageandvideofeatures",
+      "reported_at": "2026-12-19T16:11:19.855422+00:00"
     }
   ]
 }
