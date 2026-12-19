@@ -2,6 +2,55 @@
   "schema": 1,
   "events": [
     {
+      "id": "meta-muse-video-2-release",
+      "kind": "release",
+      "level": "S",
+      "category": "video",
+      "verified": true,
+      "vendor": "Meta",
+      "model": "Muse Video 2",
+      "date": "2026-12-16",
+      "original_title": "Tell Your Story With New Muse Image and Video Features",
+      "title": "Muse Video 2 正式发布｜多参考同步音画登顶盲评，剧集流程值得小样",
+      "official": "https://ai.meta.com/media-generation",
+      "change": "Meta 于 12 月 16 日正式发布，Muse 与 Meta Model API 已可用，并开始升级 Meta AI、Instagram、Edits 和 WhatsApp。Video 2 支持文本、图像、视频或音频参考，生成最长三十秒的同步音画，并可延长、组合多场景和按时间点编辑。",
+      "evidence": "Intelligence 12 月 19 日同榜：图生 Muse 为 1426、10571 场，Seedance 2.0 为 1312、9080 场；多图为 1382、2547 场对 1250、7046 场。AA 文生盲评 Muse 为 1260、6090 票。偏好榜不等于换脸、口型和可用秒数实测，当前仅 720p。",
+      "vs_baseline": "相对 Seedance 2.0 标准版，Muse Video 2 在单图和多参考偏好均明显领先，文本成片与编辑也更强；但仅支持高清输出，剧集换脸、长对白与少儿成片还没验证，先小样后替换。",
+      "action": "剧集多参考和动漫首帧先并行试 Muse Video 2；少儿成片及需更高清交付先留 Seedance 2.0。用同一角色测试多镜头对白、打斗和延长，记录换脸、口型、闪烁、可用秒数、返工率与单位成本。",
+      "links": {
+        "官方公告": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+        "官方模型页": "https://ai.meta.com/media-generation",
+        "评测原文": "https://intelligence.ai/leaderboard/video/image-to-video",
+        "多图盲评": "https://intelligence.ai/leaderboard/video/multi-to-video",
+        "AA文生盲评": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+        "Arena图生盲评": "https://arena.ai/leaderboard/video/image-to-video/models/muse-video-2-leu7"
+      }
+    },
+    {
+      "id": "meta-muse-image-2-release",
+      "kind": "release",
+      "level": "A",
+      "category": "image",
+      "verified": true,
+      "vendor": "Meta",
+      "model": "Muse Image 2",
+      "date": "2026-12-16",
+      "original_title": "Tell Your Story With New Muse Image and Video Features",
+      "title": "Muse Image 2 正式发布｜低成本文生图领先固定基线，连续改图仍待验证",
+      "official": "https://ai.meta.com/media-generation",
+      "change": "Meta 于 12 月 16 日正式发布，Muse 与 Meta Model API 已可用，并开始进入 Meta AI、Instagram、Edits、WhatsApp 及广告创意工具。Image 2 强化写实、海报文字和局部精修，也可作为视频关键帧按指定时点修改光线和镜头。",
+      "evidence": "Arena 12 月 16 日文生图：Muse Image 2 为 1368、7059 票，Nano Banana 3 为 1341，差值为正二十七；Muse 成本中位为每图一美分。多图编辑居第四，但无基线同榜可比值。偏好榜不测定妆连续性、少儿可读性、动漫三视图或多轮返工率。",
+      "vs_baseline": "相对 Nano Banana 3，Muse Image 2 在同榜文生图偏好领先且单图成本低，广告海报和批量素材更值得试；连续定妆、少儿和动漫角色稳定仍没验证，暂不整体换。",
+      "action": "广告海报和批量素材先试 Muse Image 2；剧集定妆、少儿与动漫角色继续用 Nano Banana 3。用同一角色做三视图、五轮换装和六格分镜，统计一致率、文字错误、返工率与单位合格图成本。",
+      "links": {
+        "官方公告": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+        "官方模型页": "https://ai.meta.com/media-generation",
+        "评测原文": "https://arena.ai/leaderboard/image/text-to-image/models/muse-image-2-emqf",
+        "Arena总榜": "https://arena.ai/leaderboard/image/text-to-image",
+        "Intelligence变更": "https://intelligence.ai/changelog"
+      }
+    },
+    {
       "id": "google-gemini-helium-release",
       "kind": "release",
       "level": "A",
@@ -408,27 +457,26 @@
     },
     "image": {
       "date": "2026-12-16",
-      "scores": "基线 Nano Banana 3：AA 文生图 1212、指令编辑 1191（12-15）。GPT Image 2.6 Sunburst Max 同榜 +52 / +21，FLUX 3.1 Quality −29 / −21，Seedream 5.5 −79 / −34，均未变。Hy Image3.5 本轮新增：暂无同榜分差；官方确认文生图、图生图与 2K 标准图，2K 标准图 ¥0.20、透明图 ¥0.30。剧集、少儿、动漫暂无可靠独立评测。",
-      "application": "广告海报和局部改图先试 Hy Image3.5，腾讯云接入和价格适合小样。剧集定妆、少儿与动漫角色继续用 Nano Banana 3，一致性还没验证，先别换。",
+      "scores": "基线 Nano Banana 3：Arena 文生图 1341。Muse Image 2 为 1368（7059票），同榜 +27，成本中位 $0.01/图；多图编辑 1480 居第4，但无基线同榜可比值。GPT Image 2.5 Sunburst 为 1428，+87；Seedream 5.5 为 1294，−47。以上是偏好榜，不等于剧集定妆、少儿可读性或动漫三视图实测；局部重绘与跨轮一致性待测。",
+      "application": "广告海报和低成本批量图先试 Muse Image 2；剧集定妆、少儿与动漫角色先留 Nano Banana 3，连续改图还没验证，先别换。",
       "links": {
-        "文生图": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
-        "指令编辑": "https://artificialanalysis.ai/image/leaderboard/editing",
-        "Hy Image3.5官方": "https://hunyuan.tencent.com/blog",
-        "Hy Image3.5模型列表": "https://cloud.tencent.com/document/product/1823/130051",
-        "Hy Image3.5价格": "https://cloud.tencent.com/document/product/1823/130055/"
+        "Muse与基线同榜": "https://arena.ai/leaderboard/image/text-to-image/models/muse-image-2-emqf",
+        "Arena文生图": "https://arena.ai/leaderboard/image/text-to-image",
+        "官方公告": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+        "官方模型页": "https://ai.meta.com/media-generation"
       }
     },
     "video": {
-      "date": "2026-12-18",
-      "scores": "基线 Dreamina Seedance 2.0 标准版：Intelligence 图生 1311（9070 场）、多图 1266（7008 场），12 月 18 日。Kling 4.5 Preview 图生 1415（4106 场），同榜 +104；多图 1276（598 场），+10，且低于 Seedance 2.5 的 1302。性能：优势集中单首帧动画；多参考、跨镜头换脸、口型与可用秒数待测。成本：该榜无同口径价格；EVA 网关数据仅作接入风险参考。",
-      "application": "动漫单首帧先试可灵 4.5，盲评优势明确。剧集多参考与少儿继续用 Seedance 2.0，换脸和口型还没验证，先别换。",
+      "date": "2026-12-19",
+      "scores": "基线 Dreamina Seedance 2.0 标准版：Intelligence 图生 1312（9080场）、多图 1250（7046场）。Muse Video 2 图生 1426（10571场），同榜 +114；多图 1382（2547场），+132。Arena 文生 1595，基线 1480，+115；图生 1580，基线 1482，+98。Muse 仅 720p、最长30秒、$4.80/分钟；偏好榜不测换脸、长对白稳定和单位可用秒成本。",
+      "application": "剧集多参考和动漫首帧先试 Muse Video 2，盲评已明显领先；少儿成片及需更高清交付先留 Seedance 2.0，换脸与长对白还没验证。",
       "links": {
-        "图生盲评": "https://intelligence.ai/leaderboard/video/image-to-video",
-        "多图盲评": "https://intelligence.ai/leaderboard/video/multi-to-video",
-        "文生视频": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-        "图生视频": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
-        "可灵小样": "https://kovapi.com/zh/model/kling-4.5-preview",
-        "网关稳定性": "https://www.eveapis.com/benchmarks"
+        "图生同榜": "https://intelligence.ai/leaderboard/video/image-to-video",
+        "多图同榜": "https://intelligence.ai/leaderboard/video/multi-to-video",
+        "Arena文生": "https://arena.ai/leaderboard/video/text-to-video/models/muse-video-2-ugk5",
+        "Arena图生": "https://arena.ai/leaderboard/video/image-to-video/models/muse-video-2-leu7",
+        "AA文生": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+        "官方公告": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
       }
     }
   }
