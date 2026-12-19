@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T05:56:45.850447+00:00",
+  "updated_at": "2026-12-19T05:45:21.339890+00:00",
   "items": [
     {
       "url": "https://runway.com/news/company-news/the-next-phase-of-enterprise-video-generation",
@@ -441,6 +441,11 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
       "title_key": "01780",
       "reported_at": "2026-12-17T06:39:59.314840+00:00"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "title_key": "introducinggptlive12withfullduplexvideo",
+      "reported_at": "2026-12-19T05:45:21.339890+00:00"
     }
   ]
 }
