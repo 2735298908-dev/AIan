@@ -2,6 +2,30 @@
   "schema": 1,
   "events": [
     {
+      "id": "meta-muse-image-2-release",
+      "kind": "release",
+      "level": "A",
+      "category": "image",
+      "verified": true,
+      "vendor": "Meta",
+      "model": "Muse Image 2",
+      "date": "2026-12-16",
+      "original_title": "Tell Your Story With New Muse Image and Video Features",
+      "title": "Muse Image 2 正式发布｜低成本文生图领先固定基线，连续改图仍待验证",
+      "official": "https://ai.meta.com/media-generation",
+      "change": "Meta 于 12 月 16 日正式发布，Muse 与 Meta Model API 已可用，并开始进入 Meta AI、Instagram、Edits、WhatsApp 及广告创意工具。Image 2 强化写实、海报文字和局部精修，也可作为视频关键帧按指定时点修改光线和镜头。",
+      "evidence": "Arena 12 月 16 日文生图：Muse Image 2 为 1368、7059 票，Nano Banana 3 为 1341，差值为正二十七；Muse 成本中位为每图一美分。多图编辑居第四，但无基线同榜可比值。偏好榜不测定妆连续性、少儿可读性、动漫三视图或多轮返工率。",
+      "vs_baseline": "相对 Nano Banana 3，Muse Image 2 在同榜文生图偏好领先且单图成本低，广告海报和批量素材更值得试；连续定妆、少儿和动漫角色稳定仍没验证，暂不整体换。",
+      "action": "广告海报和批量素材先试 Muse Image 2；剧集定妆、少儿与动漫角色继续用 Nano Banana 3。用同一角色做三视图、五轮换装和六格分镜，统计一致率、文字错误、返工率与单位合格图成本。",
+      "links": {
+        "官方公告": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+        "官方模型页": "https://ai.meta.com/media-generation",
+        "评测原文": "https://arena.ai/leaderboard/image/text-to-image/models/muse-image-2-emqf",
+        "Arena总榜": "https://arena.ai/leaderboard/image/text-to-image",
+        "Intelligence变更": "https://intelligence.ai/changelog"
+      }
+    },
+    {
       "id": "meta-muse-video-2-release",
       "kind": "release",
       "level": "S",
@@ -24,30 +48,6 @@
         "多图盲评": "https://intelligence.ai/leaderboard/video/multi-to-video",
         "AA文生盲评": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
         "Arena图生盲评": "https://arena.ai/leaderboard/video/image-to-video/models/muse-video-2-leu7"
-      }
-    },
-    {
-      "id": "meta-muse-image-2-release",
-      "kind": "release",
-      "level": "A",
-      "category": "image",
-      "verified": true,
-      "vendor": "Meta",
-      "model": "Muse Image 2",
-      "date": "2026-12-16",
-      "original_title": "Tell Your Story With New Muse Image and Video Features",
-      "title": "Muse Image 2 正式发布｜低成本文生图领先固定基线，连续改图仍待验证",
-      "official": "https://ai.meta.com/media-generation",
-      "change": "Meta 于 12 月 16 日正式发布，Muse 与 Meta Model API 已可用，并开始进入 Meta AI、Instagram、Edits、WhatsApp 及广告创意工具。Image 2 强化写实、海报文字和局部精修，也可作为视频关键帧按指定时点修改光线和镜头。",
-      "evidence": "Arena 12 月 16 日文生图：Muse Image 2 为 1368、7059 票，Nano Banana 3 为 1341，差值为正二十七；Muse 成本中位为每图一美分。多图编辑居第四，但无基线同榜可比值。偏好榜不测定妆连续性、少儿可读性、动漫三视图或多轮返工率。",
-      "vs_baseline": "相对 Nano Banana 3，Muse Image 2 在同榜文生图偏好领先且单图成本低，广告海报和批量素材更值得试；连续定妆、少儿和动漫角色稳定仍没验证，暂不整体换。",
-      "action": "广告海报和批量素材先试 Muse Image 2；剧集定妆、少儿与动漫角色继续用 Nano Banana 3。用同一角色做三视图、五轮换装和六格分镜，统计一致率、文字错误、返工率与单位合格图成本。",
-      "links": {
-        "官方公告": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-        "官方模型页": "https://ai.meta.com/media-generation",
-        "评测原文": "https://arena.ai/leaderboard/image/text-to-image/models/muse-image-2-emqf",
-        "Arena总榜": "https://arena.ai/leaderboard/image/text-to-image",
-        "Intelligence变更": "https://intelligence.ai/changelog"
       }
     },
     {
