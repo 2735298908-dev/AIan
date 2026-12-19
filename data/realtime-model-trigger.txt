@@ -10,7 +10,7 @@
       "vendor": "Meta",
       "model": "Muse Image 2",
       "date": "2026-12-16",
-      "original_title": "Tell Your Story With New Muse Image and Video Features",
+      "original_title": "Create studio-quality AI images and videos",
       "title": "Muse Image 2 正式发布｜低成本文生图领先固定基线，连续改图仍待验证",
       "official": "https://ai.meta.com/media-generation",
       "change": "Meta 于 12 月 16 日正式发布，Muse 与 Meta Model API 已可用，并开始进入 Meta AI、Instagram、Edits、WhatsApp 及广告创意工具。Image 2 强化写实、海报文字和局部精修，也可作为视频关键帧按指定时点修改光线和镜头。",
