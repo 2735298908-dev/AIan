@@ -1,13 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T16:11:19.855422+00:00",
+  "updated_at": "2026-12-20T03:12:13.806491+00:00",
   "seen": [
-    {
-      "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now",
-      "title_key": "nvidiartxsparkcompactdesktopsoutnow",
-      "seen_at": "2026-11-19T22:14:30.914105+00:00",
-      "rule_version": 3
-    },
     {
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0",
       "title_key": "01710",
@@ -364,24 +358,6 @@
     }
   ],
   "notifications": [
-    {
-      "importance": "A",
-      "title": "Runway 视频生成正式发布",
-      "model_or_product": "Runway",
-      "version": "",
-      "capability_change": "官方正式发布了 Runway，重点涉及视频生成。",
-      "type": "AIGC视频",
-      "pm_judgement": "该更新可能影响 AI 产品的能力边界、模型选型或成本。",
-      "evaluation_basis": "待实测",
-      "evaluation_strengths": "待实测：暂不下优点结论，重点验证官方所述核心能力是否稳定。",
-      "evaluation_weaknesses": "待实测：重点验证边界场景、提示词遵循、稳定性、时延与成本。",
-      "recommended_action": "建议阅读官方原文，并结合业务场景完成小样本评测。",
-      "platform": "Runway",
-      "url": "https://runway.com/news/company-news/the-next-phase-of-enterprise-video-generation",
-      "published_at": "2026-08-21T07:32:55.990000+08:00",
-      "original_title": "Runway News | The Next Phase of Enterprise Video Generation",
-      "reported_at": "2026-08-21T17:48:46.918863+00:00"
-    },
     {
       "importance": "A",
       "title": "Seedance Review 2026 原生音频价格调整",
@@ -2020,6 +1996,33 @@
       },
       "title_key": "tellyourstorywithnewmuseimageandvideofeatures",
       "reported_at": "2026-12-19T16:11:19.855422+00:00"
+    },
+    {
+      "event_id": "meta-muse-glimmer-1-5-release",
+      "kind": "release",
+      "importance": "A",
+      "model_or_product": "Muse Glimmer 1.5",
+      "version": "",
+      "platform": "Meta",
+      "type": "text",
+      "title": "Muse Glimmer 1.5 开放权重｜三十亿级本地模型能力跃升，小说正文仍待验证",
+      "original_title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+      "url": "https://ai.meta.com/llama",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "capability_change": "Meta 于 12 月 18 日正式发布并开放权重，提供全精度、两种四比特量化版和本地推理工具。新版本在同为三百亿参数下加入视频输入、百万上下文和更强智能体、编码能力，可在单张消费级显卡或兼容 Mac 本地运行。",
+      "evaluation_basis": "Artificial Analysis v5.1 显示它在四百亿参数以下开放权重模型中领先，智能体与终端任务较上一版显著提升。该评测不测中文小说；知识准确性仍是短板，托管成本、人物对白、伏笔和稳定续写暂无可比数据。",
+      "pm_judgement": "相对 Gemini 4 Carbon High，它更适合离线保密和本地批量质检，但综合能力仍弱，中文小说质量也没验证；正文保留 Gemini 4 Carbon High，只试大纲与时间线审核。",
+      "recommended_action": "需本地处理的小说资料可先试 Muse Glimmer 1.5。用十章大纲、人物关系、时间线和伏笔清单做同题对照，记录跨章矛盾、漏项、返工率、显存占用与单位合格章节成本；正文暂不迁移。",
+      "evidence_links": {
+        "官方公告": "https://research.meta.ai/blog/muse-glimmer-1-5",
+        "官方模型页": "https://dev.meta.ai/models/muse-glimmer",
+        "官方模型卡": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-assistant",
+        "评测原文": "https://artificialanalysis.ai/models/muse-glimmer-1-5",
+        "AA独立解读": "https://artificialanalysis.ai/es/articles/meta-muse-glimmer-1-5",
+        "Meta开发者页": "https://ai.meta.com/llama"
+      },
+      "title_key": "museglimmer15pushingthefrontieroflocalagenticmodels",
+      "reported_at": "2026-12-20T03:12:13.806491+00:00"
     }
   ]
 }
