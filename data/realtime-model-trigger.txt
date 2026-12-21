@@ -2,6 +2,52 @@
   "schema": 1,
   "events": [
     {
+      "id": "anthropic-claude-opus-5-6-aa-v5-1-evaluation",
+      "kind": "evaluation",
+      "level": "S",
+      "category": "text",
+      "verified": true,
+      "vendor": "Anthropic",
+      "model": "Claude Opus 5.6",
+      "date": "2026-12-22",
+      "original_title": "Claude Opus 5.6: Intelligence, Performance & Price Analysis",
+      "title": "Claude Opus 5.6 独立评测上线｜通用专业任务领先基线，小说仍待直测",
+      "official": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+      "change": "Artificial Analysis 已在同一套评测完成五档测试。高档领先固定文本基线，最高档登顶；这补上上一轮发布时缺少独立评测的关键证据。开放状态不变，仍已通过 Claude API 与主流云平台正式可用。",
+      "evidence": "AA v5.1：Opus 高档 61，较 Carbon High +6；最高档 65，任务成本 11.37 美元，较基线高 2.57 美元，输出 19.9 万 token。该英文通用套件不测中文小说，推理时长暂缺；三类中文社媒未见可核验同题原帖。",
+      "vs_baseline": "相对 Gemini 4 Carbon High，Claude Opus 5.6 更适合通用专业与智能体难题，但人物、对白、伏笔和跨章稳定性没验证，小说正文先不换。",
+      "action": "专业任务可把 Claude Opus 5.6 纳入高难样本复测；小说继续用 Gemini 4 Carbon High，并用十章盲测记录矛盾、伏笔漏收、文风漂移、返工率与单位合格章节成本。",
+      "links": {
+        "官方模型页": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+        "评测原文": "https://artificialanalysis.ai/models/claude-opus-5-6",
+        "固定基线": "https://artificialanalysis.ai/models/gemini-4-carbon",
+        "评测方法": "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
+      }
+    },
+    {
+      "id": "anthropic-claude-sonnet-5-6-aa-v5-1-evaluation",
+      "kind": "evaluation",
+      "level": "A",
+      "category": "text",
+      "verified": true,
+      "vendor": "Anthropic",
+      "model": "Claude Sonnet 5.6",
+      "date": "2026-12-22",
+      "original_title": "Claude Sonnet 5.6: Intelligence, Performance & Price Analysis",
+      "title": "Claude Sonnet 5.6 独立评测上线｜高档接近基线，最高档更强且成本更低",
+      "official": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+      "change": "Artificial Analysis 已在同一套评测完成五档测试。高档接近固定文本基线，最高档则超过基线且任务成本更低；这补上上一轮发布时缺少独立评测的关键证据。开放状态不变，仍已通过 Claude API 与主流云平台正式可用。",
+      "evidence": "AA v5.1：Sonnet 高档 54，较 Carbon High -1；最高档 59，+4，任务成本 7.82 美元，较基线低 0.98 美元，输出 22.1 万 token。该英文通用套件不测中文小说，推理时长暂缺；三类中文社媒未见可核验同题原帖。",
+      "vs_baseline": "相对 Gemini 4 Carbon High，Claude Sonnet 5.6 更适合低成本批量专业任务；中文人物、对白、伏笔和跨章稳定性没验证，小说正文先保留基线。",
+      "action": "批量大纲整理、资料分析和章节质检可试 Claude Sonnet 5.6；正文先不换。用同一十章样稿记录人物错位、时间线矛盾、伏笔漏收、文风漂移、返工率与单位合格章节成本。",
+      "links": {
+        "官方模型页": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+        "评测原文": "https://artificialanalysis.ai/models/claude-sonnet-5-6",
+        "固定基线": "https://artificialanalysis.ai/models/gemini-4-carbon",
+        "评测方法": "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
+      }
+    },
+    {
       "id": "anthropic-claude-opus-5-6-release",
       "kind": "release",
       "level": "S",
@@ -542,14 +588,15 @@
   "comparison": {
     "text": {
       "date": "2026-12-22",
-      "scores": "基线 Gemini 4 Carbon High：AA v5.1 为55、每任务8.80美元、26.8分钟、百万上下文。Claude Opus 5.6 与 Sonnet 5.6 暂无同榜分差和小说直测；两者均百万上下文、12.8万输出，价格分别为每百万输入/输出4/20与2/10美元，较5.5不变。GPT‑Ada 仍仅受邀，Vals RSI 较GPT‑6.2 Astra +9.30。性能与小说边界待复核。",
-      "application": "中文小说正文继续用 Gemini 4 Carbon High；Claude Opus 5.6 和 Sonnet 5.6 还没直测，先做人物、对白与伏笔小样。",
+      "scores": "基线 Gemini 4 Carbon High：AA v5.1 为55、每任务8.80美元、24.4分钟、输出13.4万token。Claude Opus 5.6 High为61，+6；Max为65，+10，每任务11.37美元，较基线+2.57，时长待复核。Claude Sonnet 5.6 High为54，−1；Max为59，+4，每任务7.82美元，较基线−0.98，时长待复核。均为英文通用套件，中文小说暂无可比数据。",
+      "application": "中文小说正文继续用 Gemini 4 Carbon High；高难任务试 Claude Opus 5.6，批量大纲与质检试 Sonnet 5.6，小说还没验证。",
       "links": {
-        "基线与同榜": "https://artificialanalysis.ai/leaderboards/models/",
+        "固定基线": "https://artificialanalysis.ai/models/gemini-4-carbon",
+        "Opus评测": "https://artificialanalysis.ai/models/claude-opus-5-6",
+        "Sonnet评测": "https://artificialanalysis.ai/models/claude-sonnet-5-6",
+        "评测方法": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
         "Opus官方": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
-        "Sonnet官方": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
-        "官方模型总览": "https://platform.claude.com/docs/en/models/overview",
-        "GPT-Ada评测": "https://www.vals.ai/models/openai_gpt-ada"
+        "Sonnet官方": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview"
       }
     },
     "image": {
