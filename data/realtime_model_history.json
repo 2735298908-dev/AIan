@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T19:10:24.831199+00:00",
+  "updated_at": "2026-12-21T20:12:07.436339+00:00",
   "seen": [
     {
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
@@ -2026,6 +2026,57 @@
       },
       "title_key": "introducingopenaivoyager",
       "reported_at": "2026-12-21T19:10:24.831199+00:00"
+    },
+    {
+      "event_id": "anthropic-claude-opus-5-6-release",
+      "kind": "release",
+      "importance": "S",
+      "model_or_product": "Claude Opus 5.6",
+      "version": "",
+      "platform": "Anthropic",
+      "type": "text",
+      "title": "Claude Opus 5.6 正式上线｜长时智能体与视觉编码升级，小说质量待验证",
+      "original_title": "Claude Opus 5.6",
+      "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+      "published_at": "2026-12-22T00:00:00+08:00",
+      "capability_change": "Anthropic 于美国时间 12 月 21 日发布，北京时间 12 月 22 日已在 Claude API、主流云平台正式可用。价格与 Opus 5.5 相同，新增三维场景、模拟与动画解释器编码能力，并把严格工具上限提高到二百五十六个。",
+      "evaluation_basis": "官方规格为百万上下文、十二万八千最大输出，输入与输出单价分别为每百万四美元和二十美元。暂无可靠独立评测或中文小说直测；三十天数据保留通常为必需，结构化输出可能失败，部分无害科研请求也可能被拦截。",
+      "pm_judgement": "相对 Gemini 4 Carbon High，Claude Opus 5.6 更适合长时编码、视觉工作流和复杂工具编排；中文人物、对白、伏笔与跨章稳定性没有直测，小说正文继续用 Gemini 4 Carbon High。",
+      "recommended_action": "长时智能体和视觉编码可小流量试用；小说团队先不迁移。用十章大纲、人物关系、时间线、伏笔回收与长篇改稿做盲测，记录跨章矛盾、文风漂移、返工率及单位合格章节成本。",
+      "evidence_links": {
+        "官方模型页": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+        "官方变更说明": "https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6",
+        "官方模型总览": "https://platform.claude.com/docs/en/models/overview",
+        "官方安全说明": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "媒体核验": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/"
+      },
+      "title_key": "claudeopus56",
+      "reported_at": "2026-12-21T20:12:07.436339+00:00"
+    },
+    {
+      "event_id": "anthropic-claude-sonnet-5-6-release",
+      "kind": "release",
+      "importance": "A",
+      "model_or_product": "Claude Sonnet 5.6",
+      "version": "",
+      "platform": "Anthropic",
+      "type": "text",
+      "title": "Claude Sonnet 5.6 正式上线｜速度与智能档更新，小说仍需同题小样",
+      "original_title": "Claude Sonnet 5.6",
+      "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+      "published_at": "2026-12-22T00:00:00+08:00",
+      "capability_change": "Anthropic 于美国时间 12 月 21 日发布，北京时间 12 月 22 日已在 Claude API、主流云平台正式可用。它面向边界明确的编码、智能体、数据分析和内容创作，默认思考档从上一版的高档改为中档，价格保持不变。",
+      "evaluation_basis": "官方规格为百万上下文、十二万八千最大输出，输入与输出单价分别为每百万二美元和十美元。暂无可靠独立评测或中文小说直测；思考无法关闭，结构化输出可能失败，旧版扩展批处理输出不可用。",
+      "pm_judgement": "相对 Gemini 4 Carbon High，Claude Sonnet 5.6 成本更低且适合批量内容与智能体任务；中文人物关系、对白文风和伏笔回收没有同题证据，小说正文先保留 Gemini 4 Carbon High。",
+      "recommended_action": "批量大纲整理、资料分析和章节质检可先试 Claude Sonnet 5.6；正文先不换。用同一十章样稿比较人物错位、时间线矛盾、伏笔漏收、文风漂移、返工率与单位合格章节成本。",
+      "evidence_links": {
+        "官方模型页": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+        "官方变更说明": "https://platform.claude.com/docs/en/models/sonnet-5-6/whats-new-sonnet-5-6",
+        "官方模型总览": "https://platform.claude.com/docs/en/models/overview",
+        "媒体核验": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/"
+      },
+      "title_key": "claudesonnet56",
+      "reported_at": "2026-12-21T20:12:07.436339+00:00"
     }
   ]
 }
