@@ -1,12 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T05:41:35.260613+00:00",
+  "updated_at": "2026-12-21T06:23:58.960004+00:00",
   "items": [
-    {
-      "url": "https://updates.midjourney.com/changelog-8-20-26",
-      "title_key": "changelog82026",
-      "reported_at": "2026-08-23T00:58:17.877221+00:00"
-    },
     {
       "url": "https://updates.midjourney.com/edit-model-for-v8",
       "title_key": "editmodelforv8",
