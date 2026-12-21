@@ -1,31 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T03:12:13.806491+00:00",
+  "updated_at": "2026-12-21T19:10:24.831199+00:00",
   "seen": [
-    {
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0",
-      "title_key": "01710",
-      "seen_at": "2026-11-20T03:27:01.897668+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329",
-      "title_key": "v21329",
-      "seen_at": "2026-11-20T03:27:01.897668+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://openai.com/index/codex-security-now-in-research-preview",
-      "title_key": "codexsecuritynowinresearchpreview",
-      "seen_at": "2026-11-20T21:14:23.684472+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
-      "title_key": "v21330",
-      "seen_at": "2026-11-21T02:25:46.627725+00:00",
-      "rule_version": 3
-    },
     {
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
       "title_key": "01720",
@@ -2023,6 +1999,33 @@
       },
       "title_key": "museglimmer15pushingthefrontieroflocalagenticmodels",
       "reported_at": "2026-12-20T03:12:13.806491+00:00"
+    },
+    {
+      "event_id": "openai-gpt-ada-limited-preview",
+      "kind": "release",
+      "importance": "S",
+      "model_or_product": "GPT-Ada",
+      "version": "",
+      "platform": "OpenAI",
+      "type": "text",
+      "title": "GPT‑Ada 限定预览｜科研与长时智能体显著跃升，中文小说仍待验证",
+      "original_title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager/",
+      "published_at": "2026-12-21T00:00:00+08:00",
+      "capability_change": "OpenAI 于 12 月 21 日通过 Voyager 向少量受邀企业和研究机构开放 GPT‑Ada，可在 Codex、OpenAI API 与合作平台使用。它面向科研、芯片、机器人和复杂软件工程，不是 ChatGPT 公测或常规 API 全量上线，价格未公布。",
+      "evaluation_basis": "Epoch 预发布评测中，GPT‑Ada 的 ECI 为178、GPT‑6.2 Astra 为172；MirrorCode 91% 对68%，FrontierMath Erdős 25/68 对7/68。Vals RSI 为38.31 对29.01，领先9.30点。均不测中文小说；生物知识部分指标反而略低，访问与成本受限。",
+      "pm_judgement": "相对 Gemini 4 Carbon High，GPT‑Ada 的科研与长时智能体能力更值得关注，但没有同榜小说证据且目前不可普遍接入；小说正文继续用 Gemini 4 Carbon High。",
+      "recommended_action": "科研、芯片或复杂软件项目可提交 Voyager 申请；小说团队暂不迁移。若获访问，用十章大纲、人物关系、时间线、伏笔回收和长篇改稿做盲测，记录跨章矛盾、文风漂移、返工率及单位合格章节成本。",
+      "evidence_links": {
+        "官方公告": "https://openai.com/index/voyager/",
+        "官方科研案例": "https://openai.com/index/gpt-ada-physics/",
+        "官方系统卡": "https://deploymentsafety.openai.com/gpt-ada/evaluations-used-to-assess-critical-ai-self-improvement-capabilities",
+        "评测原文": "https://www.vals.ai/models/openai_gpt-ada",
+        "Epoch评测": "https://epoch.ai/eci",
+        "申请入口": "https://openai.com/form/voyager/"
+      },
+      "title_key": "introducingopenaivoyager",
+      "reported_at": "2026-12-21T19:10:24.831199+00:00"
     }
   ]
 }
