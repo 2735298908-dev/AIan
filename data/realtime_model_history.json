@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T22:13:00.524984+00:00",
+  "updated_at": "2026-12-21T23:11:42.312616+00:00",
   "seen": [
     {
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
@@ -2133,6 +2133,30 @@
       },
       "title_key": "claudesonnet56intelligenceperformancepriceanalysis",
       "reported_at": "2026-12-21T22:13:00.524984+00:00"
+    },
+    {
+      "event_id": "google-openai-meta-image-workflow-evaluation-2026-12-19",
+      "kind": "evaluation",
+      "importance": "A",
+      "model_or_product": "Nano Banana 3、GPT Image 2.6 与 Muse Image 2",
+      "version": "",
+      "platform": "Google、OpenAI、Meta",
+      "type": "image",
+      "title": "三款主流图片模型十题实测｜Nano 改图最稳，GPT 续页更强，Muse 双参考更省",
+      "original_title": "Nano Banana 3 vs GPT Image 2.6 vs Muse Image 2 in 10 Tests",
+      "url": "https://ai.meta.com/media-generation",
+      "published_at": "2026-12-19T00:00:00+08:00",
+      "capability_change": "十二月十九日公开的同题实测补上局部改图、绘本角色续页、双参考广告和中文排版证据；三款模型的开放状态未变。结果显示不同流程已有明确分工，不宜只按文生图偏好榜整体替换。",
+      "evaluation_basis": "十题共三十张首轮结果，含五题文生、三题单参考、两题双参考，均为一千像素档。局部改图非编辑区差异为 Nano 1.96、GPT 11.19、Muse 15.25，低者更稳；中位耗时分别为三十、二十六、三十秒。GPT 绘本续页保留角色纹理更好，Muse 双参考更省。每题仅一次，属商业平台创作者实测。",
+      "pm_judgement": "相对 Nano Banana 3，GPT Image 2.6 更适合少儿绘本角色续页，Muse Image 2 更适合低成本双参考广告；局部改图仍选 Nano，剧集定妆和动漫三视图先不换。",
+      "recommended_action": "局部换装和保背景继续用 Nano Banana 3；少儿绘本各做十页续写试 GPT Image 2.6，双参考商品广告试 Muse Image 2，并记录角色一致率、文字错误、返工率和单位合格图成本。",
+      "evidence_links": {
+        "官方模型页": "https://ai.meta.com/media-generation",
+        "评测原文": "https://claudeimagine.com/nano-banana-3-vs-gpt-image-2-6",
+        "Arena同榜": "https://arena.ai/leaderboard/image/text-to-image/models/muse-image-2-emqf"
+      },
+      "title_key": "nanobanana3vsgptimage26vsmuseimage2in10tests",
+      "reported_at": "2026-12-21T23:11:42.312616+00:00"
     }
   ]
 }
