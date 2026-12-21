@@ -2,6 +2,28 @@
   "schema": 1,
   "events": [
     {
+      "id": "google-openai-meta-image-workflow-evaluation-2026-12-19",
+      "kind": "evaluation",
+      "level": "A",
+      "category": "image",
+      "verified": true,
+      "vendor": "Google、OpenAI、Meta",
+      "model": "Nano Banana 3、GPT Image 2.6 与 Muse Image 2",
+      "date": "2026-12-19",
+      "original_title": "Nano Banana 3 vs GPT Image 2.6 vs Muse Image 2 in 10 Tests",
+      "title": "三款主流图片模型十题实测｜Nano 改图最稳，GPT 续页更强，Muse 双参考更省",
+      "official": "https://ai.meta.com/media-generation",
+      "change": "十二月十九日公开的同题实测补上局部改图、绘本角色续页、双参考广告和中文排版证据；三款模型的开放状态未变。结果显示不同流程已有明确分工，不宜只按文生图偏好榜整体替换。",
+      "evidence": "十题共三十张首轮结果，含五题文生、三题单参考、两题双参考，均为一千像素档。局部改图非编辑区差异为 Nano 1.96、GPT 11.19、Muse 15.25，低者更稳；中位耗时分别为三十、二十六、三十秒。GPT 绘本续页保留角色纹理更好，Muse 双参考更省。每题仅一次，属商业平台创作者实测。",
+      "vs_baseline": "相对 Nano Banana 3，GPT Image 2.6 更适合少儿绘本角色续页，Muse Image 2 更适合低成本双参考广告；局部改图仍选 Nano，剧集定妆和动漫三视图先不换。",
+      "action": "局部换装和保背景继续用 Nano Banana 3；少儿绘本各做十页续写试 GPT Image 2.6，双参考商品广告试 Muse Image 2，并记录角色一致率、文字错误、返工率和单位合格图成本。",
+      "links": {
+        "官方模型页": "https://ai.meta.com/media-generation",
+        "评测原文": "https://claudeimagine.com/nano-banana-3-vs-gpt-image-2-6",
+        "Arena同榜": "https://arena.ai/leaderboard/image/text-to-image/models/muse-image-2-emqf"
+      }
+    },
+    {
       "id": "anthropic-claude-opus-5-6-aa-v5-1-evaluation",
       "kind": "evaluation",
       "level": "S",
@@ -600,13 +622,13 @@
       }
     },
     "image": {
-      "date": "2026-12-16",
-      "scores": "基线 Nano Banana 3：Arena 文生图 1341。Muse Image 2 为 1368（7059票），同榜 +27，成本中位 $0.01/图；多图编辑 1480 居第4，但无基线同榜可比值。GPT Image 2.5 Sunburst 为 1428，+87；Seedream 5.5 为 1294，−47。以上是偏好榜，不等于剧集定妆、少儿可读性或动漫三视图实测；局部重绘与跨轮一致性待测。",
-      "application": "广告海报和低成本批量图先试 Muse Image 2；剧集定妆、少儿与动漫角色先留 Nano Banana 3，连续改图还没验证，先别换。",
+      "date": "2026-12-19",
+      "scores": "基线 Nano Banana 3：Arena 文生图 1341。Muse Image 2 为 1368、同榜 +27；GPT Image 2.5 Sunburst 为 1428、+87。新增十题三十张首轮一千像素实测：局部改图非编辑区差异 Nano 1.96、GPT Image 2.6 11.19、Muse 15.25，低者更稳；中位耗时 30、26、30 秒。GPT 续页角色纹理更稳，Muse 双参考最省；每题仅一次，暂无剧集定妆或动漫三视图合格率。",
+      "application": "剧集局部改图继续用 Nano Banana 3；少儿绘本续页试 GPT Image 2.6，双参考广告试 Muse Image 2。动漫三视图还没验证，先别换。",
       "links": {
         "Muse与基线同榜": "https://arena.ai/leaderboard/image/text-to-image/models/muse-image-2-emqf",
         "Arena文生图": "https://arena.ai/leaderboard/image/text-to-image",
-        "官方公告": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+        "评测原文": "https://claudeimagine.com/nano-banana-3-vs-gpt-image-2-6",
         "官方模型页": "https://ai.meta.com/media-generation"
       }
     },
