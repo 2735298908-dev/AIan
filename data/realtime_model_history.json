@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T23:11:42.312616+00:00",
+  "updated_at": "2026-12-22T00:11:43.111015+00:00",
   "seen": [
     {
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
@@ -336,6 +336,18 @@
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "title_key": "introducinggpt62cyberandcybercriticalmodelsindaybreak",
       "seen_at": "2026-12-21T22:13:00.524984+00:00",
+      "rule_version": 4
+    },
+    {
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "title_key": "howaiischangingairesearch",
+      "seen_at": "2026-12-22T00:11:43.111015+00:00",
+      "rule_version": 4
+    },
+    {
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "title_key": "pilotingaspeedlimitonaiselfimprovement",
+      "seen_at": "2026-12-22T00:11:43.111015+00:00",
       "rule_version": 4
     }
   ],
@@ -2157,6 +2169,32 @@
       },
       "title_key": "nanobanana3vsgptimage26vsmuseimage2in10tests",
       "reported_at": "2026-12-21T23:11:42.312616+00:00"
+    },
+    {
+      "event_id": "meta-bytedance-muse-video-2-seedance-2-6-production-evaluation",
+      "kind": "evaluation",
+      "importance": "A",
+      "model_or_product": "Muse Video 2 与 Dreamina Seedance 2.6",
+      "version": "",
+      "platform": "Meta、字节跳动",
+      "type": "video",
+      "title": "Muse Video 2 对比 Seedance 2.6 实测｜对白草稿选 Muse，动作与四 K 选 Seedance",
+      "original_title": "Muse Video 2 vs Seedance 2.6: $0.80 vs $2.54 per 10-Second Clip",
+      "url": "https://ai.meta.com/media-generation",
+      "published_at": "2026-12-21T00:00:00+08:00",
+      "capability_change": "十二月二十一日公开的生产实测补上真实任务时延、失败情况、同题画面差异和七百二十像素成本；两款模型的开放状态未变。结果显示对白草稿、动作成片与高分辨率交付应分流，不宜只按偏好榜整体替换。",
+      "evaluation_basis": "服务商披露：Muse 有九百三十七个成功任务，四至五秒片段中位一百三十七秒；Seedance 2.6 前十五小时有三十七个成功任务，分组中位二百三十二至二百八十六秒。十秒七百二十像素官方价约零点八与二点五三美元。小样显示 Muse 对白表演更好，Seedance 动作构图和禁音乐更稳。任务构成不同，成功率不可横比；唇形未测，属商业平台自测。",
+      "pm_judgement": "相对 Seedance 2.0 标准版，Muse Video 2 更适合七百二十像素对白草稿，Seedance 2.6 更适合四 K 动作与静音控制；新实测没有三者同题合格率，稳定生产先留基线。",
+      "recommended_action": "对白与社媒草稿先用 Muse Video 2，动作和四 K 成片试 Seedance 2.6；再用同一双人对白、追逐和动漫打斗各跑十次，统计换脸、口型、构图丢失、可用秒数、返工率和单位可用成本。",
+      "evidence_links": {
+        "官方模型页": "https://ai.meta.com/media-generation",
+        "Seedance官方产品": "https://www.volcengine.com/product/seedance",
+        "Seedance官方价格": "https://ai.byteplus.com/ark/region%3Aap-southeast-1/docs/model-pricing?lang=en",
+        "评测原文": "https://blog.laozhang.ai/en/posts/muse-video-2-vs-seedance-2-6",
+        "AA文生盲评": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+      },
+      "title_key": "musevideo2vsseedance26080vs254per10secondclip",
+      "reported_at": "2026-12-22T00:11:43.111015+00:00"
     }
   ]
 }
