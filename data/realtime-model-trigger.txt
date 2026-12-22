@@ -2,6 +2,30 @@
   "schema": 1,
   "events": [
     {
+      "id": "moonshot-kimi-k3-2-flash-release",
+      "kind": "release",
+      "level": "A",
+      "category": "text",
+      "verified": true,
+      "vendor": "月之暗面",
+      "model": "Kimi K3.2 Flash",
+      "date": "2026-12-22",
+      "original_title": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work",
+      "title": "Kimi K3.2 Flash 分批上线｜高频文本任务大幅降本，小说正文暂不换",
+      "official": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "change": "月之暗面于十二月二十二日发布首款 Flash 模型，已在 Kimi 网页、App、Work 与 Code 分批上线，最多十二小时覆盖；API 和开放权重将在未来数周提供。模型支持百万上下文及图片、视频输入，定位高频低延迟任务。",
+      "evidence": "Artificial Analysis v5.1：K3.2 Flash 为43，较 Carbon High 低12，与 K3.1 Pro 和 MiniMax M4 同分，较 DeepSeek V4.1 Flash 1214 高5；每任务输出27.7万 token，是 K3.1 Pro 的3.4倍。官方宣布 API 输入和输出每百万分别0.30与1.20美元，但尚未开放；暂无中文小说直测。",
+      "vs_baseline": "相对 Gemini 4 Carbon High，Kimi K3.2 Flash 更适合低成本批量大纲、资料抽取和章节质检；综合能力仍低且人物、对白、伏笔未验证，小说正文先不换。",
+      "action": "把 Kimi K3.2 Flash 用于批量大纲与质检小样，不替换正文主模型；用同一十章测试人物关系、时间线、伏笔回收、文风漂移、返工率和单位合格章节成本，API 上线后再评估生产接入。",
+      "links": {
+        "官方公告": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+        "评测原文": "https://artificialanalysis.ai/articles/kimi-k3-2-flash",
+        "AA模型页": "https://artificialanalysis.ai/models/kimi-k3-2-flash",
+        "固定基线": "https://artificialanalysis.ai/models/gemini-4-carbon",
+        "API平台": "https://platform.kimi.com/"
+      }
+    },
+    {
       "id": "meta-bytedance-muse-video-2-seedance-2-6-production-evaluation",
       "kind": "evaluation",
       "level": "A",
@@ -634,15 +658,14 @@
   "comparison": {
     "text": {
       "date": "2026-12-22",
-      "scores": "基线 Gemini 4 Carbon High：AA v5.1 为55、每任务8.80美元、24.4分钟、输出13.4万token。Claude Opus 5.6 High为61，+6；Max为65，+10，每任务11.37美元，较基线+2.57，时长待复核。Claude Sonnet 5.6 High为54，−1；Max为59，+4，每任务7.82美元，较基线−0.98，时长待复核。均为英文通用套件，中文小说暂无可比数据。",
-      "application": "中文小说正文继续用 Gemini 4 Carbon High；高难任务试 Claude Opus 5.6，批量大纲与质检试 Sonnet 5.6，小说还没验证。",
+      "scores": "基线 Gemini 4 Carbon High：AA v5.1 为55、每任务8.80美元、24.4分钟、输出13.4万token。Kimi K3.2 Flash为43、同榜−12；与K3.1 Pro和MiniMax M4同为43，DeepSeek V4.1 Flash 1214为38、较基线−17；Kimi每任务输出27.7万token，较基线+14.3万。成本：官宣API输入/输出$0.30/$1.20每百万token，但尚未开放，AA任务成本与时延待复核。中文小说暂无可比数据。",
+      "application": "中文小说正文继续用 Gemini 4 Carbon High；批量大纲、资料抽取和章节质检可试 Kimi K3.2 Flash，人物对白和伏笔还没验证，先别换。",
       "links": {
         "固定基线": "https://artificialanalysis.ai/models/gemini-4-carbon",
-        "Opus评测": "https://artificialanalysis.ai/models/claude-opus-5-6",
-        "Sonnet评测": "https://artificialanalysis.ai/models/claude-sonnet-5-6",
-        "评测方法": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
-        "Opus官方": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
-        "Sonnet官方": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview"
+        "Kimi评测": "https://artificialanalysis.ai/models/kimi-k3-2-flash",
+        "评测原文": "https://artificialanalysis.ai/articles/kimi-k3-2-flash",
+        "Kimi官方": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+        "评测方法": "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
       }
     },
     "image": {
