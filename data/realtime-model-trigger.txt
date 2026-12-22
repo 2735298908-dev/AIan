@@ -21,8 +21,7 @@
         "官方公告": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
         "评测原文": "https://artificialanalysis.ai/articles/kimi-k3-2-flash",
         "AA模型页": "https://artificialanalysis.ai/models/kimi-k3-2-flash",
-        "固定基线": "https://artificialanalysis.ai/models/gemini-4-carbon",
-        "API平台": "https://platform.kimi.com/"
+        "固定基线": "https://artificialanalysis.ai/models/gemini-4-carbon"
       }
     },
     {
