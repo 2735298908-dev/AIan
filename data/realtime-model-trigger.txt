@@ -2,6 +2,31 @@
   "schema": 1,
   "events": [
     {
+      "id": "zai-glm-5-4-open-weights",
+      "kind": "update",
+      "level": "A",
+      "category": "text",
+      "verified": true,
+      "vendor": "智谱 Z.ai",
+      "model": "GLM-5.4",
+      "date": "2026-12-23",
+      "original_title": "GLM-5.4",
+      "title": "智谱开放 GLM-5.4 权重，小说团队可以自行部署和微调",
+      "official": "https://huggingface.co/zai-org/GLM-5.4",
+      "change": "智谱在官方仓库公开了 GLM-5.4 权重和本地部署说明。此前可调用在线接口，这次可以下载模型，按许可在自己的环境里部署、微调。没有证据表明写作能力随之提升。",
+      "evidence": "12月23日官方首次提交，权重分282片。许可要求保留声明；运营模型即服务且含关联方任意连续12个月累计总收入超10亿美元，商用前须通过智谱安全审查。FeelFish 11月23日三题首章样本在12月23日获74/121票喜欢，不是本次自部署实测。公众号、小红书未取得可核验原帖，抖音未核实同条件视频。",
+      "vs_baseline": "长篇正文继续用 Gemini 4 Carbon High，需要在本地按人物口吻微调时再试 GLM-5.4，跨章对白和伏笔还没验证。",
+      "action": "先核对许可和算力，再用同一份大纲、人物表和伏笔清单，各续写五章并改稿一次。盲审对白串人、时间冲突、伏笔漏收，算上算力和返工费再比较每章合格成本。",
+      "links": {
+        "官方模型卡": "https://huggingface.co/zai-org/GLM-5.4",
+        "权重文件": "https://huggingface.co/zai-org/GLM-5.4/tree/main",
+        "首次提交": "https://huggingface.co/zai-org/GLM-5.4/commits/main",
+        "许可原文": "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE",
+        "小说人评": "https://www.feelfish.com/en/eval/leaderboard",
+        "评测样本": "https://www.feelfish.com/en/eval/models/glm-5.4"
+      }
+    },
+    {
       "id": "anthropic-claude-5-6-feelfish-novel-brief-adherence",
       "kind": "evaluation",
       "level": "A",
@@ -704,14 +729,15 @@
   "comparison": {
     "text": {
       "date": "2026-12-23",
-      "scores": "基线 Gemini 4 Carbon High：12月22日 AA v5.1 通用55，每任务8.80美元，未参加本轮小说测试，小说分差暂无可比数据。新增 FeelFish 12月23日三题首章需求通过数：Opus 5.6 为0/3，悬疑氛围好但三题均未追问；Sonnet 5.6 为0/3，仅都市脑洞追问，漏写翻盘。豆包 Seed 2.2 Turbo 复用21日2/3，先问设定，古言漏商户身份与生意复兴。每题一次，机器判定，未追问即失败。跨章人物、对白、伏笔、长篇改稿及每合格章成本待测。",
-      "application": "小说开篇先试豆包 Seed 2.2 Turbo 问清设定，正文继续用 Gemini 4 Carbon High。Claude 5.6 容易跳过追问，先别换。",
+      "scores": "基线 Gemini 4 Carbon High：12月22日 AA v5.1 通用55，任务成本8.80美元。FeelFish 未确认 High 档，小说分差暂无可比数据。新增 GLM-5.4 可自部署微调；11月23日三题首章，12月23日人评喜欢74/121票，非本地权重测试。未变：FeelFish 12月23日首章需求机器判定，Opus 5.6、Sonnet 5.6 各0/3，常跳过追问；豆包 Seed 2.2 Turbo 复用21日样本2/3，可试梳理设定，古言漏角色身份。每题一次。长篇改稿、跨章矛盾与每合格章成本待测。",
+      "application": "小说正文继续用 Gemini 4 Carbon High。需要本地微调再试 GLM-5.4，人物对白和伏笔能否跨章保持还没验证。",
       "links": {
-        "评测原文": "https://www.feelfish.com/en/eval/reports/model-eval-2026-12-23",
-        "原厂公告": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-        "Opus官方": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
-        "Sonnet官方": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
-        "固定基线": "https://artificialanalysis.ai/models/gemini-4-carbon"
+        "固定基线": "https://artificialanalysis.ai/models/gemini-4-carbon",
+        "模型卡": "https://huggingface.co/zai-org/GLM-5.4",
+        "许可": "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE",
+        "首章人评": "https://www.feelfish.com/en/eval/leaderboard",
+        "评测样本": "https://www.feelfish.com/en/eval/models/glm-5.4",
+        "需求遵循": "https://www.feelfish.com/en/eval/reports/model-eval-2026-12-23"
       }
     },
     "image": {
