@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T02:32:33.253996+00:00",
+  "updated_at": "2026-12-23T07:11:13.636025+00:00",
   "seen": [
     {
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
@@ -2232,6 +2232,32 @@
       },
       "title_key": "meetkimik32flashourfirstflashmodelforeverydaywork",
       "reported_at": "2026-12-22T08:12:59.116876+00:00"
+    },
+    {
+      "event_id": "alibaba-happyoyster-1-5-adventure-api-launch",
+      "kind": "update",
+      "importance": "A",
+      "model_or_product": "HappyOyster 1.5 Adventure",
+      "version": "",
+      "platform": "阿里云",
+      "type": "video",
+      "title": "HappyOyster 1.5 Adventure 上线百炼｜十分钟可交互视频流，成片链路先别换",
+      "original_title": "happyoyster-1.5-adventure 模型信息",
+      "url": "https://help.aliyun.com/zh/model-studio/happyoyster-1-5-adventure",
+      "published_at": "2026-12-22T00:00:00+08:00",
+      "capability_change": "阿里云百炼于十二月二十二日上架 HappyOyster 1.5 Adventure，华北二、新加坡和美国区域可用。它从文字与首帧图生成可实时探索的视频流，新增生成中自由文本控制；最高七百二十像素，单次会话最长十分钟。",
+      "evaluation_basis": "官方规格含每秒二十四帧、已有世界约六秒首帧、文本指令约一秒生效；北京区七百二十像素每秒零点三元。智东西作者陈骏达实测火场：动作一至二秒响应，但出现穿模，水流也未抑制火势。单场景个案，无同题基线与可用秒数统计。",
+      "pm_judgement": "相对 Seedance 2.0 标准版，HappyOyster 1.5 更适合互动预演和长时世界探索；传统多镜头成片、对白口型与物理稳定性证据不足，主链路先不换。",
+      "recommended_action": "互动剧预演和可玩世界可小流量试 HappyOyster 1.5，剧集、少儿与动漫成片继续用 Seedance 2.0。各跑十分钟同题样本，统计换脸、回头后场景漂移、动作穿模、指令成功率、可用秒数与单位可用成本。",
+      "evidence_links": {
+        "官方模型页": "https://help.aliyun.com/zh/model-studio/happyoyster-1-5-adventure",
+        "官方API概述": "https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/happyoyster-overview",
+        "官方定价": "https://www.alibabacloud.com/help/zh/model-studio/model-pricing",
+        "官方版本说明": "https://www.happyoyster.com/docs/happyoyster-1-5",
+        "评测原文": "https://finance.sina.com.cn/roll/2026-12-15/doc-inkefnri2056981.shtml"
+      },
+      "title_key": "happyoyster15adventure模型信息",
+      "reported_at": "2026-12-23T07:11:13.636025+00:00"
     }
   ]
 }
