@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T10:10:41.740612+00:00",
+  "updated_at": "2026-12-23T16:10:50.586704+00:00",
   "seen": [
     {
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
@@ -2283,6 +2283,33 @@
       },
       "title_key": "模型评测claudeopus56claudesonnet56doubaoseed22turbo",
       "reported_at": "2026-12-23T10:10:41.740612+00:00"
+    },
+    {
+      "event_id": "zai-glm-5-4-open-weights",
+      "kind": "update",
+      "importance": "A",
+      "model_or_product": "GLM-5.4",
+      "version": "",
+      "platform": "智谱 Z.ai",
+      "type": "text",
+      "title": "智谱开放 GLM-5.4 权重，小说团队可以自行部署和微调",
+      "original_title": "GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "published_at": "2026-12-23T00:00:00+08:00",
+      "capability_change": "智谱在官方仓库公开了 GLM-5.4 权重和本地部署说明。此前可调用在线接口，这次可以下载模型，按许可在自己的环境里部署、微调。没有证据表明写作能力随之提升。",
+      "evaluation_basis": "12月23日官方首次提交，权重分282片。许可要求保留声明；运营模型即服务且含关联方任意连续12个月累计总收入超10亿美元，商用前须通过智谱安全审查。FeelFish 11月23日三题首章样本在12月23日获74/121票喜欢，不是本次自部署实测。公众号、小红书未取得可核验原帖，抖音未核实同条件视频。",
+      "pm_judgement": "长篇正文继续用 Gemini 4 Carbon High，需要在本地按人物口吻微调时再试 GLM-5.4，跨章对白和伏笔还没验证。",
+      "recommended_action": "先核对许可和算力，再用同一份大纲、人物表和伏笔清单，各续写五章并改稿一次。盲审对白串人、时间冲突、伏笔漏收，算上算力和返工费再比较每章合格成本。",
+      "evidence_links": {
+        "官方模型卡": "https://huggingface.co/zai-org/GLM-5.4",
+        "权重文件": "https://huggingface.co/zai-org/GLM-5.4/tree/main",
+        "首次提交": "https://huggingface.co/zai-org/GLM-5.4/commits/main",
+        "许可原文": "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE",
+        "小说人评": "https://www.feelfish.com/en/eval/leaderboard",
+        "评测样本": "https://www.feelfish.com/en/eval/models/glm-5.4"
+      },
+      "title_key": "glm54",
+      "reported_at": "2026-12-23T16:10:50.586704+00:00"
     }
   ]
 }
