@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T22:07:18.816603+00:00",
+  "updated_at": "2026-12-23T02:32:33.253996+00:00",
   "seen": [
     {
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
@@ -354,6 +354,12 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "title_key": "thenewchatgptforfinancialservicesgetssmarterwithgpt63astra",
       "seen_at": "2026-12-22T22:07:18.816603+00:00",
+      "rule_version": 4
+    },
+    {
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "title_key": "01800",
+      "seen_at": "2026-12-23T02:32:33.253996+00:00",
       "rule_version": 4
     }
   ],
