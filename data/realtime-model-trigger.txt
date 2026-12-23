@@ -2,6 +2,30 @@
   "schema": 1,
   "events": [
     {
+      "id": "alibaba-happyoyster-1-5-adventure-api-launch",
+      "kind": "update",
+      "level": "A",
+      "category": "video",
+      "verified": true,
+      "vendor": "阿里云",
+      "model": "HappyOyster 1.5 Adventure",
+      "date": "2026-12-22",
+      "original_title": "happyoyster-1.5-adventure 模型信息",
+      "title": "HappyOyster 1.5 Adventure 上线百炼｜十分钟可交互视频流，成片链路先别换",
+      "official": "https://help.aliyun.com/zh/model-studio/happyoyster-1-5-adventure",
+      "change": "阿里云百炼于十二月二十二日上架 HappyOyster 1.5 Adventure，华北二、新加坡和美国区域可用。它从文字与首帧图生成可实时探索的视频流，新增生成中自由文本控制；最高七百二十像素，单次会话最长十分钟。",
+      "evidence": "官方规格含每秒二十四帧、已有世界约六秒首帧、文本指令约一秒生效；北京区七百二十像素每秒零点三元。智东西作者陈骏达实测火场：动作一至二秒响应，但出现穿模，水流也未抑制火势。单场景个案，无同题基线与可用秒数统计。",
+      "vs_baseline": "相对 Seedance 2.0 标准版，HappyOyster 1.5 更适合互动预演和长时世界探索；传统多镜头成片、对白口型与物理稳定性证据不足，主链路先不换。",
+      "action": "互动剧预演和可玩世界可小流量试 HappyOyster 1.5，剧集、少儿与动漫成片继续用 Seedance 2.0。各跑十分钟同题样本，统计换脸、回头后场景漂移、动作穿模、指令成功率、可用秒数与单位可用成本。",
+      "links": {
+        "官方模型页": "https://help.aliyun.com/zh/model-studio/happyoyster-1-5-adventure",
+        "官方API概述": "https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/happyoyster-overview",
+        "官方定价": "https://www.alibabacloud.com/help/zh/model-studio/model-pricing",
+        "官方版本说明": "https://www.happyoyster.com/docs/happyoyster-1-5",
+        "评测原文": "https://finance.sina.com.cn/roll/2026-12-15/doc-inkefnri2056981.shtml"
+      }
+    },
+    {
       "id": "moonshot-kimi-k3-2-flash-release",
       "kind": "release",
       "level": "A",
@@ -679,16 +703,16 @@
       }
     },
     "video": {
-      "date": "2026-12-21",
-      "scores": "基线 Dreamina Seedance 2.0 标准版：Intelligence 图生 1312（9080场）、多图 1250（7046场）。Muse Video 2 图生 1426、同榜 +114；多图 1382、+132。新增商业平台实测：Muse 937 个成功任务，4至5秒中位137秒；Seedance 2.6 前15小时37个成功任务，分组中位232至286秒。十秒720p官方价约 $0.80 与 $2.53。任务构成不同，成功率不可横比；Seedance 2.6 尚无同榜基线分，唇形与单位可用秒成本待测。",
-      "application": "对白草稿先试 Muse Video 2，动作与四 K 成片试 Seedance 2.6；稳定剧集仍留 Seedance 2.0，三者同题合格率还没验证。",
+      "date": "2026-12-22",
+      "scores": "基线 Dreamina Seedance 2.0 标准版：12月21日 Intelligence 图生1312（9080场）、多图1250（7046场）。Muse Video 2：图生1426，+114；多图1382，+132，未变。Seedance 2.6暂无同榜基线分，未变。新增 HappyOyster 1.5 Adventure：12月22日百炼API，720p每秒0.3元、会话60至600秒；无传统成片同榜分，和基线差值待复核。智东西火场单样本显示动作响应1至2秒，但穿模、灭火物理失败；性能与成本不能横比。",
+      "application": "互动预演试 HappyOyster 1.5；剧集成片继续用 Seedance 2.0。十分钟视频流有优势，但穿模、物理和跨镜头对白还没验证，先别换主链路。",
       "links": {
         "图生同榜": "https://intelligence.ai/leaderboard/video/image-to-video",
         "多图同榜": "https://intelligence.ai/leaderboard/video/multi-to-video",
-        "评测原文": "https://blog.laozhang.ai/en/posts/muse-video-2-vs-seedance-2-6",
-        "Seedance官方价格": "https://ai.byteplus.com/ark/region%3Aap-southeast-1/docs/model-pricing?lang=en",
-        "Muse官方模型页": "https://ai.meta.com/media-generation",
-        "AA文生盲评": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        "HappyOyster官方模型": "https://help.aliyun.com/zh/model-studio/happyoyster-1-5-adventure",
+        "HappyOyster官方价格": "https://www.alibabacloud.com/help/zh/model-studio/model-pricing",
+        "HappyOyster评测原文": "https://finance.sina.com.cn/roll/2026-12-15/doc-inkefnri2056981.shtml",
+        "Muse与Seedance评测": "https://blog.laozhang.ai/en/posts/muse-video-2-vs-seedance-2-6"
       }
     }
   }
