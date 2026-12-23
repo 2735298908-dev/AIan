@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T07:11:13.636025+00:00",
+  "updated_at": "2026-12-23T10:10:41.740612+00:00",
   "seen": [
     {
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
@@ -2258,6 +2258,31 @@
       },
       "title_key": "happyoyster15adventure模型信息",
       "reported_at": "2026-12-23T07:11:13.636025+00:00"
+    },
+    {
+      "event_id": "anthropic-claude-5-6-feelfish-novel-brief-adherence",
+      "kind": "evaluation",
+      "importance": "A",
+      "model_or_product": "Claude Opus 5.6、Claude Sonnet 5.6",
+      "version": "",
+      "platform": "Anthropic",
+      "type": "text",
+      "title": "中文小说开篇实测：Claude Opus 5.6 和 Sonnet 5.6 容易没问清设定就动笔",
+      "original_title": "模型评测：Claude Opus 5.6 / Claude Sonnet 5.6 / Doubao-Seed-2.2-Turbo",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "published_at": "2026-12-23T00:00:00+08:00",
+      "capability_change": "两款 Claude 5.6 已通过官方接口开放。12 月 23 日 FeelFish 新测发现，两款都能写完首章，但常跳过追问。相比此前的通用评测，这次暴露了从创意梗概直接写成正文的风险。",
+      "evaluation_basis": "第三方 FeelFish 用同一模拟作者、同一方案、最多10轮，测都市悬疑、都市脑洞、古言各1次。需求通过：Opus 和 Sonnet 各0/3，复用12月21日豆包样本2/3。未追问直接判不通过，部分要求未传给模型；豆包有一项未参与判定。机器裁判，非读者偏好，不代表长篇质量。公众号、小红书未取得可核验原帖，抖音未核实同题视频。",
+      "pm_judgement": "小说正文继续用 Gemini 4 Carbon High，这次没有同档对照，Claude 5.6 能否更稳地保住人物和伏笔还没验证。",
+      "recommended_action": "新书立项先试豆包 Seed 2.2 Turbo 追问设定。给三款模型和基线同一份人物表、禁写情节和伏笔清单，确认后各续写三章，盲审对白串人、时间冲突、伏笔漏收和返工成本。",
+      "evidence_links": {
+        "评测原文": "https://www.feelfish.com/en/eval/reports/model-eval-2026-12-23",
+        "原厂公告": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "Opus官方": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+        "Sonnet官方": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview"
+      },
+      "title_key": "模型评测claudeopus56claudesonnet56doubaoseed22turbo",
+      "reported_at": "2026-12-23T10:10:41.740612+00:00"
     }
   ]
 }
