@@ -1,13 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T07:23:13.396719+00:00",
+  "updated_at": "2026-12-24T21:10:55.544144+00:00",
   "seen": [
-    {
-      "url": "https://openai.com/index/introducing-chatgpt-financial-services",
-      "title_key": "introducingchatgptforfinancialservices",
-      "seen_at": "2026-11-24T11:03:43.254727+00:00",
-      "rule_version": 3
-    },
     {
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
       "title_key": "v21332",
@@ -2327,6 +2321,30 @@
       },
       "title_key": "fluxvideoupscalev2",
       "reported_at": "2026-12-24T07:23:13.396719+00:00"
+    },
+    {
+      "event_id": "kuaishou-kling-4-5-preview-imini-anime-rail-chase",
+      "kind": "evaluation",
+      "importance": "A",
+      "model_or_product": "Kling 4.5 Preview",
+      "version": "",
+      "platform": "快手",
+      "type": "video",
+      "title": "可灵 4.5 Preview 动漫追逐实测：能跳过指定护栏，但有一条空中停顿太久",
+      "original_title": "Seedance 2.6 vs Kling 4.5 Preview vs MAGI-2: Which Delivers a Usable Anime Chase for Less?",
+      "url": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
+      "published_at": "2026-12-22T00:00:00+08:00",
+      "capability_change": "可灵 4.5 仍是公开预览版。这次测的是回头、跨过首帧里的红栏、落地继续跑。可灵三条都跨对了栏，Seedance 2.6 两条都跳过了后面另一道栏，回头特写仍能单剪。",
+      "evaluation_basis": "12月22日第三方平台 iMini AI 自测，同图同提示六秒追逐，8次提交出7条。可灵首帧480p完整3/3，剔除滞空过长则2/3，每条600升至900站内积分；Seedance 2.6首帧720p无声0/2；MAGI-2单图参考1080p为1/3，含一次生成失败。设置不同，仅一个场景，不推算普遍合格率。公众号、小红书未取到相关原帖，抖音部分视频不可看。",
+      "pm_judgement": "动漫越障可试可灵 4.5 Preview，样片能看清落地，但没同测 Seedance 2.0 标准版，先别换主力。",
+      "recommended_action": "用同一张双栏分镜，让可灵和 Seedance 2.0 各跑五次六秒同清晰度侧跟镜头。先查跳对栏、落地和脸型，再按剪进成片的秒数算成本。",
+      "evidence_links": {
+        "评测原文": "https://imini.com/blogs/seedance-2-6-vs-kling-4-5-preview-vs-magi-2-anime-chase",
+        "可灵官方预览说明": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
+        "火山方舟模型公告": "https://console.volcengine.com/ark/region:cn-beijing/docs/model-release-announcement"
+      },
+      "title_key": "seedance26vskling45previewvsmagi2whichdeliversausableanimechaseforless",
+      "reported_at": "2026-12-24T21:10:55.544144+00:00"
     }
   ]
 }
