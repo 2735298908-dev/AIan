@@ -1,13 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T16:10:50.586704+00:00",
+  "updated_at": "2026-12-24T07:23:13.396719+00:00",
   "seen": [
-    {
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
-      "title_key": "01720",
-      "seen_at": "2026-11-24T00:59:14.774312+00:00",
-      "rule_version": 3
-    },
     {
       "url": "https://openai.com/index/introducing-chatgpt-financial-services",
       "title_key": "introducingchatgptforfinancialservices",
@@ -2310,6 +2304,29 @@
       },
       "title_key": "glm54",
       "reported_at": "2026-12-23T16:10:50.586704+00:00"
+    },
+    {
+      "event_id": "bfl-flux-video-upscale-v2-api-update",
+      "kind": "update",
+      "importance": "A",
+      "model_or_product": "FLUX Video Upscale V2",
+      "version": "",
+      "platform": "Black Forest Labs",
+      "type": "video",
+      "title": "FLUX 视频超分升级：单段上限从 20 秒延长到 60 秒",
+      "original_title": "FLUX Video Upscale V2",
+      "url": "https://docs.bfl.ai/release-notes#flux-video-upscale-v2",
+      "published_at": "2026-12-22T00:00:00+08:00",
+      "capability_change": "12 月 22 日官方 API 上线。旧接口已自动切到 V2，调用格式和价格不变。每段最长 60 秒，不超过每秒 30 帧时保留原帧率；它是现有视频的清晰度增强，不负责生成新镜头。",
+      "evaluation_basis": "厂商称精细模式处理 20 秒 4K 片段最多快一倍，暂无可靠独立评测。按官方直连示例，10 秒 1080p 约 0.69 美元（精细）或 0.99 美元（创意）；暂无可比的返工率与可用片段成本。",
+      "pm_judgement": "Seedance 2.0 标准版继续负责生成镜头；FLUX Video Upscale V2 只在定稿后增强清晰度，不能替代生成模型。",
+      "recommended_action": "超过一分钟的源片先剪再做超分。取一段有人脸或中文包装字的 10 秒素材，对比精细模式和普通放大，检查脸有没有变、文字有没有变形，再决定是否批量接入。",
+      "evidence_links": {
+        "官方发布说明": "https://docs.bfl.ai/release-notes#flux-video-upscale-v2",
+        "接口与计费": "https://docs.bfl.ai/flux_tools/flux_video_upscale"
+      },
+      "title_key": "fluxvideoupscalev2",
+      "reported_at": "2026-12-24T07:23:13.396719+00:00"
     }
   ]
 }
