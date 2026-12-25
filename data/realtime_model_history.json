@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T21:10:55.544144+00:00",
+  "updated_at": "2026-12-25T23:10:50.717822+00:00",
   "seen": [
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
-      "title_key": "v21332",
-      "seen_at": "2026-11-25T04:19:28.184492+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://openai.com/index/introducing-the-agents-api",
-      "title_key": "introducingtheagentsapi",
-      "seen_at": "2026-11-25T04:19:28.184492+00:00",
-      "rule_version": 3
-    },
     {
       "url": "https://openai.com/index/introducing-gpt-oss",
       "title_key": "introducinggptoss",
@@ -2345,6 +2333,30 @@
       },
       "title_key": "seedance26vskling45previewvsmagi2whichdeliversausableanimechaseforless",
       "reported_at": "2026-12-24T21:10:55.544144+00:00"
+    },
+    {
+      "event_id": "pixverse-v7-flash-and-draft-final",
+      "kind": "update",
+      "importance": "A",
+      "model_or_product": "PixVerse V7 Flash 与 V7 Draft",
+      "version": "",
+      "platform": "爱诗科技",
+      "type": "video",
+      "title": "PixVerse V7 新增快速出样和草稿转高清两种选择",
+      "original_title": "v1.5.5",
+      "url": "https://github.com/PixVerseAI/cli/releases/tag/v1.5.5",
+      "published_at": "2026-12-24T00:00:00+08:00",
+      "capability_change": "12月24日，PixVerse 官方命令行工具上线两种模式。Flash 最高清晰度为 720p，适合快速看动作。另选 V7 草稿模式可先看 480p 样片，符合条件且未过期的草稿能付费转成 720p 或 1080p。两种模式都支持转场和参考视频生成。",
+      "evaluation_basis": "官方工具发布日，不代表全平台首发。厂商自测：480p 图生15秒，Flash 最短耗时13.75秒，普通 V7 为20.06秒，未披露样本数或中位数。Flash 每秒480p为4积分、720p为8积分，非草稿转高清报价。暂无可靠独立评测。公众号和小红书未取得可核验原帖，部分抖音视频无法观看。",
+      "pm_judgement": "广告试镜可试 PixVerse V7 Flash，剧集成片先留 Seedance 2.0 标准版，跨镜头是否换脸还没同题验证。",
+      "recommended_action": "同一张商品图、同一段推镜，让 Flash 和 Seedance 2.0 各做五条同清晰度短片。另用 V7 草稿转高清，查商标和手势是否变化，把废片和转高清费用都计入每秒可用成本。",
+      "evidence_links": {
+        "官方工具更新日志": "https://github.com/PixVerseAI/cli/blob/main/CHANGELOG.md",
+        "模式与时长": "https://github.com/PixVerseAI/cli",
+        "厂商测速与积分": "https://app.pixverse.ai/guide/pixverse-v7"
+      },
+      "title_key": "v155",
+      "reported_at": "2026-12-25T23:10:50.717822+00:00"
     }
   ]
 }
