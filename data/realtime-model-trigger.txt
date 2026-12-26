@@ -789,6 +789,29 @@
         "模式与时长": "https://github.com/PixVerseAI/cli",
         "厂商测速与积分": "https://app.pixverse.ai/guide/pixverse-v7"
       }
+    },
+    {
+      "id": "meta-muse-video-2-pollo-three-shot-cut-timing",
+      "kind": "evaluation",
+      "level": "A",
+      "category": "video",
+      "verified": true,
+      "vendor": "Meta、快手、字节跳动",
+      "model": "Muse Video 2、Kling 4.5 Preview、Seedance 2.6",
+      "date": "2026-12-24",
+      "original_title": "AI Character Consistency Benchmark: Seedance 2.6 vs. Kling 4.5 vs. Muse Video 2",
+      "title": "三镜头实测：可灵 4.5 切镜时间最接近要求，Muse Video 2 等待最短",
+      "official": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "change": "12月24日，Pollo AI 用同一张人物图让三款模型各生成一条三镜头短片。两次切镜后，三款模型都还能认出同一人。可灵和 Muse 最后给了脸部特写，Seedance 2.6 留出更多空间展示画作。Muse 已开放接口，Seedance 2.6 已上线火山方舟，可灵仍是预览版。",
+      "evidence": "Pollo AI 商业平台自测，单人同图同词，各取首条10秒片。要求第3和6.50秒切镜，可灵1080p实为3.00和6.54秒，Muse 720p为3.46和6.75秒，Seedance 2.6同为720p，实为3.29和6.29秒。含排队，Muse 等61至83秒，折后报价66积分，另两款各198积分。非单位可用成本，未测跨集或对白。公众号、小红书未取到可核验原帖，抖音部分视频不可看。",
+      "vs_baseline": "赶分镜小样可试 Muse Video 2，剧集仍留 Seedance 2.0 标准版，基线没参测，跨集会不会换脸还没验证。",
+      "action": "广告要按音乐节拍切镜，先试可灵 4.5，注意这条要求静音却仍有声音。用同一张定妆照和同一段三镜脚本，每款跑五次，记录切镜偏差、换脸次数和每秒可用成本。",
+      "links": {
+        "评测原文": "https://pollo.ai/hub/ai-model-benchmark-for-character-consistency",
+        "可灵开放说明": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
+        "火山方舟模型公告": "https://console.volcengine.com/ark/region:cn-beijing/docs/model-release-announcement",
+        "Meta原厂公告": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+      }
     }
   ],
   "comparison": {
@@ -818,14 +841,15 @@
     },
     "video": {
       "date": "2026-12-26",
-      "scores": "基线 Dreamina Seedance 2.0 标准版：12月26日核验 AA 视频 v2.1，图生和文生偏好分依次为1139±12、1136±11（9240、10115样本）。新增 V7 Flash 与草稿均未见同榜，单次3至60秒，试分镜，不能套普通 V7 的分数。普通 V7 +47、+72，试图生，转高清保真待测；Seedance 2.6 +78、+102，试文生，少儿动作可读性待测；可灵4.5 Preview +107、+133，试动漫运镜，形变待测；Muse Video 2 720p +46、+126，试对白，口型待测。偏好非合格率，剧集多镜头仍留基线，各场景每可用秒成本暂无可比数据。",
-      "application": "广告分镜试 PixVerse V7 Flash，先看运镜。剧集继续用 Seedance 2.0，V7 草稿转高清后人物会不会变脸还没验证。",
+      "scores": "基线 Dreamina Seedance 2.0 标准版：12月26日核验 AA 视频 v2.1 图生、文生偏好分1139±12、1136±11（9240、10115样本）。同榜分差未变，依次为：可灵4.5 Preview +107、+133，试卡点，留意静音失效；Muse Video 2 720p +46、+126，试快出特写，首切偏晚；Seedance 2.6 +78、+102，试人和商品同框，场景还原待测；普通 PixVerse V7 +47、+72，Flash 无同榜分。新增 Pollo 12月24日单人三镜头，各一条，两次切镜后均可辨认，基线未测。跨集换脸、少儿动作可读性、动漫形变及单位可用成本暂无可比数据。",
+      "application": "广告按节拍切镜试可灵 4.5，赶分镜试 Muse Video 2。剧集继续用 Seedance 2.0，跨集会不会换脸还没验证。",
       "links": {
         "AA图生视频": "https://artificialanalysis.ai/video/leaderboard/image-to-video",
         "AA文生视频": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-        "官方工具更新日志": "https://github.com/PixVerseAI/cli/blob/main/CHANGELOG.md",
-        "模式与时长": "https://github.com/PixVerseAI/cli",
-        "厂商测速与积分": "https://app.pixverse.ai/guide/pixverse-v7"
+        "评测原文": "https://pollo.ai/hub/ai-model-benchmark-for-character-consistency",
+        "可灵开放说明": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
+        "火山方舟模型公告": "https://console.volcengine.com/ark/region:cn-beijing/docs/model-release-announcement",
+        "Meta原厂公告": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
       }
     }
   }
