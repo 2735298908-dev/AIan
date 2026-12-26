@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T23:10:50.717822+00:00",
+  "updated_at": "2026-12-26T01:11:45.074828+00:00",
   "seen": [
     {
       "url": "https://openai.com/index/introducing-gpt-oss",
@@ -2357,6 +2357,31 @@
       },
       "title_key": "v155",
       "reported_at": "2026-12-25T23:10:50.717822+00:00"
+    },
+    {
+      "event_id": "meta-muse-video-2-pollo-three-shot-cut-timing",
+      "kind": "evaluation",
+      "importance": "A",
+      "model_or_product": "Muse Video 2、Kling 4.5 Preview、Seedance 2.6",
+      "version": "",
+      "platform": "Meta、快手、字节跳动",
+      "type": "video",
+      "title": "三镜头实测：可灵 4.5 切镜时间最接近要求，Muse Video 2 等待最短",
+      "original_title": "AI Character Consistency Benchmark: Seedance 2.6 vs. Kling 4.5 vs. Muse Video 2",
+      "url": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
+      "published_at": "2026-12-24T00:00:00+08:00",
+      "capability_change": "12月24日，Pollo AI 用同一张人物图让三款模型各生成一条三镜头短片。两次切镜后，三款模型都还能认出同一人。可灵和 Muse 最后给了脸部特写，Seedance 2.6 留出更多空间展示画作。Muse 已开放接口，Seedance 2.6 已上线火山方舟，可灵仍是预览版。",
+      "evaluation_basis": "Pollo AI 商业平台自测，单人同图同词，各取首条10秒片。要求第3和6.50秒切镜，可灵1080p实为3.00和6.54秒，Muse 720p为3.46和6.75秒，Seedance 2.6同为720p，实为3.29和6.29秒。含排队，Muse 等61至83秒，折后报价66积分，另两款各198积分。非单位可用成本，未测跨集或对白。公众号、小红书未取到可核验原帖，抖音部分视频不可看。",
+      "pm_judgement": "赶分镜小样可试 Muse Video 2，剧集仍留 Seedance 2.0 标准版，基线没参测，跨集会不会换脸还没验证。",
+      "recommended_action": "广告要按音乐节拍切镜，先试可灵 4.5，注意这条要求静音却仍有声音。用同一张定妆照和同一段三镜脚本，每款跑五次，记录切镜偏差、换脸次数和每秒可用成本。",
+      "evidence_links": {
+        "评测原文": "https://pollo.ai/hub/ai-model-benchmark-for-character-consistency",
+        "可灵开放说明": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
+        "火山方舟模型公告": "https://console.volcengine.com/ark/region:cn-beijing/docs/model-release-announcement",
+        "Meta原厂公告": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+      },
+      "title_key": "aicharacterconsistencybenchmarkseedance26vskling45vsmusevideo2",
+      "reported_at": "2026-12-26T01:11:45.074828+00:00"
     }
   ]
 }
