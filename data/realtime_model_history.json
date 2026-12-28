@@ -1,55 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T01:11:45.074828+00:00",
+  "updated_at": "2026-12-28T22:38:14.235800+00:00",
   "seen": [
-    {
-      "url": "https://openai.com/index/introducing-gpt-oss",
-      "title_key": "introducinggptoss",
-      "seen_at": "2026-11-27T10:58:20.248468+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://openai.com/index/introducing-aardvark",
-      "title_key": "introducingaardvarkopenaisagenticsecurityresearcher",
-      "seen_at": "2026-11-27T10:58:20.248468+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://openai.com/index/introducing-openai-presence",
-      "title_key": "introducingopenaipresence",
-      "seen_at": "2026-11-27T10:58:20.248468+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://openai.com/index/previewing-gpt-5-6-sol",
-      "title_key": "previewinggpt56solanextgenerationmodel",
-      "seen_at": "2026-11-27T10:58:20.248468+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://openai.com/index/openai-on-aws",
-      "title_key": "openaimodelscodexandmanagedagentscometoaws",
-      "seen_at": "2026-11-27T10:58:20.248468+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://openai.com/index/devday-2026-recap",
-      "title_key": "devday2026recap",
-      "seen_at": "2026-11-27T20:00:53.339565+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://lumalabs.ai/news/canva-vs-capcut",
-      "title_key": "canvavscapcutwhichisbetterforaivideoluma",
-      "seen_at": "2026-11-28T20:15:45.119999+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://lumalabs.ai/news/capcut-vs-descript",
-      "title_key": "capcutvsdescriptwhichaivideoeditorfitsyourworkflowluma",
-      "seen_at": "2026-11-28T20:15:45.119999+00:00",
-      "rule_version": 3
-    },
     {
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
       "title_key": "v21333",
@@ -336,6 +288,12 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
       "title_key": "01800",
       "seen_at": "2026-12-23T02:32:33.253996+00:00",
+      "rule_version": 4
+    },
+    {
+      "url": "https://openai.com/index/meet-skydive",
+      "title_key": "meetskydive",
+      "seen_at": "2026-12-28T22:38:14.235800+00:00",
       "rule_version": 4
     }
   ],
