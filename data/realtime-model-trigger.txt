@@ -613,28 +613,6 @@
       }
     },
     {
-      "id": "deepseek-v4-1-flash-1214-release",
-      "kind": "release",
-      "level": "A",
-      "category": "text",
-      "verified": true,
-      "vendor": "DeepSeek",
-      "model": "DeepSeek-V4.1-Flash-1214",
-      "date": "2026-12-14",
-      "original_title": "DeepSeek-V4.1-Flash-1214 Update",
-      "title": "DeepSeek V4.1 Flash 1214 上线｜价格不变，小说写作表现有升有降",
-      "official": "https://api-docs.deepseek.com/updates/?release=deepseek-coder",
-      "change": "12 月 14 日正式更新，网页、App 与 deepseek-flash API 已切换到 1214，调用方式和价格不变。官方重点提升并行工具调用、长任务耗时、电脑操作、编程和研究数学能力；并非专门的小说写作升级。",
-      "evidence": "FeelFish 用 3 个网文案例各跑 1 次；仅 2 例可同条件对比。1214 相对 1017 的裁判分：晋江古言 79 对 77，番茄都市脑洞 62 对 72；悬疑因旧提示词不可比。属于 AI 裁判小样，真人盲评未公开，不能外推长篇稳定性。",
-      "vs_baseline": "相对 Gemini 4 Carbon High，暂无同条件证据证明 DeepSeek 1214 更适合中文小说；它价格低、接入不变，但番茄题材人物与原创性出现回落，先做小样，不替换写作基线。",
-      "action": "成本敏感的批量大纲和初稿可试 DeepSeek 1214；用乡村、都市脑洞、古言各 10 章，记录人物关系、对白、伏笔、跨章矛盾、返工率和单位合格章节成本，达标后再放量。",
-      "links": {
-        "官方公告": "https://api-docs.deepseek.com/updates/?release=deepseek-coder",
-        "评测原文": "https://www.feelfish.com/en/eval/reports/model-eval-2026-12-15",
-        "独立评测汇总": "https://miyunel.com/leaderboard/releases/deepseek-v4.1-flash-1214/"
-      }
-    },
-    {
       "id": "bytedance-doubao-seedance-2-6-api-launch",
       "kind": "update",
       "level": "S",
@@ -812,20 +790,44 @@
         "火山方舟模型公告": "https://console.volcengine.com/ark/region:cn-beijing/docs/model-release-announcement",
         "Meta原厂公告": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
       }
+    },
+    {
+      "id": "moonshot-kimi-k3-2-flash-api-launch",
+      "kind": "update",
+      "level": "A",
+      "category": "text",
+      "verified": true,
+      "vendor": "月之暗面",
+      "model": "Kimi K3.2 Flash",
+      "date": "2026-12-28",
+      "original_title": "Kimi K3.2 Flash",
+      "title": "Kimi K3.2 Flash 已开放接口，小说团队可试用它核对人物和时间线",
+      "official": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart",
+      "change": "上次发布时，月之暗面只预告了接口开放计划。现在开发者可以直接调用 Kimi 官方接口，把大纲、章节和分镜图一起交给模型，先提取角色关系，再对照原文找矛盾。",
+      "evidence": "12月28日21:51，认证微博月之暗面Kimi宣布上线。官方每百万词元输入2元、输出8元、缓存命中0.04元，缓存写入另计。12月29日核验，AA通用任务中Flash最高档平均35分钟，Carbon高档29.5分钟，不能据此推断小说速度。官方提示可能写得过长。公众号、小红书及部分抖音原帖未能核验。",
+      "vs_baseline": "批量核对人物关系可试 Kimi K3.2 Flash，通用测试花费更低，但对白和伏笔还没验证，正文继续用 Gemini 4 Carbon High。",
+      "action": "用同一份大纲和十章稿，预埋五处人物或时间矛盾，让两款模型标出原句，人工核对漏报、误报和复核成本。广告分镜另测商品细节是否前后矛盾。",
+      "links": {
+        "开放平台更新": "https://platform.kimi.com/docs/changelog",
+        "月之暗面Kimi微博": "https://www.sina.cn/news/detail/5381218440054700.html",
+        "官方计费": "https://platform.kimi.com/docs/pricing/chat",
+        "初版公告": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+        "评测原文": "https://artificialanalysis.ai/leaderboards/models",
+        "小说开篇样本": "https://www.feelfish.com/zh/eval/leaderboard"
+      }
     }
   ],
   "comparison": {
     "text": {
-      "date": "2026-12-23",
-      "scores": "基线 Gemini 4 Carbon High：12月22日 AA v5.1 通用55，任务成本8.80美元。FeelFish 未确认 High 档，小说分差暂无可比数据。沿用 GLM-5.4 可自部署微调；11月23日三题首章，12月23日人评喜欢74/121票，非本地权重测试。未变：FeelFish 12月23日首章需求机器判定，Opus 5.6、Sonnet 5.6 各0/3，常跳过追问；豆包 Seed 2.2 Turbo 复用21日样本2/3，可试梳理设定，古言漏角色身份。每题一次。长篇改稿、跨章矛盾与每合格章成本待测。",
-      "application": "小说正文继续用 Gemini 4 Carbon High。需要本地微调再试 GLM-5.4，人物对白和伏笔能否跨章保持还没验证。",
+      "date": "2026-12-29",
+      "scores": "基线 Gemini 4 Carbon High：AA通用指数55，平均每任务8.75美元。12月29日同榜，非小说分。新增 Kimi K3.2 Flash Max 44（-11），每任务1.64美元，试大纲抽取，留意冗长；百万上下文不等于稳定续写长度。Gemini 4 Neon Xhigh 59（+4），10.81美元，试复杂改稿；Helium Xhigh 55（+0），3.80美元，试审稿，均待测伏笔回收。未变：FeelFish 12月23日三题开篇，豆包Seed 2.2 Turbo需求符合2/3，试人物设定但漏身份；Claude Opus与Sonnet 5.6均0/3，常漏追问。Carbon未标档，跨章矛盾、对白一致性和合格章成本暂无可比数据。",
+      "application": "小说正文继续用 Gemini 4 Carbon High，人物关系核对试 Kimi K3.2 Flash。对白是否串人、伏笔能否回收还没验证，先别换。",
       "links": {
+        "AA同榜及任务成本": "https://artificialanalysis.ai/leaderboards/models",
         "固定基线": "https://artificialanalysis.ai/models/gemini-4-carbon",
-        "模型卡": "https://huggingface.co/zai-org/GLM-5.4",
-        "许可": "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE",
-        "首章人评": "https://www.feelfish.com/en/eval/leaderboard",
-        "评测样本": "https://www.feelfish.com/en/eval/models/glm-5.4",
-        "需求遵循": "https://www.feelfish.com/en/eval/reports/model-eval-2026-12-23"
+        "Kimi模型说明": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart",
+        "小说开篇人评": "https://www.feelfish.com/zh/eval/leaderboard",
+        "首章需求遵循": "https://www.feelfish.com/en/eval/reports/model-eval-2026-12-23"
       }
     },
     "image": {
