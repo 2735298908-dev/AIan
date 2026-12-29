@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T05:12:25.790568+00:00",
+  "updated_at": "2026-12-29T21:17:17.481797+00:00",
   "seen": [
     {
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
@@ -294,6 +294,12 @@
       "url": "https://openai.com/index/meet-skydive",
       "title_key": "meetskydive",
       "seen_at": "2026-12-28T22:38:14.235800+00:00",
+      "rule_version": 4
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "title_key": "thelatestainewsweannouncedindecember2026",
+      "seen_at": "2026-12-29T21:17:17.481797+00:00",
       "rule_version": 4
     }
   ],
