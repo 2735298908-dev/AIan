@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T22:38:14.235800+00:00",
+  "updated_at": "2026-12-29T05:12:25.790568+00:00",
   "seen": [
     {
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
@@ -2340,6 +2340,33 @@
       },
       "title_key": "aicharacterconsistencybenchmarkseedance26vskling45vsmusevideo2",
       "reported_at": "2026-12-26T01:11:45.074828+00:00"
+    },
+    {
+      "event_id": "moonshot-kimi-k3-2-flash-api-launch",
+      "kind": "update",
+      "importance": "A",
+      "model_or_product": "Kimi K3.2 Flash",
+      "version": "",
+      "platform": "月之暗面",
+      "type": "text",
+      "title": "Kimi K3.2 Flash 已开放接口，小说团队可试用它核对人物和时间线",
+      "original_title": "Kimi K3.2 Flash",
+      "url": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart",
+      "published_at": "2026-12-28T00:00:00+08:00",
+      "capability_change": "上次发布时，月之暗面只预告了接口开放计划。现在开发者可以直接调用 Kimi 官方接口，把大纲、章节和分镜图一起交给模型，先提取角色关系，再对照原文找矛盾。",
+      "evaluation_basis": "12月28日21:51，认证微博月之暗面Kimi宣布上线。官方每百万词元输入2元、输出8元、缓存命中0.04元，缓存写入另计。12月29日核验，AA通用任务中Flash最高档平均35分钟，Carbon高档29.5分钟，不能据此推断小说速度。官方提示可能写得过长。公众号、小红书及部分抖音原帖未能核验。",
+      "pm_judgement": "批量核对人物关系可试 Kimi K3.2 Flash，通用测试花费更低，但对白和伏笔还没验证，正文继续用 Gemini 4 Carbon High。",
+      "recommended_action": "用同一份大纲和十章稿，预埋五处人物或时间矛盾，让两款模型标出原句，人工核对漏报、误报和复核成本。广告分镜另测商品细节是否前后矛盾。",
+      "evidence_links": {
+        "开放平台更新": "https://platform.kimi.com/docs/changelog",
+        "月之暗面Kimi微博": "https://www.sina.cn/news/detail/5381218440054700.html",
+        "官方计费": "https://platform.kimi.com/docs/pricing/chat",
+        "初版公告": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+        "评测原文": "https://artificialanalysis.ai/leaderboards/models",
+        "小说开篇样本": "https://www.feelfish.com/zh/eval/leaderboard"
+      },
+      "title_key": "kimik32flash",
+      "reported_at": "2026-12-29T05:12:25.790568+00:00"
     }
   ]
 }
