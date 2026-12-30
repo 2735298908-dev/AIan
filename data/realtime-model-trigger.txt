@@ -524,28 +524,6 @@
       }
     },
     {
-      "id": "nvidia-nemotron-3-5-decision-8b-release",
-      "kind": "release",
-      "level": "A",
-      "category": "text",
-      "verified": true,
-      "vendor": "NVIDIA",
-      "model": "NVIDIA Nemotron 3.5 Decision 8B",
-      "date": "2026-12-15",
-      "original_title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
-      "title": "Nemotron 3.5 Decision 8B 开源｜智能体路由与审核可本地部署",
-      "official": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-      "change": "12 月 15 日开放权重并上线 NVIDIA API Catalog，采用 OpenMDW 1.1 许可。模型用一次前向输出选择、是否判断或量表分数，可本地部署、微调，用于工具和模型路由、文档分流、动作审核与人工升级判断。",
-      "evidence": "Artificial Analysis 独立评测中，量化版决策指数为六十六，单任务平均九十八毫秒；在十亿级参数开放权重模型中并列领先。模型卡注明该分数来自吞吐模式，不代表 BF16；置信度未经校准，且暂无中文小说写作数据。",
-      "vs_baseline": "相对 Gemini 4 Carbon High，它更适合低成本做章节质检和流程路由，但不会写好大纲、对白或伏笔，不能替换小说写作基线。",
-      "action": "可用人物关系、时间线、伏笔回收各一百章做本地分流小样，记录误报、漏报、人工复核量和单位任务成本；正文仍用 Gemini 4 Carbon High。",
-      "links": {
-        "官方公告": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-        "官方模型卡": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
-        "评测原文": "https://artificialanalysis.ai/articles/nvidia-nemotron-3-5-decision"
-      }
-    },
-    {
       "id": "google-gemini-titanium-limited-release",
       "kind": "release",
       "level": "A",
@@ -658,74 +636,6 @@
       }
     },
     {
-      "id": "bytedance-doubao-seed-world-1-0-preview-release",
-      "kind": "release",
-      "level": "A",
-      "category": "video",
-      "verified": true,
-      "vendor": "字节跳动",
-      "model": "Doubao-Seed-World-1.0 Preview",
-      "date": "2026-12-15",
-      "original_title": "Doubao-Seed-World-1.0 接入教程",
-      "title": "豆包 Seed-World 1.0 开放邀测｜实时生成可交互动态世界",
-      "official": "https://docs.volcengine.com/docs/ark/seed-world-1-0?lang=zh",
-      "change": "12 月 15 日在火山方舟新发布并开放邀测。可用文字或一张首帧图创建世界，通过键鼠、自然语言和拖拽实时改变画面；单次交互最长 60 秒，可录制为 720p、每秒 24 帧视频，API 需向客户经理申请。",
-      "evidence": "官方文档确认模型 ID、邀测阶段、控制方式与输出规格，但未公开实际价格，仅给出初始化加交互 Token 的计费结构。暂无可靠独立评测，也没有剧集、少儿、动漫的同条件样本；本轮未读到可核验的公众号、抖音或小红书原帖。",
-      "vs_baseline": "相对 Seedance 2.0 标准版，它更适合实时探索和可控预演，不是一次性成片替代品；人物连续性、对白口型、复杂动作与可用片段长度均未验证。",
-      "action": "有邀测资格时，用剧集走位、少儿互动场景和动漫动作各 5 组测试，记录角色漂移、物理错误、操作延迟、可用秒数和单位可用成本；正式成片先保留 Seedance 2.0。",
-      "links": {
-        "官方教程": "https://docs.volcengine.com/docs/ark/seed-world-1-0?lang=zh",
-        "发布公告": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement",
-        "模型规格": "https://docs.volcengine.com/docs/ark/model-list?lang=zh&redirect=1",
-        "官方计费": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-pricing"
-      }
-    },
-    {
-      "id": "google-gemini-decision-2-release",
-      "kind": "release",
-      "level": "A",
-      "category": "text",
-      "verified": true,
-      "vendor": "Google",
-      "model": "Gemini Decision 2",
-      "date": "2026-12-15",
-      "original_title": "Gemini Decision 2: A frontier decision model",
-      "title": "Gemini Decision 2 上线｜多模态内容一次评分，API 与企业预览开放",
-      "official": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "change": "12 月 15 日发布。Google AI Studio 的 Decisions API 已可用，Gemini for business 为公开预览；可对文本、图片、音频、视频和 PDF 一次评估最多 1000 个判断题，输入上限 262K，不生成正文。",
-      "evidence": "Artificial Analysis Decision Index v2.1 得分 79，列 34 个模型第 2；每百万任务估算 341 美元，单任务 123 毫秒。该榜测试结构化判断与校准，不代表小说创作；暂无中文小说或剧集业务实测，本轮未读到可核验的公众号、抖音或小红书原帖。",
-      "vs_baseline": "相对 Gemini 4 Carbon High，它不会生成小说正文，只返回概率评分；适合做章节一致性、内容分级和素材筛查，不能替换写作基线。",
-      "action": "先用 100 章样本测试人物关系、时间线、伏笔回收和少儿内容分级，记录误报、漏报与人工复核量；只作为质检层接入，不承担大纲或续写。",
-      "links": {
-        "官方公告": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-        "模型文档": "https://docs.cloud.google.com/gemini/platform/models/gemini/decision",
-        "评测原文": "https://artificialanalysis.ai/decision-models/gemini-decision-2",
-        "评测方法": "https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index"
-      }
-    },
-    {
-      "id": "bytedance-doubao-seed-2-2-turbo-release",
-      "kind": "release",
-      "level": "A",
-      "category": "text",
-      "verified": true,
-      "vendor": "字节跳动",
-      "model": "Doubao-Seed-2.2-turbo-261215",
-      "date": "2026-12-15",
-      "original_title": "模型发布公告：doubao-seed-2-2-turbo-261215",
-      "title": "豆包 Seed 2.2 Turbo 正式上线｜长文档与多模态 Agent 开放 API",
-      "official": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement",
-      "change": "12 月 15 日已在火山方舟正式上线 API。支持文本、图片、音频、视频和 PDF 理解，具备深度思考、工具调用、结构化输出与 GUI 任务处理；上下文 1M，最大输出 256K，面向办公、知识工作和高频 Agent。",
-      "evidence": "官方称任务规划、工具调用、长文档交付及单位任务成本有所优化，并公开输入每百万 Token 1.5 元、输出 7.5 元。暂无可靠独立评测，也没有中文小说的大纲、续写、伏笔与跨章一致性数据；本轮未读到可核验的公众号、抖音或小红书原帖。",
-      "vs_baseline": "相对 Gemini 4 Carbon High，豆包提供更清晰的国产 API、长上下文和多模态工作流能力，但中文小说质量没有同条件证据，先试批量长文档与改稿，不替换基线。",
-      "action": "用同一本小说做大纲、三章续写、人物关系表和跨章改稿各 5 次，统计时间线矛盾、伏笔遗漏、对白漂移、返工次数与单位合格章节成本，再决定是否接入。",
-      "links": {
-        "官方公告": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement",
-        "模型列表": "https://docs.volcengine.com/docs/ark/model-list?lang=zh&redirect=1",
-        "官方价格": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-pricing"
-      }
-    },
-    {
       "id": "bfl-flux-video-upscale-v2-api-update",
       "kind": "update",
       "level": "A",
@@ -815,6 +725,30 @@
         "评测原文": "https://artificialanalysis.ai/leaderboards/models",
         "小说开篇样本": "https://www.feelfish.com/zh/eval/leaderboard"
       }
+    },
+    {
+      "id": "alibaba-qwen-image-3-5-release",
+      "kind": "release",
+      "level": "A",
+      "category": "image",
+      "verified": true,
+      "vendor": "阿里云",
+      "model": "Qwen-Image-3.5",
+      "date": "2026-12-30",
+      "original_title": "qwen-image-3.5",
+      "title": "千问图像 3.5 已上线，广告改图可同时参考十张图，也能直接出透明底商品图",
+      "official": "https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/newly-released-models",
+      "change": "百炼已开放千问图像 3.5 接口。相比 3.0，参考图上限从三张增至十张，可把人物、服装和布景一起交给模型。连续改图和强制输出透明底不能同时开启，建议分两步做。",
+      "evidence": "厂商称百轮编辑仍能保持未改区域一致，接口文档只承诺尽量保留。12月29日 Arena 单图编辑偏好分区间重叠，不足以证明连续改图更稳。暂无可靠独立长轮次实测。公众号、小红书和部分抖音原帖未能核验。",
+      "vs_baseline": "商品换景可试千问图像 3.5，单图编辑偏好略高于 Nano Banana 3，但连续改衣是否保脸还没验证，剧集定妆先别换。",
+      "action": "用百炼接口试十组广告图，每组先换背景再改包装文字，逐轮回传上次结果。和 Nano Banana 3 盲比商标错字、主体变形及每张合格图成本，最后单独导出透明底。",
+      "links": {
+        "千问接口说明": "https://help.aliyun.com/zh/model-studio/qwen-image-generation-and-editing-api-reference",
+        "千问单图编辑": "https://arena.ai/leaderboard/image/image-edit/single-image/models/qwen-image-3.5-xom5",
+        "基线单图编辑": "https://arena.ai/leaderboard/image/image-edit/single-image/models/gemini-nano-banana-3-jjha",
+        "谷歌图像说明": "https://ai.google.dev/gemini-api/docs/image-generation",
+        "局部改图实测": "https://claudeimagine.com/nano-banana-3-vs-gpt-image-2-6"
+      }
     }
   ],
   "comparison": {
@@ -831,14 +765,15 @@
       }
     },
     "image": {
-      "date": "2026-12-19",
-      "scores": "基线 Nano Banana 3：Arena 文生图 1341。Muse Image 2 为 1368、同榜 +27；GPT Image 2.5 Sunburst 为 1428、+87。沿用十题三十张首轮一千像素实测：局部改图非编辑区差异 Nano 1.96、GPT Image 2.6 11.19、Muse 15.25，低者更稳；中位耗时 30、26、30 秒。GPT 续页角色纹理更稳，Muse 双参考最省；每题仅一次，暂无剧集定妆或动漫三视图合格率。",
-      "application": "剧集局部改图继续用 Nano Banana 3；少儿绘本续页试 GPT Image 2.6，双参考广告试 Muse Image 2。动漫三视图还没验证，先别换。",
+      "date": "2026-12-29",
+      "scores": "基线 Nano Banana 3：Arena 单图编辑偏好1470±6，47329票。新增千问图像3.5为1481±12（+11），4537票，区间重叠，试局部改衣，不据此换定妆。GPT Image 2.6 Sunburst中档1481（+11），可试绘本续页；Muse Image 2为1451（-19），双参考另测。沿用12月19日核验的十题各一次实测，未改区域差异越低越好：Nano 1.96、GPT 2.6为11.19（+9.23）、Muse 15.25（+13.29），该测试未标GPT档位。少儿适龄与可读性、动漫三视图线稿和姿态、跨场服化道一致率及合格图成本暂无可比数据。",
+      "application": "广告换景试千问图像 3.5，商品和背景可以一起给。剧集定妆继续用 Nano Banana 3，千问反复改衣会不会换脸还没验证。",
       "links": {
-        "Muse与基线同榜": "https://arena.ai/leaderboard/image/text-to-image/models/muse-image-2-emqf",
-        "Arena文生图": "https://arena.ai/leaderboard/image/text-to-image",
-        "评测原文": "https://claudeimagine.com/nano-banana-3-vs-gpt-image-2-6",
-        "官方模型页": "https://ai.meta.com/media-generation"
+        "千问接口说明": "https://help.aliyun.com/zh/model-studio/qwen-image-generation-and-editing-api-reference",
+        "千问单图编辑": "https://arena.ai/leaderboard/image/image-edit/single-image/models/qwen-image-3.5-xom5",
+        "基线单图编辑": "https://arena.ai/leaderboard/image/image-edit/single-image/models/gemini-nano-banana-3-jjha",
+        "谷歌图像说明": "https://ai.google.dev/gemini-api/docs/image-generation",
+        "局部改图实测": "https://claudeimagine.com/nano-banana-3-vs-gpt-image-2-6"
       }
     },
     "video": {
