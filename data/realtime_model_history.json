@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T09:10:51.425819+00:00",
+  "updated_at": "2026-12-30T23:10:52.271020+00:00",
   "seen": [
     {
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
@@ -304,78 +304,6 @@
     }
   ],
   "notifications": [
-    {
-      "importance": "A",
-      "title": "Seedance Review 2026 原生音频价格调整",
-      "model_or_product": "Seedance Review 2026",
-      "version": "",
-      "capability_change": "官方调整了 Seedance Review 2026，重点涉及原生音频、价格与成本。",
-      "type": "AIGC视频",
-      "pm_judgement": "该更新可能影响 AI 产品的能力边界、模型选型或成本。",
-      "evaluation_basis": "待实测",
-      "evaluation_strengths": "待实测：暂不下优点结论，重点验证官方所述核心能力是否稳定。",
-      "evaluation_weaknesses": "待实测：重点验证边界场景、提示词遵循、稳定性、时延与成本。",
-      "recommended_action": "建议阅读官方原文，并结合业务场景完成小样本评测。",
-      "platform": "Luma AI",
-      "url": "https://lumalabs.ai/news/seedance-review",
-      "published_at": "2026-09-01T23:27:21.584000+08:00",
-      "original_title": "Seedance Review 2026: Features, Pricing, and Limitations | Luma",
-      "reported_at": "2026-09-01T18:36:08.722018+00:00"
-    },
-    {
-      "importance": "S",
-      "title": "Luma AI 镜头控制价格调整",
-      "model_or_product": "Luma AI",
-      "version": "",
-      "capability_change": "官方调整了 Luma AI，重点涉及镜头控制、价格与成本。",
-      "type": "AIGC视频",
-      "pm_judgement": "该更新可能影响 AI 产品的能力边界、模型选型或成本。",
-      "evaluation_basis": "待实测",
-      "evaluation_strengths": "待实测：暂不下优点结论，重点验证官方所述核心能力是否稳定。",
-      "evaluation_weaknesses": "待实测：重点验证边界场景、提示词遵循、稳定性、时延与成本。",
-      "recommended_action": "建议阅读官方原文，并结合业务场景完成小样本评测。",
-      "platform": "Luma AI",
-      "url": "https://lumalabs.ai/news/higgsfield-review",
-      "published_at": "2026-09-02T03:19:50.465000+08:00",
-      "original_title": "Higgsfield Review 2026: Is It the Right AI Video Tool? | Luma",
-      "reported_at": "2026-09-01T21:49:52.528963+00:00"
-    },
-    {
-      "importance": "A",
-      "title": "Kling Review 2026 价格调整",
-      "model_or_product": "Kling Review 2026",
-      "version": "",
-      "capability_change": "官方调整了 Kling Review 2026，重点涉及价格与成本。公开信息包含 4K 等关键参数。",
-      "type": "AIGC视频",
-      "pm_judgement": "该更新可能影响 AI 产品的能力边界、模型选型或成本。",
-      "evaluation_basis": "待实测",
-      "evaluation_strengths": "待实测：暂不下优点结论，重点验证官方所述核心能力是否稳定。",
-      "evaluation_weaknesses": "待实测：重点验证边界场景、提示词遵循、稳定性、时延与成本。",
-      "recommended_action": "建议阅读官方原文，并结合业务场景完成小样本评测。",
-      "platform": "Luma AI",
-      "url": "https://lumalabs.ai/news/kling-review",
-      "published_at": "2026-09-02T02:12:16.762000+08:00",
-      "original_title": "Kling Review 2026: Is It the Best AI Video Generator? | Luma",
-      "reported_at": "2026-09-01T21:49:52.528963+00:00"
-    },
-    {
-      "importance": "A",
-      "title": "Luma AI 价格调整",
-      "model_or_product": "Luma AI",
-      "version": "",
-      "capability_change": "官方调整了 Luma AI，重点涉及价格与成本。",
-      "type": "AIGC视频",
-      "pm_judgement": "该更新可能影响 AI 产品的能力边界、模型选型或成本。",
-      "evaluation_basis": "待实测",
-      "evaluation_strengths": "待实测：暂不下优点结论，重点验证官方所述核心能力是否稳定。",
-      "evaluation_weaknesses": "待实测：重点验证边界场景、提示词遵循、稳定性、时延与成本。",
-      "recommended_action": "建议阅读官方原文，并结合业务场景完成小样本评测。",
-      "platform": "Luma AI",
-      "url": "https://lumalabs.ai/news/weave-review",
-      "published_at": "2026-09-02T02:12:16.762000+08:00",
-      "original_title": "Weave Review 2026: Is It Worth It for AI Video Creation? | Luma",
-      "reported_at": "2026-09-01T21:49:52.528963+00:00"
-    },
     {
       "importance": "A",
       "title": "Luma AI 能力升级",
@@ -2399,6 +2327,30 @@
       },
       "title_key": "qwenimage35",
       "reported_at": "2026-12-30T09:10:51.425819+00:00"
+    },
+    {
+      "event_id": "alibaba-qwen-image-3-5-overchat-outfit-edit",
+      "kind": "evaluation",
+      "importance": "A",
+      "model_or_product": "Qwen-Image-3.5",
+      "version": "",
+      "platform": "阿里云",
+      "type": "image",
+      "title": "千问图像 3.5 连换二十套衣服，脸保得更像，但旧衣花纹会跟到下一套",
+      "original_title": "Qwen Image 3.5 vs Nano Banana 3: Which to Use Every Day?",
+      "url": "https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/newly-released-models",
+      "published_at": "2026-12-30T00:00:00+08:00",
+      "capability_change": "千问图像 3.5 已于12月30日开放接口。这次是新实测：同一张封面逐轮换衣，千问保住了雀斑和瞳色，但白花和苔藓又留了四轮。Nano Banana 3 保住了小字，脸上却逐渐出现彩色噪点。",
+      "evaluation_basis": "12月30日 Overchat AI 的 Ivan Zalesskiy 用相同提示和底图测五项，约2K。千问开连续编辑跑两组，Nano Banana 3 高档一组，每组20轮。单次换装费用中位数分别为0.032和0.075美元。平台与接口混用，仅一张人像，不能推断百轮表现或跨集一致率。公众号、小红书及部分抖音原帖未能核验。",
+      "pm_judgement": "人像换装可试千问图像 3.5，脸部细节保留得更好；带小字或纯色背景的广告继续用 Nano Banana 3，文字和底色更稳。",
+      "recommended_action": "选十张定妆照，两款模型各按同样顺序连换五套衣服，每轮只改衣服。盲查脸、旧衣残留和背景偏色，把重做费用也算进每张合格图成本。",
+      "evidence_links": {
+        "评测原文": "https://overchat.ai/ai-hub/qwen-image-3-5-vs-nano-banana-3",
+        "千问接口说明": "https://help.aliyun.com/zh/model-studio/qwen-image-generation-and-editing-api-reference",
+        "谷歌图像说明": "https://ai.google.dev/gemini-api/docs/image-generation"
+      },
+      "title_key": "qwenimage35vsnanobanana3whichtouseeveryday",
+      "reported_at": "2026-12-30T23:10:52.271020+00:00"
     }
   ]
 }
