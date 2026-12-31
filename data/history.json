@@ -1,17 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T07:20:55.336790+00:00",
+  "updated_at": "2026-12-31T07:25:52.956554+00:00",
   "items": [
-    {
-      "url": "https://lumalabs.ai/news/seedance-review",
-      "title_key": "seedancereview2026featurespricingandlimitationsluma",
-      "reported_at": "2026-09-02T00:57:40.535102+00:00"
-    },
-    {
-      "url": "https://runway.com/news/research/introducing-solaris",
-      "title_key": "runwaynewsintroducingsolaris",
-      "reported_at": "2026-09-02T00:57:40.535102+00:00"
-    },
     {
       "url": "https://runway.com/news/company-news/runway-dev-mcp",
       "title_key": "introducingrunwaydevmcp",
