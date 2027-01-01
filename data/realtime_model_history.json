@@ -1,25 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T23:10:52.271020+00:00",
+  "updated_at": "2027-01-01T00:11:03.150940+00:00",
   "seen": [
-    {
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-      "title_key": "v21333",
-      "seen_at": "2026-11-30T23:27:05.999100+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
-      "title_key": "nvidiageonemohelpsdevelopersbuildagentstospeedgeospatialintelligencefromearthtoorbit",
-      "seen_at": "2026-12-01T16:13:35.423225+00:00",
-      "rule_version": 3
-    },
-    {
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "title_key": "introducingdrtulu2anopendeepresearchagenttrainedindiversesimulatedenvironments",
-      "seen_at": "2026-12-01T16:13:35.423225+00:00",
-      "rule_version": 3
-    },
     {
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security",
       "title_key": "nvidiasjustinboitanobuildingthetechnologyfoundationforsafesecureagents",
@@ -304,42 +286,6 @@
     }
   ],
   "notifications": [
-    {
-      "importance": "A",
-      "title": "Luma AI 能力升级",
-      "model_or_product": "Luma AI",
-      "version": "",
-      "capability_change": "官方升级了 Luma AI，重点涉及模型或产品能力。",
-      "type": "AIGC视频",
-      "pm_judgement": "该更新可能影响 AI 产品的能力边界、模型选型或成本。",
-      "evaluation_basis": "待实测",
-      "evaluation_strengths": "待实测：暂不下优点结论，重点验证官方所述核心能力是否稳定。",
-      "evaluation_weaknesses": "待实测：重点验证边界场景、提示词遵循、稳定性、时延与成本。",
-      "recommended_action": "建议阅读官方原文，并结合业务场景完成小样本评测。",
-      "platform": "Luma AI",
-      "url": "https://lumalabs.ai/news/luma-ai-to-launch-native-arabic-language-interface-for-saudi-and-arabic-speaking-creative-community",
-      "published_at": "2026-09-02T13:54:34.760000+08:00",
-      "original_title": "Luma AI to Launch Native Arabic-Language Interface for Saudi and Arabic-Speaking Creative Community | Luma",
-      "reported_at": "2026-09-02T09:41:43.819130+00:00"
-    },
-    {
-      "importance": "S",
-      "title": "Runway Dev MCP 正式发布",
-      "model_or_product": "Runway Dev MCP",
-      "version": "",
-      "capability_change": "官方正式发布了 Runway Dev MCP，重点涉及模型或产品能力。",
-      "type": "AIGC视频",
-      "pm_judgement": "该更新可能影响 AI 产品的能力边界、模型选型或成本。",
-      "evaluation_basis": "待实测",
-      "evaluation_strengths": "待实测：暂不下优点结论，重点验证官方所述核心能力是否稳定。",
-      "evaluation_weaknesses": "待实测：重点验证边界场景、提示词遵循、稳定性、时延与成本。",
-      "recommended_action": "建议阅读官方原文，并结合业务场景完成小样本评测。",
-      "platform": "Runway",
-      "url": "https://runway.com/news/company-news/runway-dev-mcp",
-      "published_at": "2026-09-02T22:25:16.960000+08:00",
-      "original_title": "Introducing Runway Dev MCP",
-      "reported_at": "2026-09-02T18:46:25.452445+00:00"
-    },
     {
       "importance": "A",
       "title": "Luma AI 视频生成能力升级",
@@ -2351,6 +2297,30 @@
       },
       "title_key": "qwenimage35vsnanobanana3whichtouseeveryday",
       "reported_at": "2026-12-30T23:10:52.271020+00:00"
+    },
+    {
+      "event_id": "xai-grok-5-beta-release",
+      "kind": "release",
+      "importance": "A",
+      "model_or_product": "Grok 5 Beta",
+      "version": "",
+      "platform": "xAI（SpaceX）",
+      "type": "text",
+      "title": "Grok 5 开放限量测试，拿到权限可先试查剧本和广告资料",
+      "original_title": "Introducing Grok 5",
+      "url": "https://x.ai/news/grok-5",
+      "published_at": "2026-12-31T00:00:00+08:00",
+      "capability_change": "12月31日，Grok 5 向部分用户开放测试，接口仅限获选企业团队。相比 Grok 4.7，它更擅长处理多步骤知识任务，尤其是整理演示文稿。可以一起读图和文字，输出文字。",
+      "evaluation_basis": "Artificial Analysis 12月31日独立评测：Grok 5 Max 在知识工作测试 AA-Briefcase 得1822 Elo，较 Grok 4.7 Xhigh 高194分，均为各自最高档。下方横比另用 High 档。接口文档标明输入输出合计57.6万词元，榜单标50万，口径待核。中文长篇暂无可靠独立评测。公众号、小红书及部分抖音原帖未能核验。",
+      "pm_judgement": "核对资料可试 Grok 5，通用任务花费比 Gemini 4 Carbon High 低，但人物对白和伏笔还没验证，小说正文先别换。",
+      "recommended_action": "给两款模型同一份人物表、十章剧本和广告产品说明，各找出预埋的五处时间冲突和五处广告误述，要求标出处。盲查漏报、误报，再算每处正确纠错的成本。",
+      "evidence_links": {
+        "接口文档": "https://docs.grok.com/developers/grok-5-beta",
+        "评测原文": "https://artificialanalysis.ai/articles/grok-5",
+        "AA同榜及任务成本": "https://artificialanalysis.ai/leaderboards/models"
+      },
+      "title_key": "introducinggrok5",
+      "reported_at": "2027-01-01T00:11:03.150940+00:00"
     }
   ]
 }
