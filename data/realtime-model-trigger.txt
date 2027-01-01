@@ -381,31 +381,6 @@
       }
     },
     {
-      "id": "mistral-mistral-5-flash-nano-preview-release",
-      "kind": "release",
-      "level": "A",
-      "category": "text",
-      "verified": true,
-      "vendor": "Mistral",
-      "model": "Mistral 5 Flash Preview 与 Mistral 5 Nano Preview",
-      "date": "2026-12-17",
-      "original_title": "Mistral 5. Nano and Flash",
-      "title": "Mistral 5 Flash 与 Nano 开放预览｜低成本开放权重模型可自托管",
-      "official": "https://mistral.ai/news/mistral-5/",
-      "change": "12 月 17 日发布公共预览，模型权重、Mistral API 与 OpenRouter 均可用。Flash 面向复杂智能体与编码，Nano 面向高频低成本任务；两者支持文本和图像输入、文本输出及百万上下文，并可调推理强度。",
-      "evidence": "Artificial Analysis 同快照显示 Flash 与 Nano 的通用指数仍落后固定文本基线；该榜不测小说。Plotly 同一套四十三题数据分析测试中 Flash 通过四十一题、Nano 三十八题，均仅单次运行，差一两题可视为接近；公众号、抖音、小红书未读到可核验原帖。",
-      "vs_baseline": "相对 Gemini 4 Carbon High，Mistral 5 更适合低成本私有部署、长文档整理和批量质检，但中文人物、对白、伏笔与跨章稳定性没有证据；小说正文先保留基线。",
-      "action": "小说正文不迁移。用同一部长篇的十章摘要、人物关系、时间线和伏笔清单分别跑两款模型，记录矛盾、漏项、返工率与单位合格章节成本；私有部署前核对许可与显存。",
-      "links": {
-        "官方公告": "https://mistral.ai/news/mistral-5/",
-        "Flash文档": "https://docs.mistral.ai/models/mistral-5-flash",
-        "Nano文档": "https://docs.mistral.ai/models/mistral-5-nano",
-        "Nano模型卡": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-        "评测原文": "https://plotly.com/blog/mistral-5-flash-plotly-data-analytics-bench/",
-        "AA评测": "https://artificialanalysis.ai/models/mistral-5-0-flash"
-      }
-    },
-    {
       "id": "kuaishou-kling-4-5-preview-eva-reliability-evaluation",
       "kind": "evaluation",
       "level": "A",
@@ -565,24 +540,46 @@
         "千问接口说明": "https://help.aliyun.com/zh/model-studio/qwen-image-generation-and-editing-api-reference",
         "谷歌图像说明": "https://ai.google.dev/gemini-api/docs/image-generation"
       }
+    },
+    {
+      "id": "xai-grok-5-beta-release",
+      "kind": "release",
+      "level": "A",
+      "category": "text",
+      "verified": true,
+      "vendor": "xAI（SpaceX）",
+      "model": "Grok 5 Beta",
+      "date": "2026-12-31",
+      "original_title": "Introducing Grok 5",
+      "title": "Grok 5 开放限量测试，拿到权限可先试查剧本和广告资料",
+      "official": "https://x.ai/news/grok-5",
+      "change": "12月31日，Grok 5 向部分用户开放测试，接口仅限获选企业团队。相比 Grok 4.7，它更擅长处理多步骤知识任务，尤其是整理演示文稿。可以一起读图和文字，输出文字。",
+      "evidence": "Artificial Analysis 12月31日独立评测：Grok 5 Max 在知识工作测试 AA-Briefcase 得1822 Elo，较 Grok 4.7 Xhigh 高194分，均为各自最高档。下方横比另用 High 档。接口文档标明输入输出合计57.6万词元，榜单标50万，口径待核。中文长篇暂无可靠独立评测。公众号、小红书及部分抖音原帖未能核验。",
+      "vs_baseline": "核对资料可试 Grok 5，通用任务花费比 Gemini 4 Carbon High 低，但人物对白和伏笔还没验证，小说正文先别换。",
+      "action": "给两款模型同一份人物表、十章剧本和广告产品说明，各找出预埋的五处时间冲突和五处广告误述，要求标出处。盲查漏报、误报，再算每处正确纠错的成本。",
+      "links": {
+        "接口文档": "https://docs.grok.com/developers/grok-5-beta",
+        "评测原文": "https://artificialanalysis.ai/articles/grok-5",
+        "AA同榜及任务成本": "https://artificialanalysis.ai/leaderboards/models"
+      }
     }
   ],
   "comparison": {
     "text": {
-      "date": "2026-12-29",
-      "scores": "基线 Gemini 4 Carbon High：AA通用指数55，平均每任务8.75美元。12月29日同榜，非小说分。沿用 Kimi K3.2 Flash Max 44（-11），每任务1.64美元，试大纲抽取，留意冗长；百万上下文不等于稳定续写长度。Gemini 4 Neon Xhigh 59（+4），10.81美元，试复杂改稿；Helium Xhigh 55（+0），3.80美元，试审稿，均待测伏笔回收。未变：FeelFish 12月23日三题开篇，豆包Seed 2.2 Turbo需求符合2/3，试人物设定但漏身份；Claude Opus与Sonnet 5.6均0/3，常漏追问。Carbon未标档，跨章矛盾、对白一致性和合格章成本暂无可比数据。",
-      "application": "小说正文继续用 Gemini 4 Carbon High，人物关系核对试 Kimi K3.2 Flash。对白是否串人、伏笔能否回收还没验证，先别换。",
+      "date": "2027-01-01",
+      "scores": "基线 Gemini 4 Carbon High：1月1日核验 AA 通用指数55，非小说分。新增 Grok 5 High 60（+5），试查时间线，长稿遗漏待测。未变：Gemini 4 Neon Xhigh 59（+4），试改稿，伏笔回收待测；Kimi K3.2 Flash Max 44（-11），试拆大纲，防冗长。Claude Opus 5.6 Max 默认回退65（+10），可试润色，另据12月23日FeelFish首章需求通过0/3，机器判定且未追问即失败，档位未核。成本另计：同榜每任务美元依次为8.74、2.98、10.79、1.13、11.54，非合格章成本。窗口不等于稳定续写长度。中文跨章矛盾、人物关系、对白文风一致率暂无可比数据。",
+      "application": "小说正文继续用 Gemini 4 Carbon High，有权限可试 Grok 5 查时间线。人物对白和伏笔回收还没验证，先别换。",
       "links": {
+        "接口文档": "https://docs.grok.com/developers/grok-5-beta",
+        "评测原文": "https://artificialanalysis.ai/articles/grok-5",
         "AA同榜及任务成本": "https://artificialanalysis.ai/leaderboards/models",
-        "固定基线": "https://artificialanalysis.ai/models/gemini-4-carbon",
-        "Kimi模型说明": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart",
-        "小说开篇人评": "https://www.feelfish.com/zh/eval/leaderboard",
-        "首章需求遵循": "https://www.feelfish.com/en/eval/reports/model-eval-2026-12-23"
+        "首章需求遵循": "https://www.feelfish.com/en/eval/reports/model-eval-2026-12-23",
+        "Kimi模型说明": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart"
       }
     },
     "image": {
       "date": "2026-12-30",
-      "scores": "基线 Nano Banana 3 高档：12月30日 Overchat 约2K同题，十语招牌正确10/10，十图合成满足13/15项，各一图。新增千问图像3.5默认档：7/10（-3块），13/15（+0项）；换衣保脸较好但有残影。费用另计：单次换衣中位数基线0.075美元，千问0.032（-0.043），非合格图成本。未变：12月19日局部改图十题各一次，未改区差异越低越好，Nano 1.96，GPT Image 2.6未标档11.19（+9.23），Muse Image 2为15.25（+13.29），两款先试草图，精修留用基线。剧集跨场服化道、少儿适龄与可读性、动漫三视图线稿一致率暂无可比数据。",
+      "scores": "基线 Nano Banana 3 高档：12月30日 Overchat 约2K同题，十语招牌正确10/10，十图合成满足13/15项，各一图。沿用千问图像3.5默认档：7/10（-3块），13/15（+0项）；换衣保脸较好但有残影。费用另计：单次换衣中位数基线0.075美元，千问0.032（-0.043），非合格图成本。未变：12月19日局部改图十题各一次，未改区差异越低越好，Nano 1.96，GPT Image 2.6未标档11.19（+9.23），Muse Image 2为15.25（+13.29），两款先试草图，精修留用基线。剧集跨场服化道、少儿适龄与可读性、动漫三视图线稿一致率暂无可比数据。",
       "application": "人像换装试千问图像 3.5，留意旧衣花纹。带小字的广告继续用 Nano Banana 3，剧集跨场定妆还没验证，先别换。",
       "links": {
         "评测原文": "https://overchat.ai/ai-hub/qwen-image-3-5-vs-nano-banana-3",
