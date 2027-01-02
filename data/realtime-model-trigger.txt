@@ -143,28 +143,6 @@
       }
     },
     {
-      "id": "google-openai-meta-image-workflow-evaluation-2026-12-19",
-      "kind": "evaluation",
-      "level": "A",
-      "category": "image",
-      "verified": true,
-      "vendor": "Google、OpenAI、Meta",
-      "model": "Nano Banana 3、GPT Image 2.6 与 Muse Image 2",
-      "date": "2026-12-19",
-      "original_title": "Nano Banana 3 vs GPT Image 2.6 vs Muse Image 2 in 10 Tests",
-      "title": "三款主流图片模型十题实测｜Nano 改图最稳，GPT 续页更强，Muse 双参考更省",
-      "official": "https://ai.meta.com/media-generation",
-      "change": "十二月十九日公开的同题实测补上局部改图、绘本角色续页、双参考广告和中文排版证据；三款模型的开放状态未变。结果显示不同流程已有明确分工，不宜只按文生图偏好榜整体替换。",
-      "evidence": "十题共三十张首轮结果，含五题文生、三题单参考、两题双参考，均为一千像素档。局部改图非编辑区差异为 Nano 1.96、GPT 11.19、Muse 15.25，低者更稳；中位耗时分别为三十、二十六、三十秒。GPT 绘本续页保留角色纹理更好，Muse 双参考更省。每题仅一次，属商业平台创作者实测。",
-      "vs_baseline": "相对 Nano Banana 3，GPT Image 2.6 更适合少儿绘本角色续页，Muse Image 2 更适合低成本双参考广告；局部改图仍选 Nano，剧集定妆和动漫三视图先不换。",
-      "action": "局部换装和保背景继续用 Nano Banana 3；少儿绘本各做十页续写试 GPT Image 2.6，双参考商品广告试 Muse Image 2，并记录角色一致率、文字错误、返工率和单位合格图成本。",
-      "links": {
-        "官方模型页": "https://ai.meta.com/media-generation",
-        "评测原文": "https://claudeimagine.com/nano-banana-3-vs-gpt-image-2-6",
-        "Arena同榜": "https://arena.ai/leaderboard/image/text-to-image/models/muse-image-2-emqf"
-      }
-    },
-    {
       "id": "anthropic-claude-opus-5-6-aa-v5-1-evaluation",
       "kind": "evaluation",
       "level": "S",
@@ -283,31 +261,6 @@
       }
     },
     {
-      "id": "meta-muse-glimmer-1-5-release",
-      "kind": "release",
-      "level": "A",
-      "category": "text",
-      "verified": true,
-      "vendor": "Meta",
-      "model": "Muse Glimmer 1.5",
-      "date": "2026-12-18",
-      "original_title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
-      "title": "Muse Glimmer 1.5 开放权重｜三十亿级本地模型能力跃升，小说正文仍待验证",
-      "official": "https://ai.meta.com/llama",
-      "change": "Meta 于 12 月 18 日正式发布并开放权重，提供全精度、两种四比特量化版和本地推理工具。新版本在同为三百亿参数下加入视频输入、百万上下文和更强智能体、编码能力，可在单张消费级显卡或兼容 Mac 本地运行。",
-      "evidence": "Artificial Analysis v5.1 显示它在四百亿参数以下开放权重模型中领先，智能体与终端任务较上一版显著提升。该评测不测中文小说；知识准确性仍是短板，托管成本、人物对白、伏笔和稳定续写暂无可比数据。",
-      "vs_baseline": "相对 Gemini 4 Carbon High，它更适合离线保密和本地批量质检，但综合能力仍弱，中文小说质量也没验证；正文保留 Gemini 4 Carbon High，只试大纲与时间线审核。",
-      "action": "需本地处理的小说资料可先试 Muse Glimmer 1.5。用十章大纲、人物关系、时间线和伏笔清单做同题对照，记录跨章矛盾、漏项、返工率、显存占用与单位合格章节成本；正文暂不迁移。",
-      "links": {
-        "官方公告": "https://research.meta.ai/blog/muse-glimmer-1-5",
-        "官方模型页": "https://dev.meta.ai/models/muse-glimmer",
-        "官方模型卡": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-assistant",
-        "评测原文": "https://artificialanalysis.ai/models/muse-glimmer-1-5",
-        "AA独立解读": "https://artificialanalysis.ai/es/articles/meta-muse-glimmer-1-5",
-        "Meta开发者页": "https://ai.meta.com/llama"
-      }
-    },
-    {
       "id": "meta-muse-image-2-release",
       "kind": "release",
       "level": "A",
@@ -329,79 +282,6 @@
         "评测原文": "https://arena.ai/leaderboard/image/text-to-image/models/muse-image-2-emqf",
         "Arena总榜": "https://arena.ai/leaderboard/image/text-to-image",
         "Intelligence变更": "https://intelligence.ai/changelog"
-      }
-    },
-    {
-      "id": "google-gemini-helium-release",
-      "kind": "release",
-      "level": "A",
-      "category": "text",
-      "verified": true,
-      "vendor": "Google",
-      "model": "Gemini Helium",
-      "date": "2026-12-19",
-      "original_title": "Gemini Helium: fast AI for high-volume workloads",
-      "title": "Gemini Helium 正式发布｜同档智能更快更省，中文小说质量仍待验证",
-      "official": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "change": "Google 于北京时间 12 月 19 日发布，Gemini API、AI Studio、Antigravity、Gemini 应用与企业产品陆续开放。它接替 Hydrogen，新增五档思考、自动长视频理解和百万上下文，面向高频文档、编码与并行子任务。",
-      "evidence": "AA v5.1 同快照：Helium Xhigh 与 Carbon High 均为 55；每任务成本 3.80 对 8.80 美元，耗时 11.0 对 26.8 分钟。Vals 另测 Helium High 为 63.55%，低于 Hydrogen 67.30%，但更快。通用与编码评测均不代表中文小说；三类中文社媒未见可核验同条件原帖。",
-      "vs_baseline": "相对 Gemini 4 Carbon High，Helium 在通用同榜持平且更快更省，适合批量大纲整理和章节质检；人物、对白、伏笔与跨章稳定性尚无直测，小说正文先不替换。",
-      "action": "小说正文继续用 Gemini 4 Carbon High；Helium 先跑十章大纲、摘要、人物关系、时间线和伏笔清单，记录矛盾、漏项、返工率及单位合格章节成本，再决定是否分流。",
-      "links": {
-        "官方公告": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-        "官方文档": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
-        "官方模型卡": "https://deepmind.google/models/model-cards/gemini-helium/",
-        "评测原文": "https://artificialanalysis.ai/models/gemini-helium",
-        "同榜快照": "https://artificialanalysis.ai/leaderboards/models/",
-        "Vals评测": "https://vals-ai.com/models/google_gemini-helium"
-      }
-    },
-    {
-      "id": "kuaishou-kling-4-5-preview-intelligence-arena-evaluation",
-      "kind": "evaluation",
-      "level": "A",
-      "category": "video",
-      "verified": true,
-      "vendor": "快手可灵",
-      "model": "Kling 4.5 Preview",
-      "date": "2026-12-18",
-      "original_title": "Image to Video Leaderboard",
-      "title": "可灵 4.5 Preview 盲评新证据｜单图驱动领先，多参考优势有限",
-      "official": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
-      "change": "Intelligence 12 月 18 日榜单加入可灵 4.5 Preview：单图驱动盲评进入前列；多图参考榜仅小幅领先固定基线，且落后 Seedance 2.5。优势集中在单首帧动画，不应外推到多参考连续性。",
-      "evidence": "12 月 18 日快照：图生榜可灵 1415、4106 场；Seedance 2.0 为 1311、9070 场，差 +104。多图榜可灵 1276、598 场；基线 1266、7008 场，差 +10；Seedance 2.5 为 1302。人类偏好榜不测换脸、口型、返工率，可灵多图误差为 ±4.0。",
-      "vs_baseline": "相对 Seedance 2.0 标准版，可灵 4.5 在单首帧动画更受偏好；多参考场景优势尚弱，生产剧集与少儿不宜整体替换，动漫单图驱动可优先试。",
-      "action": "动漫单图打斗先试可灵 4.5；剧集多角色、多参考与少儿继续用 Seedance 2.0。各跑十条同首帧和多参考镜头，记录换脸、道具消失、可用秒数、返工率与单位成本。",
-      "links": {
-        "官方更新": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
-        "官方模型页": "https://kling.ai/feature/kling-4-5-preview",
-        "评测原文": "https://intelligence.ai/leaderboard/video/image-to-video",
-        "多图榜": "https://intelligence.ai/leaderboard/video/multi-to-video",
-        "榜单变更": "https://intelligence.ai/changelog"
-      }
-    },
-    {
-      "id": "kuaishou-kling-4-5-preview-eva-reliability-evaluation",
-      "kind": "evaluation",
-      "level": "A",
-      "category": "video",
-      "verified": true,
-      "vendor": "快手可灵",
-      "model": "Kling 4.5 Preview",
-      "date": "2026-12-18",
-      "original_title": "AI 视频与生图 API 实测中心｜成功率和生成耗时",
-      "title": "可灵 4.5 Preview 第三方调用稳定性待观察｜生产流程先保留 Seedance 2.0",
-      "official": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
-      "change": "EVA API 公布近七天异步生成任务统计，可灵 4.5 Preview 在该网关线路的完成稳定性明显弱于 Seedance 2.0 标准版，尾部等待也更长。这是路由运行数据，不是画质评测，适合补充生产接入风险判断。",
-      "evidence": "2026-12-18 00:06 快照：可灵 4.5 提交 46 笔，成功 29、失败 17，P50 333 秒、P90 1457 秒；Seedance 2.0 线路 L 提交 82 笔，成功 81、失败 1，P50 442 秒、P90 615 秒。输入、规格和上游线路未配对，平台同时销售 API，不能归因于模型本身或外推画质；三类社媒未见同口径原帖。",
-      "vs_baseline": "在该第三方网关近七天样本里，Seedance 2.0 标准版完成更稳定；可灵 4.5 虽有动漫长镜头优势，但线上失败与尾部等待风险尚高，生产流程先保留基线。",
-      "action": "生产剧集和少儿视频继续用 Seedance 2.0；可灵 4.5 仅在沙盒试动漫长镜头。先做二十笔同规格压测，记录失败率、可用秒数、返工率与单位可用成本，并配置重试和基线降级。",
-      "links": {
-        "官方更新": "https://kling.ai/release-note/release-notes/Kling_4_5_Preview",
-        "官方模型页": "https://kling.ai/feature/kling-4-5-preview",
-        "评测原文": "https://www.eveapis.com/benchmarks",
-        "文生视频榜": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
-        "图生视频榜": "https://artificialanalysis.ai/video/leaderboard/image-to-video"
       }
     },
     {
@@ -562,12 +442,34 @@
         "评测原文": "https://artificialanalysis.ai/articles/grok-5",
         "AA同榜及任务成本": "https://artificialanalysis.ai/leaderboards/models"
       }
+    },
+    {
+      "id": "alibaba-qwen-image-3-5-fontvibe-edit-drift",
+      "kind": "evaluation",
+      "level": "A",
+      "category": "image",
+      "verified": true,
+      "vendor": "阿里云",
+      "model": "Qwen-Image-3.5",
+      "date": "2026-12-31",
+      "original_title": "Alibaba Says Qwen Image 3.5 Survives 100 Edits. We Tested All 100.",
+      "title": "千问图像 3.5 连改三十轮，海报和包装偏色更少，但改错一行会影响后续修改",
+      "official": "https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/newly-released-models",
+      "change": "百炼已于12月30日开放接口。这次新测的是连续改价、换色后，画面其他地方会不会变。千问图像 3.5 开启连续编辑后，改到二十轮和三十轮时保色更好，十轮时与谷歌未分胜负。",
+      "evidence": "12月31日 FontVibe 团队发布实测。三张图各跑一次，仅回传上一张。千问单独跑满百轮，288次改对位置，共300次；一次误改文字导致后续12次改错行。三款在第30轮均被同一模型两次盲评看出变化。平台销售模型服务，未测谷歌和 OpenAI 推荐的多轮方式。公众号、小红书及部分抖音原帖未能核验。",
+      "vs_baseline": "同一张广告反复改价换色可试千问图像 3.5，比 Nano Banana 3 更能保住底色，但少量改图先别换。",
+      "action": "拿十张商品海报各改三十轮，每十轮对照原稿查底色、价格和商标，发现改错行就回到上一张合格稿。分开记录返工次数和每张合格图成本。",
+      "links": {
+        "评测原文": "https://fontvibe.ai/blog/qwen-image-3-5-review",
+        "百炼发布记录": "https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/newly-released-models",
+        "千问接口说明": "https://help.aliyun.com/zh/model-studio/qwen-image-generation-and-editing-api-reference"
+      }
     }
   ],
   "comparison": {
     "text": {
       "date": "2027-01-01",
-      "scores": "基线 Gemini 4 Carbon High：1月1日核验 AA 通用指数55，非小说分。新增 Grok 5 High 60（+5），试查时间线，长稿遗漏待测。未变：Gemini 4 Neon Xhigh 59（+4），试改稿，伏笔回收待测；Kimi K3.2 Flash Max 44（-11），试拆大纲，防冗长。Claude Opus 5.6 Max 默认回退65（+10），可试润色，另据12月23日FeelFish首章需求通过0/3，机器判定且未追问即失败，档位未核。成本另计：同榜每任务美元依次为8.74、2.98、10.79、1.13、11.54，非合格章成本。窗口不等于稳定续写长度。中文跨章矛盾、人物关系、对白文风一致率暂无可比数据。",
+      "scores": "基线 Gemini 4 Carbon High：1月1日核验 AA 通用指数55，非小说分。沿用 Grok 5 High 60（+5），试查时间线，长稿遗漏待测。未变：Gemini 4 Neon Xhigh 59（+4），试改稿，伏笔回收待测；Kimi K3.2 Flash Max 44（-11），试拆大纲，防冗长。Claude Opus 5.6 Max 默认回退65（+10），可试润色，另据12月23日FeelFish首章需求通过0/3，机器判定且未追问即失败，档位未核。成本另计：同榜每任务美元依次为8.74、2.98、10.79、1.13、11.54，非合格章成本。窗口不等于稳定续写长度。中文跨章矛盾、人物关系、对白文风一致率暂无可比数据。",
       "application": "小说正文继续用 Gemini 4 Carbon High，有权限可试 Grok 5 查时间线。人物对白和伏笔回收还没验证，先别换。",
       "links": {
         "接口文档": "https://docs.grok.com/developers/grok-5-beta",
@@ -578,14 +480,13 @@
       }
     },
     "image": {
-      "date": "2026-12-30",
-      "scores": "基线 Nano Banana 3 高档：12月30日 Overchat 约2K同题，十语招牌正确10/10，十图合成满足13/15项，各一图。沿用千问图像3.5默认档：7/10（-3块），13/15（+0项）；换衣保脸较好但有残影。费用另计：单次换衣中位数基线0.075美元，千问0.032（-0.043），非合格图成本。未变：12月19日局部改图十题各一次，未改区差异越低越好，Nano 1.96，GPT Image 2.6未标档11.19（+9.23），Muse Image 2为15.25（+13.29），两款先试草图，精修留用基线。剧集跨场服化道、少儿适龄与可读性、动漫三视图线稿一致率暂无可比数据。",
-      "application": "人像换装试千问图像 3.5，留意旧衣花纹。带小字的广告继续用 Nano Banana 3，剧集跨场定妆还没验证，先别换。",
+      "date": "2026-12-31",
+      "scores": "基线 Nano Banana 3 默认档：12月31日 FontVibe 三图各一次，1K仅传上张，第30轮未改区平均色差ΔE00越低越好，海报、夜市、茶盒依次9.6、7.0、15.2；未改文字正确32/32。新增千问图像3.5开连续编辑：1.0、3.5、2.3（-8.6、-3.5、-12.9），32/32（+0），试批量换色，防改错行。GPT Image 2.6 Sunburst高质量：25.8、11.8、14.9（+16.2、+4.8、-0.3），13/32（-19），茶盒接近，密字稿先别换。未变：剧集跨场定妆、少儿适龄与可读性、动漫三视图和分镜一致性待测，单位可用成本暂无可比数据。",
+      "application": "广告反复换色试千问图像 3.5，底色偏得少，但要逐轮核对价格。剧集定妆继续用 Nano Banana 3，跨场能否保住造型还没验证。",
       "links": {
-        "评测原文": "https://overchat.ai/ai-hub/qwen-image-3-5-vs-nano-banana-3",
-        "千问接口说明": "https://help.aliyun.com/zh/model-studio/qwen-image-generation-and-editing-api-reference",
-        "谷歌图像说明": "https://ai.google.dev/gemini-api/docs/image-generation",
-        "局部改图实测": "https://claudeimagine.com/nano-banana-3-vs-gpt-image-2-6"
+        "评测原文": "https://fontvibe.ai/blog/qwen-image-3-5-review",
+        "百炼发布记录": "https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/newly-released-models",
+        "千问接口说明": "https://help.aliyun.com/zh/model-studio/qwen-image-generation-and-editing-api-reference"
       }
     },
     "video": {
